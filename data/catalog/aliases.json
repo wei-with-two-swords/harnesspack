@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T00:11:20Z",
+ "updated_at": "2026-11-29T01:40:29Z",
  "aliases": {
   "1250589385/dsh-quick-send": {
    "owner": "Raysnows",
@@ -313,6 +313,14 @@
    "source": "snapshot-html-url",
    "detected_at": "2026-11-20T02:07:26Z"
   },
+  "explorer-exe-bilibili/plugin-shot": {
+   "owner": "explorer-exe-bilibili",
+   "repo": "PlugFoundry",
+   "url": "https://github.com/explorer-exe-bilibili/PlugFoundry",
+   "slug": "explorer-exe-bilibili-plugfoundry",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-11-29T01:40:18Z"
+  },
   "fisfzy/dsh-ego-browser": {
    "owner": "omdsh-dev",
    "repo": "dsh-ego-browser",
@@ -360,6 +368,14 @@
    "slug": "gongfpp-dsh-man-report",
    "source": "snapshot-html-url",
    "detected_at": "2026-11-20T02:07:32Z"
+  },
+  "gro83j/dsh-boss-job": {
+   "owner": "gro83j",
+   "repo": "boss-job-agent",
+   "url": "https://github.com/gro83j/boss-job-agent",
+   "slug": "gro83j-boss-job-agent",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-11-29T01:40:19Z"
   },
   "gugu123a/dsh-tool-see-image": {
    "owner": "guguthecoder",
@@ -713,6 +729,14 @@
    "source": "snapshot-html-url",
    "detected_at": "2026-11-21T13:58:24Z"
   },
+  "pseudonymzjt/dsh-direct-human-style": {
+   "owner": "flowingchar",
+   "repo": "dsh-direct-human-style",
+   "url": "https://github.com/flowingchar/dsh-direct-human-style",
+   "slug": "flowingchar-dsh-direct-human-style",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-11-29T01:40:25Z"
+  },
   "qcwygm/dsh-config-sync": {
    "owner": "QcWyGm",
    "repo": "dsh-config-sync-plugin",
@@ -799,7 +823,7 @@
    "url": "https://github.com/shinji00222/dsh-persona-twin-bot",
    "slug": "shinji00222-dsh-persona-twin-bot",
    "source": "snapshot-html-url",
-   "detected_at": "2026-11-29T00:11:16Z"
+   "detected_at": "2026-11-29T01:40:26Z"
   },
   "songoao25/dsh-chatgpt-subscription": {
    "owner": "songoao25",
@@ -1104,6 +1128,14 @@
    "slug": "wzvx-dsh-one-pack",
    "source": "snapshot-html-url",
    "detected_at": "2026-11-20T02:08:52Z"
+  },
+  "zhangtell/dsh-diagram": {
+   "owner": "yoshinove",
+   "repo": "dsh-diagram",
+   "url": "https://github.com/yoshinove/dsh-diagram",
+   "slug": "yoshinove-dsh-diagram",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-11-29T01:40:28Z"
   },
   "zhishengplus/dsh-image-annotate": {
    "owner": "dsh-plugins",

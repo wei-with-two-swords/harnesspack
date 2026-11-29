@@ -34898,13 +34898,13 @@
   },
   {
    "owner": "explorer-exe-bilibili",
-   "repo": "Plugin-shot",
-   "slug": "explorer-exe-bilibili-plugin-shot",
+   "repo": "PlugFoundry",
+   "slug": "explorer-exe-bilibili-plugfoundry",
    "name": "Plugin-shot",
    "category": "skill",
    "npm": "dsh-plugin-shot-dev",
    "harness": "dsh",
-   "url": "https://github.com/explorer-exe-bilibili/Plugin-shot",
+   "url": "https://github.com/explorer-exe-bilibili/PlugFoundry",
    "note": ""
   },
   {
@@ -37413,6 +37413,17 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/flowfire/dsh-plugin-agent-groups",
+   "note": ""
+  },
+  {
+   "owner": "flowingchar",
+   "repo": "dsh-direct-human-style",
+   "slug": "flowingchar-dsh-direct-human-style",
+   "name": "dsh-direct-human-style",
+   "category": "identity",
+   "npm": "dsh-direct-human-style",
+   "harness": "dsh",
+   "url": "https://github.com/flowingchar/dsh-direct-human-style",
    "note": ""
   },
   {
@@ -42389,13 +42400,13 @@
   },
   {
    "owner": "gro83j",
-   "repo": "dsh-boss-job",
-   "slug": "gro83j-dsh-boss-job",
+   "repo": "boss-job-agent",
+   "slug": "gro83j-boss-job-agent",
    "name": "dsh-boss-job",
    "category": "tools",
    "npm": "dsh-boss-job",
    "harness": "dsh",
-   "url": "https://github.com/gro83j/dsh-boss-job",
+   "url": "https://github.com/gro83j/boss-job-agent",
    "note": ""
   },
   {
@@ -93615,17 +93626,6 @@
    "note": ""
   },
   {
-   "owner": "pseudonymzjt",
-   "repo": "dsh-direct-human-style",
-   "slug": "pseudonymzjt-dsh-direct-human-style",
-   "name": "dsh-direct-human-style",
-   "category": "identity",
-   "npm": "dsh-direct-human-style",
-   "harness": "dsh",
-   "url": "https://github.com/pseudonymzjt/dsh-direct-human-style",
-   "note": ""
-  },
-  {
    "owner": "Psychic-Z",
    "repo": "dsh-memory-assistant",
    "slug": "psychic-z-dsh-memory-assistant",
@@ -134282,6 +134282,17 @@
    "note": ""
   },
   {
+   "owner": "yoshinove",
+   "repo": "dsh-diagram",
+   "slug": "yoshinove-dsh-diagram",
+   "name": "dsh-diagram",
+   "category": "ui",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/yoshinove/dsh-diagram",
+   "note": ""
+  },
+  {
    "owner": "you-qilin",
    "repo": "dsh-task-instructions",
    "slug": "you-qilin-dsh-task-instructions",
@@ -139273,17 +139284,6 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/zhangrui824/dsh-upgrade-assistant",
-   "note": ""
-  },
-  {
-   "owner": "zhangTELL",
-   "repo": "dsh-diagram",
-   "slug": "zhangtell-dsh-diagram",
-   "name": "dsh-diagram",
-   "category": "ui",
-   "npm": "",
-   "harness": "dsh",
-   "url": "https://github.com/zhangTELL/dsh-diagram",
    "note": ""
   },
   {
