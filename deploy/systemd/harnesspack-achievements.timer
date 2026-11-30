@@ -1,0 +1,13 @@
+[Unit]
+Description=HarnessPack achievement settlement timer (monthly and yearly)
+
+[Timer]
+# 06:30 UTC on the 1st = 14:30 Beijing, after the 04:10 UTC npm snapshot.
+# 06:45 UTC on Jan 1 also settles the previous year's STAR and download champions.
+OnCalendar=*-*-01 06:30:00 UTC
+OnCalendar=*-01-01 06:45:00 UTC
+Persistent=true
+RandomizedDelaySec=300
+
+[Install]
+WantedBy=timers.target

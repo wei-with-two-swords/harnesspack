@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import { useI18n, categoryLabel, categoryDescription } from '../lib/i18n';
-import { viewToUrl, type View } from './CatalogSidebar';
+import { ACHIEVEMENT_METRICS, viewToUrl, type View } from './CatalogSidebar';
 
 const STAR_7D = { board: 'growth' as const, window: 7 };
 const STAR_30D = { board: 'growth' as const, window: 30 };
@@ -17,7 +17,10 @@ export function BoardSwitcher({ view, categories, actions }: {
   actions?: ReactNode;
 }) {
   const { t, lang } = useI18n();
-  const tab = view.kind === 'npm' ? 'npm' : view.kind === 'directory' ? 'directory' : 'star';
+  const tab = view.kind === 'npm' ? 'npm'
+    : view.kind === 'achievement' ? 'achievement'
+    : view.kind === 'directory' ? 'directory'
+    : 'star';
 
   const tabs: Chip[] = [
     {
@@ -33,6 +36,14 @@ export function BoardSwitcher({ view, categories, actions }: {
       key: 'npm',
       label: t('catalog.npm'),
       to: viewToUrl({ kind: 'npm', range: view.kind === 'npm' ? view.range : '1y' }),
+    },
+    {
+      key: 'achievement',
+      label: t('catalog.achievement'),
+      to: viewToUrl({
+        kind: 'achievement',
+        metric: view.kind === 'achievement' ? view.metric : 'star_month',
+      }),
     },
     {
       key: 'directory',
@@ -57,14 +68,24 @@ export function BoardSwitcher({ view, categories, actions }: {
     to: viewToUrl({ kind: 'npm', range }),
     hint: t('desc.npm'),
   }));
+  const achievementChips: Chip[] = ACHIEVEMENT_METRICS.map((metric) => ({
+    key: metric,
+    label: t(`board.achievement.${metric}`),
+    to: viewToUrl({ kind: 'achievement', metric }),
+    hint: t('desc.achievement'),
+  }));
   const dirChips: Chip[] = [
     { key: 'stars', label: t('catalog.sortStars'), to: viewToUrl({ kind: 'directory', sort: 'stars' }) },
     { key: 'downloads', label: t('catalog.sortDownloads'), to: viewToUrl({ kind: 'directory', sort: 'downloads' }) },
     { key: 'category', label: t('catalog.categories'), to: viewToUrl({ kind: 'directory', sort: 'category' }) },
   ];
 
-  const chips = tab === 'npm' ? npmChips : tab === 'directory' ? dirChips : starChips;
+  const chips = tab === 'npm' ? npmChips
+    : tab === 'achievement' ? achievementChips
+    : tab === 'directory' ? dirChips
+    : starChips;
   const activeChip = tab === 'npm' && view.kind === 'npm' ? view.range
+    : tab === 'achievement' && view.kind === 'achievement' ? view.metric
     : tab === 'directory' && view.kind === 'directory' ? view.sort
     : view.kind === 'category' ? 'category'
     : view.kind === 'star'

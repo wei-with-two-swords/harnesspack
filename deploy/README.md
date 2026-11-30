@@ -132,6 +132,7 @@ sudo cp deploy/systemd/harnesspack-*.service deploy/systemd/harnesspack-*.timer 
 sudo systemctl daemon-reload
 sudo systemctl enable --now harnesspack-api.service
 sudo systemctl enable --now harnesspack-capture.timer harnesspack-snapshot.timer harnesspack-backup.timer
+sudo systemctl enable --now harnesspack-achievements.timer
 systemctl status harnesspack-api --no-pager
 curl -s http://127.0.0.1:8000/api/v1/health
 ```
@@ -149,6 +150,12 @@ sudo systemctl start harnesspack-capture.service     # 抓取 + 提交 + 入库�
 sudo systemctl start harnesspack-snapshot.service
 sudo systemctl start harnesspack-backup.service
 journalctl -u harnesspack-capture -n 50 --no-pager
+```
+
+成就榜由 `harnesspack-achievements.timer` 在每月 1 日结算上月、每年 1 月 1 日结算上一年。STAR 冠军需要周期首尾都有快照，数据不足时会跳过；npm 数据迟到可用 `--force` 重跑覆盖：
+
+```bash
+sudo -u harnesspack .venv/bin/python -m backend.app.cli settle-achievements --force
 ```
 
 ## 6. Nginx 与 TLS

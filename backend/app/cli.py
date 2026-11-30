@@ -5,6 +5,7 @@ Examples:
     python -m backend.app.cli ingest
     python -m backend.app.cli rebuild
     python -m backend.app.cli stats
+    python -m backend.app.cli settle-achievements
     python -m backend.app.cli community hide post 42
     python -m backend.app.cli community unhide comment 7
 """
@@ -14,10 +15,12 @@ from __future__ import annotations
 import argparse
 import json
 import sys
+from datetime import date as Date
 from pathlib import Path
 
 from .config import get_settings
 from .db import connect, init_db
+from .services.achievement import KINDS, settle as settle_achievements
 from .services.ingest import IngestError, ingest
 
 
@@ -214,6 +217,33 @@ def cmd_indexnow(args: argparse.Namespace) -> int:
     return 0 if result.get("status") in ("ok", "already") else 1
 
 
+def _iso_date(value: str) -> Date:
+    try:
+        return Date.fromisoformat(value)
+    except ValueError as exc:
+        raise argparse.ArgumentTypeError(f"expected YYYY-MM-DD, got {value}") from exc
+
+
+def cmd_settle_achievements(args: argparse.Namespace) -> int:
+    """Settle last month's and last year's champions; safe to re-run."""
+    settings = get_settings()
+    conn = connect(settings.db_path)
+    try:
+        init_db(conn)
+        result = settle_achievements(
+            conn,
+            npm_dir=settings.npm_downloads_dir,
+            today=args.today,
+            force=args.force,
+            kinds=(args.kind,) if args.kind else None,
+        )
+        conn.commit()
+    finally:
+        conn.close()
+    _print(result)
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="harnesspack", description="HarnessPack operator CLI")
     sub = parser.add_subparsers(dest="command", required=True)
@@ -234,6 +264,10 @@ def build_parser() -> argparse.ArgumentParser:
     memory.add_argument("--state", default="/var/lib/harnesspack/memalert.json")
     indexnow = sub.add_parser("indexnow", help="push changed URLs to Bing IndexNow")
     indexnow.add_argument("--force", action="store_true", help="push even if today already pushed")
+    settle = sub.add_parser("settle-achievements", help="settle the last complete month and year champions")
+    settle.add_argument("--today", type=_iso_date, help="settlement date YYYY-MM-DD (default: today UTC)")
+    settle.add_argument("--force", action="store_true", help="overwrite periods that are already settled")
+    settle.add_argument("--kind", choices=KINDS, help="settle only one achievement kind")
     return parser
 
 
@@ -248,6 +282,7 @@ def main(argv: list[str] | None = None) -> int:
         "send-digest": cmd_send_digest,
         "check-memory": cmd_check_memory,
         "indexnow": cmd_indexnow,
+        "settle-achievements": cmd_settle_achievements,
     }
     try:
         return handlers[args.command](args)

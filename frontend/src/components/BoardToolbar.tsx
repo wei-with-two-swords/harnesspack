@@ -18,6 +18,7 @@ const EXPORT_CAP = 2000;
 const COLUMNS = [
   'rank', 'name', 'owner', 'repo', 'slug', 'stars', 'stars_latest', 'delta',
   'category', 'harness', 'npm_package', 'url', 'added_at', 'repo_created_at',
+  'period', 'metric', 'data_start', 'data_end', 'observed_days', 'computed_at', 'badge',
 ];
 
 function csvField(value: string | number | boolean | null): string {

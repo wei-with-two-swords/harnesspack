@@ -32,6 +32,7 @@ else
 fi
 
 for path in / /community /community/notifications /subscribe /changelog /about /api /compare \
+            /api/v1/achievements?kind=star_month \
             /sitemap.xml /feed.xml /robots.txt; do
   check "$path"
 done

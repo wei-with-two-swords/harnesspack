@@ -259,6 +259,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     # hot path (data refreshes every ~11 min, so a 60s edge TTL is safe).
     _CACHEABLE_PREFIXES = (
         "/api/v1/rankings",
+        "/api/v1/achievements",
         "/api/v1/plugins",
         "/api/v1/categories",
         "/api/v1/status",

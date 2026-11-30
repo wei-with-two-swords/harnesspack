@@ -8,6 +8,7 @@ from pathlib import Path
 from fastapi import APIRouter, Depends, HTTPException, Query, Request
 
 from ..db import connect
+from ..services import achievement as achievement_service
 from ..services import changelog as changelog_service
 from ..services import status as status_service
 from ..services import ranking
@@ -91,6 +92,25 @@ def rankings(
             npm_dir=request.app.state.settings.npm_downloads_dir, range=range,
         )
     except ranking.BoardError as exc:
+        raise HTTPException(status_code=400, detail=str(exc)) from exc
+    items = payload["items"]
+    return {
+        **payload,
+        "items": items[offset : offset + limit],
+        "total": len(items),
+    }
+
+
+@router.get("/achievements")
+def achievements(
+    kind: str = Query(...),
+    limit: int = Query(50, ge=1, le=200),
+    offset: int = Query(0, ge=0),
+    conn: sqlite3.Connection = Depends(get_conn),
+) -> dict:
+    try:
+        payload = achievement_service.list_achievements(conn, kind)
+    except achievement_service.AchievementError as exc:
         raise HTTPException(status_code=400, detail=str(exc)) from exc
     items = payload["items"]
     return {

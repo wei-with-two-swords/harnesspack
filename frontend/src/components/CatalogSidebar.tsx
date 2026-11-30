@@ -2,20 +2,28 @@ import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ChevronRight } from 'lucide-react';
 import { useI18n } from '../lib/i18n';
+import type { AchievementKind } from '../types';
 
 export type View =
   | { kind: 'star'; board: string; window?: number }
   | { kind: 'npm'; range: string }
+  | { kind: 'achievement'; metric: AchievementKind }
   | { kind: 'category'; category: string }
   | { kind: 'directory'; sort: 'stars' | 'downloads' | 'category'; category?: string };
 
 const STAR_BOARDS = ['velocity', 'growth', 'total', 'darkhorse', 'rookie', 'quality'];
 const NPM_RANGES = ['1y', 'ytd', '24h', '7d', '30d'];
+const ACHIEVEMENT_KINDS: AchievementKind[] = [
+  'star_month', 'star_year', 'download_month', 'download_year',
+];
+
+export const ACHIEVEMENT_METRICS = ACHIEVEMENT_KINDS;
 
 export function viewToUrl(view: View): string {
   switch (view.kind) {
     case 'star': return `/?board=${view.board}${view.window ? `&window=${view.window}` : ''}`;
     case 'npm': return `/?board=npm&range=${view.range}`;
+    case 'achievement': return `/?board=achievement&metric=${view.metric}`;
     case 'category': return `/?board=category${view.category ? `&category=${view.category}` : ''}`;
     case 'directory': return `/?view=directory&sort=${view.sort}${view.sort === 'category' && view.category ? `&category=${encodeURIComponent(view.category)}` : ''}`;
   }
@@ -45,6 +53,8 @@ export function CatalogSidebar({ view }: { view: View }) {
   const [mobileOpen, setMobileOpen] = useState(false);
   const isStar = (board: string) => view.kind === 'star' && view.board === board;
   const isNpm = (range: string) => view.kind === 'npm' && view.range === range;
+  const isAchievement = (metric: AchievementKind) =>
+    view.kind === 'achievement' && view.metric === metric;
 
   return (
     <nav className="catalog-sidebar card" aria-label={t('catalog.title')}>
@@ -78,6 +88,15 @@ export function CatalogSidebar({ view }: { view: View }) {
           <Link key={range} to={viewToUrl({ kind: 'npm', range })}
             className={`catalog-link${isNpm(range) ? ' active' : ''}`}>
             {t(`board.npm.${range}`)}
+          </Link>
+        ))}
+      </Group>
+
+      <Group title={t('catalog.achievement')}>
+        {ACHIEVEMENT_KINDS.map((metric) => (
+          <Link key={metric} to={viewToUrl({ kind: 'achievement', metric })}
+            className={`catalog-link${isAchievement(metric) ? ' active' : ''}`}>
+            {t(`board.achievement.${metric}`)}
           </Link>
         ))}
       </Group>

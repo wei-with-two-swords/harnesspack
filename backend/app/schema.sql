@@ -187,3 +187,30 @@ CREATE TABLE IF NOT EXISTS push_log (
     status     TEXT NOT NULL DEFAULT '',
     PRIMARY KEY (kind, date)
 );
+
+-- Period champions. One row per kind/period; plugin identity is snapshotted
+-- at settlement time so a later rename or exit does not rewrite history.
+-- `metric` is the star delta for STAR boards and the download sum for npm.
+CREATE TABLE IF NOT EXISTS achievements (
+    kind          TEXT    NOT NULL
+                          CHECK (kind IN ('star_month', 'star_year', 'download_month', 'download_year')),
+    period        TEXT    NOT NULL,  -- YYYY-MM or YYYY
+    slug          TEXT    NOT NULL,
+    name          TEXT    NOT NULL,
+    owner         TEXT    NOT NULL,
+    repo          TEXT    NOT NULL,
+    description   TEXT,
+    category      TEXT,
+    harness       TEXT,
+    url           TEXT,
+    npm_package   TEXT,
+    metric        INTEGER NOT NULL,
+    stars         INTEGER,
+    data_start    TEXT,
+    data_end      TEXT,
+    observed_days INTEGER NOT NULL DEFAULT 0,
+    computed_at   TEXT    NOT NULL,
+    PRIMARY KEY (kind, period)
+);
+CREATE INDEX IF NOT EXISTS idx_achievements_kind_period
+    ON achievements (kind, period DESC);

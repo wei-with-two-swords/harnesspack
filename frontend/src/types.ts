@@ -39,6 +39,41 @@ export interface BoardResponse {
   covered_packages?: number;
 }
 
+export type AchievementKind =
+  | 'star_month'
+  | 'star_year'
+  | 'download_month'
+  | 'download_year';
+
+export interface AchievementItem {
+  period: string;
+  slug: string;
+  name: string;
+  owner: string;
+  repo: string;
+  description: string | null;
+  category: string | null;
+  harness: string | null;
+  url: string;
+  npm_package?: string | null;
+  metric: number;
+  stars: number | null;
+  data_start: string | null;
+  data_end: string | null;
+  observed_days: number;
+  computed_at: string;
+  badge: string;
+}
+
+export interface AchievementResponse {
+  board: string;
+  kind: AchievementKind;
+  as_of: string | null;
+  items: AchievementItem[];
+  total?: number;
+  reason?: string;
+}
+
 export interface PeerItem {
   slug: string;
   name: string;

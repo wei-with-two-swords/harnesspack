@@ -8,6 +8,7 @@ const ENDPOINTS: { method: string; path: string; noteKey: string }[] = [
   { method: 'GET', path: '/api/v1/dashboard', noteKey: 'api.ep.dashboard' },
   { method: 'GET', path: '/api/v1/categories', noteKey: 'api.ep.categories' },
   { method: 'GET', path: '/api/v1/rankings/{board}', noteKey: 'api.ep.rankings' },
+  { method: 'GET', path: '/api/v1/achievements?kind={kind}', noteKey: 'api.ep.achievements' },
   { method: 'GET', path: '/api/v1/plugins', noteKey: 'api.ep.plugins' },
   { method: 'GET', path: '/api/v1/plugins/{slug}', noteKey: 'api.ep.plugin' },
   { method: 'GET', path: '/api/v1/plugins/{slug}/series', noteKey: 'api.ep.series' },
@@ -75,6 +76,7 @@ export default function ApiDocs() {
           <h2 className="fs-sm text-uppercase fg-secondary fw-semibold mb-2">{t('api.tryIt')}</h2>
           <pre className="overflow-auto rounded-3 bg-subtle-secondary p-3 fs-xs mb-0">
 {`curl -s "https://harnesspack.dev/api/v1/rankings/npm?range=7d&limit=5"
+curl -s "https://harnesspack.dev/api/v1/achievements?kind=star_month"
 curl -s "https://harnesspack.dev/api/v1/plugins?query=dsh-pet&sort=stars"
 curl -s "https://harnesspack.dev/api/v1/compare?slugs=a,b,c"`}
           </pre>

@@ -696,6 +696,31 @@
     font-weight: var(--fw-semibold);
   }
   .rank-value small { display: block; color: var(--muted); font-size: var(--fs-meta); font-weight: var(--fw-regular); }
+
+  /* ---- Achievement board (period / plugin / category / result / badge) ---- */
+  .achievement-grid {
+    @apply grid items-center;
+    grid-template-columns: 104px minmax(0, 1fr) 96px 104px 88px;
+    gap: var(--s-2);
+  }
+  .achievement-head { padding: var(--s-2) var(--s-3); }
+  .achievement-head span:last-child, .achievement-head span:nth-child(4) { text-align: right; }
+  .achievement-row + .achievement-row { border-top: var(--hairline) solid var(--line); }
+  .achievement-row { padding: var(--s-2) var(--s-3); }
+  .achievement-period { color: var(--text); font-size: var(--fs-body); }
+  .achievement-plugin { @apply flex items-center no-underline min-w-0; gap: var(--s-1); color: var(--text); }
+  .achievement-plugin:hover { background: transparent; text-decoration: none; }
+  .achievement-plugin:hover strong { color: var(--accent); }
+  .achievement-category { @apply text-center; }
+  .achievement-category .badge { max-width: 96px; overflow: hidden; text-overflow: ellipsis; }
+  .achievement-value { @apply text-right; color: var(--accent); font-size: var(--fs-body); }
+  .achievement-value small { display: block; color: var(--muted); font-size: var(--fs-meta); }
+  .achievement-badge {
+    @apply inline-flex items-center justify-center;
+    gap: 4px;
+    color: var(--rank-1);
+    font-size: var(--fs-meta);
+  }
   .copy-line {
     @apply flex items-center;
     gap: var(--s-1);
@@ -1135,6 +1160,16 @@
     .desktop-nav { display: none !important; }
     .mobile-menu-btn { display: inline-flex; }
     .mobile-nav { display: block; }
+    .achievement-head { display: none; }
+    .achievement-grid {
+      grid-template-columns: minmax(0, 1fr) auto;
+      row-gap: var(--s-1);
+    }
+    .achievement-period { order: 0; }
+    .achievement-value { order: 1; }
+    .achievement-plugin { order: 2; grid-column: 1 / -1; }
+    .achievement-category { order: 3; text-align: left; }
+    .achievement-badge { order: 4; margin-left: auto; }
   }
   @media (max-width: 991px) {
     .catalog-mobile-caret { display: inline-block; }
