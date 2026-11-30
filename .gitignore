@@ -17,6 +17,8 @@ data/cache/
 # its own copy (see deploy/scripts/backup.sh) instead of tracking in git.
 data/npm_downloads/raw/
 data/npm_downloads/*.json
+# Pre-rendered board JSON (backend.app.static_gen output, served by nginx).
+data/static/
 .workbuddy/
 .env
 .env.*

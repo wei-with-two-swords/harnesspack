@@ -1,4 +1,6 @@
 import type {
+  AchievementKind,
+  AchievementResponse,
   BoardResponse,
   CategoriesResponse,
   ChangelogResponse,
@@ -81,6 +83,36 @@ export const api = {
     return get<BoardResponse>(
       `/api/v1/rankings/${encodeURIComponent(board)}${qs ? `?${qs}` : ''}`,
     );
+  },
+  /**
+   * Static board URL for a view, or null when the view has no static
+   * artifact (unknown board names fall back to the live API). The static
+   * files carry the FULL item list; Home.tsx slices pages client-side.
+   */
+  boardStaticUrl: (board: string, window?: number, category?: string, range?: string): string | null => {
+    const file = category
+      ? `cat/${encodeURIComponent(category)}.json`
+      : range
+        ? `npm-${encodeURIComponent(range)}.json`
+        : window
+          ? `${encodeURIComponent(board)}-${window}.json`
+          : `${encodeURIComponent(board)}.json`;
+    // Only the boards the generator actually emits are safe to fetch
+    // statically; anything else (future boards, admin views) uses the API.
+    const KNOWN = new Set([
+      'total.json', 'velocity.json', 'rookie.json',
+      'growth-7.json', 'growth-30.json',
+      'darkhorse-7.json', 'quality-7.json', 'quality-30.json',
+    ]);
+    if (!category && !range && !KNOWN.has(file)) return null;
+    return `/static/boards/${file}`;
+  },
+  boardStatic: (url: string) => get<BoardResponse>(url),
+  achievements: (kind: AchievementKind, limit?: number, offset?: number) => {
+    const params = new URLSearchParams({ kind });
+    if (limit) params.set('limit', String(limit));
+    if (offset) params.set('offset', String(offset));
+    return get<AchievementResponse>(`/api/v1/achievements?${params.toString()}`);
   },
   categories: () => get<CategoriesResponse>('/api/v1/categories'),
   plugin: (slug: string) => get<PluginDetail>(`/api/v1/plugins/${encodeURIComponent(slug)}`),

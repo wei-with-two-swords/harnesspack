@@ -7,8 +7,9 @@ import { useApi } from '../lib/useApi';
 import { useI18n } from '../lib/i18n';
 import { useThemeVersion } from '../lib/theme';
 import { formatNumber } from '../lib/format';
-import { type View } from '../components/CatalogSidebar';
+import { ACHIEVEMENT_METRICS, type View } from '../components/CatalogSidebar';
 import { BoardSwitcher } from '../components/BoardSwitcher';
+import { AchievementTable } from '../components/AchievementTable';
 import { BoardToolbar } from '../components/BoardToolbar';
 import { GlobalSearch } from '../components/GlobalSearch';
 import { RankTable } from '../components/RankTable';
@@ -19,7 +20,17 @@ import { FriendLinkModal } from '../components/FriendLinkModal';
 import { SubmitModal } from '../components/SubmitModal';
 import { HeroRankChart } from '../components/HeroRankChart';
 import { copyText } from '../lib/clipboard';
-import type { BoardResponse, CategoriesResponse, ListResponse, PluginListItem, StatusResponse } from '../types';
+import type {
+  AchievementItem,
+  AchievementKind,
+  AchievementResponse,
+  BoardResponse,
+  CategoriesResponse,
+  ListResponse,
+  PluginListItem,
+  RankingItem,
+  StatusResponse,
+} from '../types';
 
 const PAGE_SIZE = 20;
 const WINDOW_BOARDS = new Set(['growth', 'darkhorse', 'quality']);
@@ -38,6 +49,13 @@ function parseView(params: URLSearchParams): View {
   const requestedWindow = rawWindow === '30' ? 30 : 7;
   if (board === 'npm') {
     return { kind: 'npm', range: ['1y', 'ytd', '24h', '7d', '30d'].includes(range ?? '') ? range! : '1y' };
+  }
+  if (board === 'achievement') {
+    const metric = params.get('metric') ?? '';
+    const selected = ACHIEVEMENT_METRICS.includes(metric as AchievementKind)
+      ? metric as AchievementKind
+      : 'star_month';
+    return { kind: 'achievement', metric: selected };
   }
   if (board === 'category') {
     return { kind: 'category', category: category ?? '' };
@@ -141,27 +159,46 @@ export default function Home() {
     ? (currentWindow === 30 ? 'board.window30' : 'board.window7')
     : view.kind === 'star' ? `board.${view.board}`
     : view.kind === 'npm' ? `board.npm.${view.range}`
+    : view.kind === 'achievement' ? `board.achievement.${view.metric}`
     : view.kind === 'category' ? 'board.category'
     : 'catalog.directory';
   const descKey = view.kind === 'star' ? `desc.${view.board}`
     : view.kind === 'npm' ? 'desc.npm'
+    : view.kind === 'achievement' ? 'desc.achievement'
     : 'desc.category';
   usePageMeta(`${t(titleKey)} · HarnessPack`, t(descKey));
 
-  const isBoard = view.kind === 'star' || view.kind === 'npm' || view.kind === 'category';
-  const boardName = view.kind === 'category' ? 'total' : view.kind === 'star' ? view.board : 'npm';
-  const range = view.kind === 'npm' ? view.range : undefined;
+  const isBoard = view.kind === 'star' || view.kind === 'npm'
+    || view.kind === 'achievement' || view.kind === 'category';
+  const boardName = view.kind === 'category' ? 'total'
+    : view.kind === 'star' ? view.board
+    : view.kind === 'achievement' ? 'achievement'
+    : 'npm';
+  const range = view.kind === 'npm' ? view.range
+    : view.kind === 'achievement' ? view.metric
+    : undefined;
   const boardWindow = view.kind === 'star' && WINDOW_BOARDS.has(view.board) ? currentWindow : undefined;
   const catFilter = view.kind === 'category' ? view.category : undefined;
+  // Static boards ship the FULL item list (generated daily next to the data
+  // pipeline); the page slice happens client-side, so the cache key must not
+  // include the page and refetching on page change never hits the server.
+  // Achievements keep the paginated API (their payloads are tiny anyway).
+  const staticUrl = view.kind !== 'achievement'
+    ? api.boardStaticUrl(boardName, boardWindow, catFilter, range)
+    : null;
   const boardCacheKey = isBoard
-    ? `board:${boardName}:${boardWindow ?? ''}:${catFilter ?? ''}:${range ?? ''}:${page}` : '';
+    ? `board:${boardName}:${boardWindow ?? ''}:${catFilter ?? ''}:${range ?? ''}${staticUrl ? '' : `:${page}`}` : '';
   const dirCacheKey = view.kind === 'directory' ? `dir:${view.sort}:${view.category ?? ''}:${page}` : '';
 
-  const boardState = useApi<BoardResponse>(
-    () => api.board(boardName, boardWindow, catFilter, PAGE_SIZE, page * PAGE_SIZE, range)
+  const boardState = useApi<BoardResponse | AchievementResponse>(
+    () => (staticUrl
+      ? api.boardStatic(staticUrl)
+      : view.kind === 'achievement'
+        ? api.achievements(view.metric, PAGE_SIZE, page * PAGE_SIZE)
+        : api.board(boardName, boardWindow, catFilter, PAGE_SIZE, page * PAGE_SIZE, range))
       .then((data) => { listCache.set(boardCacheKey, data); return data; }),
-    [isBoard, boardName, boardWindow, range, catFilter, page],
-    (listCache.get(boardCacheKey) as BoardResponse | undefined) ?? null,
+    [isBoard, boardName, boardWindow, range, catFilter, staticUrl, page],
+    (listCache.get(boardCacheKey) as BoardResponse | AchievementResponse | undefined) ?? null,
   );
 
   const dirSort = view.kind === 'directory' && view.sort === 'downloads' ? 'downloads' : 'stars';
@@ -203,9 +240,11 @@ export default function Home() {
   const toolbar = (
     <BoardToolbar
       fetchPage={(limit, offset) =>
-        isBoard
-          ? api.board(boardName, boardWindow, catFilter, limit, offset, range)
-          : api.plugins({ sort: dirSort, category: dirCategory || undefined, limit, offset })
+        view.kind === 'achievement'
+          ? api.achievements(view.metric, limit, offset)
+          : isBoard
+            ? api.board(boardName, boardWindow, catFilter, limit, offset, range)
+            : api.plugins({ sort: dirSort, category: dirCategory || undefined, limit, offset })
       }
       fileHint={
         isBoard
@@ -215,17 +254,23 @@ export default function Home() {
     />
   );
 
-  const npmNotice = view.kind === 'npm' && boardState.data && !boardState.data.reason ? (
+  const npmData = view.kind === 'npm' ? boardState.data as BoardResponse | null : null;
+  const npmNotice = npmData && !npmData.reason ? (
     <div className="alert alert-secondary py-2 px-3 fs-xs mb-3" role="note">
       {t('npm.notice')}
-      {boardState.data.last_active_day ? ` ${t('npm.lastActive')}: ${boardState.data.last_active_day}.` : ''}
-      {` ${t('npm.coverage')}: ${formatNumber(boardState.data.covered_packages ?? 0)}.`}
+      {npmData.last_active_day ? ` ${t('npm.lastActive')}: ${npmData.last_active_day}.` : ''}
+      {` ${t('npm.coverage')}: ${formatNumber(npmData.covered_packages ?? 0)}.`}
     </div>
   ) : null;
 
   let content: React.ReactNode;
   if (isBoard) {
     const { data, error, loading } = boardState;
+    // Static views carry the full list; slice the visible page here. API
+    // fallback views (achievements) already arrive pre-sliced.
+    const pageItems = data && staticUrl
+      ? data.items.slice(page * PAGE_SIZE, (page + 1) * PAGE_SIZE)
+      : (data?.items ?? []);
     content = (
       <>
         {npmNotice}
@@ -233,11 +278,18 @@ export default function Home() {
           {error ? <div className="p-3"><ErrorState error={error} /></div> : null}
           {loading && !data ? <div className="p-3"><Loading /></div> : null}
           {data && !error ? (
-            data.items.length ? (
+            pageItems.length ? (
               <>
-                <RankTable items={data.items} board={boardName} window={boardWindow} />
+                {view.kind === 'achievement' ? (
+                  <AchievementTable
+                    items={data.items as AchievementItem[]}
+                    kind={view.metric}
+                  />
+                ) : (
+                  <RankTable items={pageItems as RankingItem[]} board={boardName} window={boardWindow} />
+                )}
                 <div className="px-4 pb-3">
-                  <Pager page={page} pageSize={PAGE_SIZE} total={data.total ?? data.items.length} onChange={changePage} scrollOnChange={false} />
+                  <Pager page={page} pageSize={PAGE_SIZE} total={data.total ?? pageItems.length} onChange={changePage} scrollOnChange={false} />
                 </div>
               </>
             ) : loading ? null : <EmptyState bare title={t('common.noData')}>{data.reason ?? ''}</EmptyState>

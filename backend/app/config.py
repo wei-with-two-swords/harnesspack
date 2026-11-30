@@ -20,6 +20,8 @@ class Settings:
     snapshot_dir: Path = REPO_ROOT / "data" / "snapshots"
     seed_path: Path = REPO_ROOT / "data" / "plugins.seed.json"
     npm_downloads_dir: Path = REPO_ROOT / "data" / "npm_downloads"
+    # Pre-rendered board JSON served by nginx (see app.static_gen).
+    static_dir: Path = REPO_ROOT / "data" / "static"
     frontend_dist: Path = REPO_ROOT / "frontend" / "dist"
     env: str = "dev"
     ingest_on_startup: bool = True
@@ -70,6 +72,7 @@ def get_settings() -> Settings:
         npm_downloads_dir=_env_path(
             "HARNESSPACK_NPM_DOWNLOADS", REPO_ROOT / "data" / "npm_downloads"
         ),
+        static_dir=_env_path("HARNESSPACK_STATIC_DIR", REPO_ROOT / "data" / "static"),
         frontend_dist=_env_path("HARNESSPACK_FRONTEND", REPO_ROOT / "frontend" / "dist"),
         env=os.environ.get("HARNESSPACK_ENV", "dev"),
         ingest_on_startup=os.environ.get("HARNESSPACK_INGEST", "1") != "0",

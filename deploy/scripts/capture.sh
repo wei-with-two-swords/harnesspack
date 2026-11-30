@@ -56,4 +56,10 @@ else
 fi
 
 "$PY" -m backend.app.cli ingest || { log "error: ingest failed"; exit 1; }
+
+# Refresh the static board JSONs consumed by nginx (/static/boards/). Non
+# fatal: a failed run leaves yesterday's files in place, which is a stale
+# board, not an outage.
+"$PY" -m backend.app.static_gen || log "warn: static gen failed (serving previous data)"
+
 log "capture done"
