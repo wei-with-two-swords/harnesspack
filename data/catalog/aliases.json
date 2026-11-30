@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T00:11:15Z",
+ "updated_at": "2026-11-30T01:41:34Z",
  "aliases": {
   "1250589385/dsh-quick-send": {
    "owner": "Raysnows",
@@ -48,6 +48,14 @@
    "slug": "p-ppj-dsh-session-tabs",
    "source": "snapshot-html-url",
    "detected_at": "2026-11-20T02:06:52Z"
+  },
+  "18840024879/dsh-float": {
+   "owner": "WangHongji0205",
+   "repo": "dsh-float",
+   "url": "https://github.com/WangHongji0205/dsh-float",
+   "slug": "wanghongji0205-dsh-float",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-11-30T01:41:19Z"
   },
   "19952730389/dsh-app-updater": {
    "owner": "ccgo26",
@@ -401,6 +409,14 @@
    "source": "snapshot-html-url",
    "detected_at": "2026-11-20T02:07:32Z"
   },
+  "harm0ny-ai/dsh-video2agent": {
+   "owner": "Harm0ny-AI",
+   "repo": "Video2Agent",
+   "url": "https://github.com/Harm0ny-AI/Video2Agent",
+   "slug": "harm0ny-ai-video2agent",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-11-30T01:41:27Z"
+  },
   "haydensmith1121/dsh-opencode-go-plus": {
    "owner": "DPH-1121",
    "repo": "dsh-opencode-go-plus",
@@ -504,6 +520,14 @@
    "slug": "k-w7-dsh-packer",
    "source": "snapshot-html-url",
    "detected_at": "2026-11-20T02:07:53Z"
+  },
+  "kouzakiumi/dsh-antigravity-acp": {
+   "owner": "KouzakiUmi",
+   "repo": "dsh-google-one",
+   "url": "https://github.com/KouzakiUmi/dsh-google-one",
+   "slug": "kouzakiumi-dsh-google-one",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-11-30T01:41:29Z"
   },
   "ldq0102261819/dsh-market-seed": {
    "owner": "mysteriousPldq",
@@ -823,7 +847,7 @@
    "url": "https://github.com/shinji00222/dsh-persona-twin-bot",
    "slug": "shinji00222-dsh-persona-twin-bot",
    "source": "snapshot-html-url",
-   "detected_at": "2026-11-30T00:11:12Z"
+   "detected_at": "2026-11-30T01:41:31Z"
   },
   "songoao25/dsh-chatgpt-subscription": {
    "owner": "songoao25",
@@ -840,6 +864,14 @@
    "slug": "mochi-fish-dsh-fish",
    "source": "snapshot-html-url",
    "detected_at": "2026-11-21T13:58:25Z"
+  },
+  "starlit-sky-code/dsh-experience-optimizer": {
+   "owner": "Starlit-Sky-code",
+   "repo": "dsh-plugin-trim",
+   "url": "https://github.com/Starlit-Sky-code/dsh-plugin-trim",
+   "slug": "starlit-sky-code-dsh-plugin-trim",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-11-30T01:41:31Z"
   },
   "tkaiz0406/dsh-subagent-route-pin": {
    "owner": "tkaiz0406",

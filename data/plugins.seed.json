@@ -2183,17 +2183,6 @@
    "note": ""
   },
   {
-   "owner": "18840024879",
-   "repo": "dsh-float",
-   "slug": "18840024879-dsh-float",
-   "name": "dsh-float",
-   "category": "ui",
-   "npm": "dsh-float",
-   "harness": "dsh",
-   "url": "https://github.com/18840024879/dsh-float",
-   "note": ""
-  },
-  {
    "owner": "18874530790",
    "repo": "dsh-default-full-permission",
    "slug": "18874530790-dsh-default-full-permission",
@@ -45436,13 +45425,13 @@
   },
   {
    "owner": "Harm0ny-AI",
-   "repo": "DSH-Video2Agent",
-   "slug": "harm0ny-ai-dsh-video2agent",
+   "repo": "Video2Agent",
+   "slug": "harm0ny-ai-video2agent",
    "name": "DSH-Video2Agent",
    "category": "vision",
    "npm": "dsh-video2agent",
    "harness": "dsh",
-   "url": "https://github.com/Harm0ny-AI/DSH-Video2Agent",
+   "url": "https://github.com/Harm0ny-AI/Video2Agent",
    "note": ""
   },
   {
@@ -63377,17 +63366,6 @@
   },
   {
    "owner": "KouzakiUmi",
-   "repo": "dsh-antigravity-acp",
-   "slug": "kouzakiumi-dsh-antigravity-acp",
-   "name": "dsh-antigravity-acp",
-   "category": "model",
-   "npm": "dsh-bundle-antigravity-host",
-   "harness": "dsh",
-   "url": "https://github.com/KouzakiUmi/dsh-antigravity-acp",
-   "note": ""
-  },
-  {
-   "owner": "KouzakiUmi",
    "repo": "dsh-code-pill",
    "slug": "kouzakiumi-dsh-code-pill",
    "name": "dsh-code-pill",
@@ -63406,6 +63384,17 @@
    "npm": "@mileskent/dsh-compact-tool",
    "harness": "dsh",
    "url": "https://github.com/KouzakiUmi/dsh-compact-tool",
+   "note": ""
+  },
+  {
+   "owner": "KouzakiUmi",
+   "repo": "dsh-google-one",
+   "slug": "kouzakiumi-dsh-google-one",
+   "name": "dsh-antigravity-acp",
+   "category": "model",
+   "npm": "dsh-bundle-antigravity-host",
+   "harness": "dsh",
+   "url": "https://github.com/KouzakiUmi/dsh-google-one",
    "note": ""
   },
   {
@@ -109940,13 +109929,13 @@
   },
   {
    "owner": "Starlit-Sky-code",
-   "repo": "dsh-experience-optimizer",
-   "slug": "starlit-sky-code-dsh-experience-optimizer",
+   "repo": "dsh-plugin-trim",
+   "slug": "starlit-sky-code-dsh-plugin-trim",
    "name": "dsh-experience-optimizer",
    "category": "workflow",
    "npm": "dsh-plugin-recipe",
    "harness": "dsh",
-   "url": "https://github.com/Starlit-Sky-code/dsh-experience-optimizer",
+   "url": "https://github.com/Starlit-Sky-code/dsh-plugin-trim",
    "note": ""
   },
   {
@@ -121079,6 +121068,17 @@
    "npm": "dsh-rtl-flow",
    "harness": "dsh",
    "url": "https://github.com/wanghao815/dsh-rtl-flow",
+   "note": ""
+  },
+  {
+   "owner": "WangHongji0205",
+   "repo": "dsh-float",
+   "slug": "wanghongji0205-dsh-float",
+   "name": "dsh-float",
+   "category": "ui",
+   "npm": "dsh-float",
+   "harness": "dsh",
+   "url": "https://github.com/WangHongji0205/dsh-float",
    "note": ""
   },
   {
