@@ -13,5 +13,7 @@ Environment=HOME=/var/lib/harnesspack
 Environment="GIT_SSH_COMMAND=ssh -i /var/lib/harnesspack/.ssh/harnesspack_deploy -o IdentitiesOnly=yes -o UserKnownHostsFile=/var/lib/harnesspack/.ssh/known_hosts"
 EnvironmentFile=/etc/harnesspack.env
 ExecStart=/usr/bin/bash /opt/harnesspack/deploy/scripts/capture.sh
-TimeoutStartSec=1800
+# capture (GitHub pull + ingest) now includes the full static generation:
+# ~13k plugin detail+series JSON files take ~1h on this 1-core box.
+TimeoutStartSec=10800
 Nice=10
