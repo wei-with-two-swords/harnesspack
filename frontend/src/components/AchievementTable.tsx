@@ -43,41 +43,43 @@ export function AchievementTable({
         {items.map((item) => (
           <li
             key={`${item.period}-${item.slug}`}
-            className="achievement-row achievement-grid list-group-item p-0"
+            className="achievement-row list-group-item p-0"
           >
-            <span className="achievement-period num">{periodLabel(item.period, lang)}</span>
-            <Link
-              to={`/plugins/${item.slug}`}
-              state={{ from: fromHome }}
-              className="achievement-plugin"
-            >
-              <Avatar owner={item.owner} />
-              <span className="rank-main">
-                <span className="rank-name">
-                  <strong className="truncate">{item.name}</strong>
-                  <span className="rank-owner">{item.owner}/{item.repo}</span>
+            <div className="achievement-body achievement-grid">
+              <span className="achievement-period num">{periodLabel(item.period, lang)}</span>
+              <Link
+                to={`/plugins/${item.slug}`}
+                state={{ from: fromHome }}
+                className="achievement-plugin"
+              >
+                <Avatar owner={item.owner} />
+                <span className="rank-main">
+                  <span className="rank-name">
+                    <strong className="truncate">{item.name}</strong>
+                    <span className="rank-owner">{item.owner}/{item.repo}</span>
+                  </span>
+                  {item.description ? <span className="rank-desc">{item.description}</span> : null}
                 </span>
-                {item.description ? <span className="rank-desc">{item.description}</span> : null}
+              </Link>
+              <span className="achievement-category">
+                {item.category ? (
+                  <span
+                    className="badge badge-subtle theme-secondary"
+                    title={categoryDescription(lang, item.category)}
+                  >
+                    {categoryLabel(lang, item.category)}
+                  </span>
+                ) : null}
               </span>
-            </Link>
-            <span className="achievement-category">
-              {item.category ? (
-                <span
-                  className="badge badge-subtle theme-secondary"
-                  title={categoryDescription(lang, item.category)}
-                >
-                  {categoryLabel(lang, item.category)}
-                </span>
-              ) : null}
-            </span>
-            <span className="achievement-value num">
-              {formatCompact(item.metric, lang)}
-              <small>{resultLabel}</small>
-            </span>
-            <span className="achievement-badge" title={t('table.champion')}>
-              <Trophy aria-hidden="true" size={14} />
-              {t('table.champion')}
-            </span>
+              <span className="achievement-value num">
+                {formatCompact(item.metric, lang)}
+                <small>{resultLabel}</small>
+              </span>
+              <span className="achievement-badge" title={t('table.champion')}>
+                <Trophy aria-hidden="true" size={14} />
+                {t('table.champion')}
+              </span>
+            </div>
           </li>
         ))}
       </ul>

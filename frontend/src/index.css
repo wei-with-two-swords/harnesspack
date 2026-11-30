@@ -706,7 +706,9 @@
   .achievement-head { padding: var(--s-2) var(--s-3); }
   .achievement-head span:last-child, .achievement-head span:nth-child(4) { text-align: right; }
   .achievement-row + .achievement-row { border-top: var(--hairline) solid var(--line); }
-  .achievement-row { padding: var(--s-2) var(--s-3); }
+  /* Padding lives on the inner wrapper: Bootstrap's `p-0` on the <li> is
+     !important and would override any padding set on the row itself. */
+  .achievement-body { padding: var(--s-2) var(--s-3); }
   .achievement-period { color: var(--text); font-size: var(--fs-body); }
   .achievement-plugin { @apply flex items-center no-underline min-w-0; gap: var(--s-1); color: var(--text); }
   .achievement-plugin:hover { background: transparent; text-decoration: none; }
