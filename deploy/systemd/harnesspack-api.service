@@ -28,10 +28,13 @@ EnvironmentFile=/etc/harnesspack-api.env
 ExecStart=/opt/harnesspack/.venv/bin/uvicorn backend.app.main:app \
     --host 127.0.0.1 --port 8000 --workers 1 \
     --proxy-headers --forwarded-allow-ips=127.0.0.1
-# Soft limit first: the kernel reclaims/swaps before the hard kill below, so a
-# traffic spike degrades latency instead of dropping connections (CF 520s).
-MemoryHigh=320M
 # Hard cap: keep a runaway API from starving nginx/SSH on this 1G box.
+# Deliberately NO MemoryHigh: on this mostly-anon, unswappable workload the
+# kernel's over-high throttle does not degrade latency gracefully -- it parks
+# the worker in mem_cgroup_handle_over_high on every page fault, i.e. an
+# indefinite hang (2026-11-30 outage: process "active" but all requests
+# timing out for hours, load pegged by reclaim). MemoryMax + Restart=always
+# gives a 3-second blip instead of an unbounded stall.
 MemoryMax=384M
 Restart=always
 RestartSec=3

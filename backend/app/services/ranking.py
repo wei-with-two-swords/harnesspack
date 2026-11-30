@@ -84,10 +84,16 @@ def _db_signature(conn: sqlite3.Connection) -> tuple[str, int, int] | None:
         return None
 
 
-@lru_cache(maxsize=16)
+@lru_cache(maxsize=4)
 def _rows_cached(
     signature: tuple[str, int, int], day: str, category: str | None
 ) -> tuple[dict[str, Any], ...]:
+    # maxsize=4, not more: each entry holds ~12k full rows (14 fields incl.
+    # description) -- roughly 15-20 MB. Sixteen slots pinned ~320 MB of RSS
+    # and, combined with the cgroup ceiling, froze the worker for hours
+    # (2026-11-30 outage). Four slots cover the hot set: latest day + base
+    # day, each with and without a category filter. Entries whose signature
+    # is stale (DB changed underneath) simply get evicted as new days load.
     # The signature identifies the DB file; open a short read-only connection
     # so the cache is independent of the caller's connection lifetime.
     conn = sqlite3.connect(f"file:{signature[0]}?mode=ro", uri=True)
