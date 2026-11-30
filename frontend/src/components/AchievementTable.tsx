@@ -7,7 +7,8 @@ import { Avatar } from './RankTable';
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 
-function periodLabel(period: string, lang: 'en' | 'zh'): string {
+function periodLabel(period: string | undefined, lang: 'en' | 'zh'): string {
+  if (!period) return '';
   if (!period.includes('-')) return lang === 'zh' ? `${period}年` : period;
   const [year, month] = period.split('-');
   const index = Number(month) - 1;

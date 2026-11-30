@@ -266,17 +266,26 @@ export default function Home() {
   let content: React.ReactNode;
   if (isBoard) {
     const { data, error, loading } = boardState;
+    // During a TAB switch useApi keeps the previous view's payload until the
+    // new request resolves. The achievement shape (items carry `period`,
+    // response carries `kind`) differs from board items — rendering one as
+    // the other crashes (period.includes on undefined → white screen, the
+    // 2026-11-30 "成就榜点击白板" bug). Gate stale payloads by shape.
+    const staleShape = !!data
+      && (view.kind === 'achievement') !== ('kind' in data);
     // Static views carry the full list; slice the visible page here. API
     // fallback views (achievements) already arrive pre-sliced.
-    const pageItems = data && staticUrl
-      ? data.items.slice(page * PAGE_SIZE, (page + 1) * PAGE_SIZE)
-      : (data?.items ?? []);
+    const pageItems = data && !staleShape
+      ? (staticUrl
+        ? data.items.slice(page * PAGE_SIZE, (page + 1) * PAGE_SIZE)
+        : data.items)
+      : [];
     content = (
       <>
         {npmNotice}
         <div className="card overflow-hidden">
           {error ? <div className="p-3"><ErrorState error={error} /></div> : null}
-          {loading && !data ? <div className="p-3"><Loading /></div> : null}
+          {loading && !pageItems.length ? <div className="p-3"><Loading /></div> : null}
           {data && !error ? (
             pageItems.length ? (
               <>
