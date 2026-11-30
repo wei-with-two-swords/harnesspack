@@ -115,9 +115,43 @@ export const api = {
     return get<AchievementResponse>(`/api/v1/achievements?${params.toString()}`);
   },
   categories: () => get<CategoriesResponse>('/api/v1/categories'),
-  plugin: (slug: string) => get<PluginDetail>(`/api/v1/plugins/${encodeURIComponent(slug)}`),
-  series: (slug: string, days = 90) =>
-    get<SeriesResponse>(`/api/v1/plugins/${encodeURIComponent(slug)}/series?days=${days}`),
+  // Detail/series live as static JSON regenerated daily alongside the boards
+  // (/static/plugins/<slug>.json). The 404 fallback covers plugins added
+  // between a deploy and the next generation run; anything worse surfaces.
+  plugin: async (slug: string): Promise<PluginDetail> => {
+    const enc = encodeURIComponent(slug);
+    try {
+      return await get<PluginDetail>(`/static/plugins/${enc}.json`);
+    } catch (err) {
+      if (err instanceof ApiError && err.status === 404) {
+        return get<PluginDetail>(`/api/v1/plugins/${enc}`);
+      }
+      throw err;
+    }
+  },
+  series: async (slug: string, days = 90): Promise<SeriesResponse> => {
+    const enc = encodeURIComponent(slug);
+    try {
+      // The static artifact is the 90-day curve (the widest window the UI
+      // offers); shorter ranges slice the tail client-side, matching what
+      // the API returns for days=N.
+      const full = await get<SeriesResponse>(`/static/plugins/${enc}.series.json`);
+      // Match the API's SQL cutoff (date > as_of - N days) instead of a raw
+      // point count, so calendar gaps behave identically.
+      const last = full.items.length ? full.items[full.items.length - 1].date : null;
+      const cutoff = last ? Date.parse(last) - days * 86_400_000 : 0;
+      return {
+        ...full,
+        days,
+        items: full.items.filter((p) => Date.parse(p.date) > cutoff),
+      };
+    } catch (err) {
+      if (err instanceof ApiError && err.status === 404) {
+        return get<SeriesResponse>(`/api/v1/plugins/${enc}/series?days=${days}`);
+      }
+      throw err;
+    }
+  },
   plugins: (options: {
     query?: string;
     category?: string;

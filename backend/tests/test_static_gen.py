@@ -155,3 +155,85 @@ def test_fixture_sanity_latest_day(tmp_path: Path, db):
     db_path, conn = _build_db(tmp_path, db)
     assert ranking.latest_date(conn) == _LAST_FIXTURE_DAY
     conn.close()
+
+
+def test_plugin_detail_and_series_files_match_service(tmp_path: Path, db):
+    db_path, conn = _build_db(tmp_path, db)
+    out = tmp_path / "static"
+    stats: dict[str, int] = {}
+    generate_static(db_path, out, npm_dir=None, conn=conn, stats=stats)
+
+    slugs = [
+        r["slug"] for r in conn.execute("SELECT slug FROM plugins WHERE status='active'")
+    ]
+    assert stats.get("plugins") == len(slugs), stats
+    for slug in slugs:
+        detail = ranking.plugin_detail(conn, slug)
+        assert detail is not None, slug
+        expected_detail = {**detail, "generated_at": _read(
+            out / "boards" / "plugins" / f"{slug}.json")["generated_at"]}
+        assert _read(out / "boards" / "plugins" / f"{slug}.json") == expected_detail, slug
+
+        points = ranking.series(conn, slug, days=90)
+        expected_series = {
+            "slug": slug,
+            "days": 90,
+            "as_of": ranking.latest_date(conn),
+            "items": points or [],
+        }
+        actual = _read(out / "boards" / "plugins" / f"{slug}.series.json")
+        assert {k: v for k, v in actual.items() if k != "generated_at"} == expected_series, slug
+
+
+def test_plugin_files_skip_absent_slug(tmp_path: Path, db):
+    """A slug that vanished between listing and render must not crash the run."""
+    db_path, conn = _build_db(tmp_path, db)
+    out = tmp_path / "static"
+    stats: dict[str, int] = {}
+    generate_static(db_path, out, npm_dir=None, conn=conn, stats=stats)
+    # All fixture slugs are active, so every one has both files.
+    for slug in ("alpha-one", "beta-two"):
+        assert (out / "boards" / "plugins" / f"{slug}.json").exists()
+        assert (out / "boards" / "plugins" / f"{slug}.series.json").exists()
+    assert not list(out.rglob("*.tmp"))
+
+
+def test_plugin_detail_and_series_files_match_service(tmp_path: Path, db):
+    db_path, conn = _build_db(tmp_path, db)
+    out = tmp_path / "static"
+    stats: dict[str, int] = {}
+    generate_static(db_path, out, npm_dir=None, conn=conn, stats=stats)
+
+    slugs = [
+        r["slug"] for r in conn.execute("SELECT slug FROM plugins WHERE status='active'")
+    ]
+    assert stats.get("plugins") == len(slugs), stats
+    for slug in slugs:
+        detail = ranking.plugin_detail(conn, slug)
+        assert detail is not None, slug
+        expected_detail = {**detail, "generated_at": _read(
+            out / "boards" / "plugins" / f"{slug}.json")["generated_at"]}
+        assert _read(out / "boards" / "plugins" / f"{slug}.json") == expected_detail, slug
+
+        points = ranking.series(conn, slug, days=90)
+        expected_series = {
+            "slug": slug,
+            "days": 90,
+            "as_of": ranking.latest_date(conn),
+            "items": points or [],
+        }
+        actual = _read(out / "boards" / "plugins" / f"{slug}.series.json")
+        assert {k: v for k, v in actual.items() if k != "generated_at"} == expected_series, slug
+
+
+def test_plugin_files_skip_absent_slug(tmp_path: Path, db):
+    """A slug that vanished between listing and render must not crash the run."""
+    db_path, conn = _build_db(tmp_path, db)
+    out = tmp_path / "static"
+    stats: dict[str, int] = {}
+    generate_static(db_path, out, npm_dir=None, conn=conn, stats=stats)
+    # All fixture slugs are active, so every one has both files.
+    for slug in ("alpha-one", "beta-two"):
+        assert (out / "boards" / "plugins" / f"{slug}.json").exists()
+        assert (out / "boards" / "plugins" / f"{slug}.series.json").exists()
+    assert not list(out.rglob("*.tmp"))

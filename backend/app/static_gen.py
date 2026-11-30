@@ -66,6 +66,11 @@ ACHIEVEMENT_KINDS: tuple[str, ...] = (
     achievement_service.KINDS if achievement_service is not None else ()
 )
 
+# Detail-page star curves are rendered for 30/90 day windows (the only two
+# the UI offers). One 90-day file per plugin covers both: the frontend keeps
+# the last N points client-side.
+SERIES_DAYS = 90
+
 _SAFE_NAME = re.compile(r"[^a-zA-Z0-9_-]+")
 
 
@@ -97,11 +102,52 @@ def _generated_at() -> str:
     return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
+def generate_plugins(
+    conn: sqlite3.Connection,
+    out_dir: str | Path,
+    series_days: int = SERIES_DAYS,
+) -> int:
+    """Render per-plugin detail + series JSON; return the plugin count.
+
+    ~12k plugins x 2 files. Each file mirrors the corresponding API payload
+    exactly (``/api/v1/plugins/{slug}`` and ``.../series?days=90``), so the
+    detail page can switch to static with a plain 404-fallback to the API.
+    Progress is not logged per file -- 24k emits would flood the journal.
+    """
+    out_root = Path(out_dir) / "boards" / "plugins"
+    stamp = _generated_at()
+    as_of = ranking.latest_date(conn)
+    slugs = [
+        r["slug"]
+        for r in conn.execute("SELECT slug FROM plugins WHERE status='active'")
+    ]
+    count = 0
+    for slug in slugs:
+        detail = ranking.plugin_detail(conn, slug)
+        if detail is None:
+            continue
+        _dump(out_root / f"{slug}.json", {**detail, "generated_at": stamp})
+        points = ranking.series(conn, slug, days=series_days)
+        _dump(
+            out_root / f"{slug}.series.json",
+            {
+                "slug": slug,
+                "days": series_days,
+                "as_of": as_of,
+                "items": points or [],
+                "generated_at": stamp,
+            },
+        )
+        count += 1
+    return count
+
+
 def generate_static(
     db_path: str | Path,
     out_dir: str | Path,
     npm_dir: str | Path | None = None,
     conn: sqlite3.Connection | None = None,
+    stats: dict[str, int] | None = None,
 ) -> list[str]:
     """Render every board variant under ``out_dir``; return written paths.
 
@@ -113,9 +159,12 @@ def generate_static(
             still produces all GitHub boards.
         conn: Reuse an existing connection (tests); otherwise a short-lived
             read-only connection is opened per call group.
+        stats: Optional dict filled with counts (``plugins`` = number of
+            detail+series file pairs) for the CLI summary.
 
     Returns:
-        Sorted list of files written, relative to ``out_dir``.
+        Sorted list of board files written, relative to ``out_dir``. Plugin
+        files are intentionally NOT listed -- 24k paths would flood logs.
     """
     out_root = Path(out_dir) / "boards"
     written: list[str] = []
@@ -159,6 +208,13 @@ def generate_static(
         for kind in ACHIEVEMENT_KINDS:
             payload = achievement_service.list_achievements(conn, kind)
             emit(f"ach/{kind}.json", payload)
+
+        # Per-plugin detail + series files (the bulk: ~12k x 2). Written
+        # after the boards so a partly-finished plugin sweep never blocks
+        # board serving; each file is atomic on its own.
+        n = generate_plugins(conn, out_dir, series_days=SERIES_DAYS)
+        if stats is not None:
+            stats["plugins"] = n
     finally:
         if own_conn:
             conn.close()
@@ -176,10 +232,13 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
 
     npm_dir = Path(args.npm_dir) if Path(args.npm_dir).is_dir() else None
-    files = generate_static(args.db, args.out, npm_dir=npm_dir)
-    print(f"static gen: wrote {len(files)} files under {args.out}")
+    stats: dict[str, int] = {}
+    files = generate_static(args.db, args.out, npm_dir=npm_dir, stats=stats)
+    print(f"static gen: wrote {len(files)} board files under {args.out}")
     for rel in files:
         print(f"  {rel}")
+    if "plugins" in stats:
+        print(f"static gen: wrote {stats['plugins']} plugin detail+series pairs")
     return 0
 
 
