@@ -38,8 +38,15 @@ from pathlib import Path
 from typing import Any
 
 from .config import get_settings
-from .services import achievement as achievement_service
 from .services import ranking
+
+# Achievements are part of an in-progress feature; the module may be absent
+# on deployments that predate it. Skip those files gracefully instead of
+# failing the whole daily generation.
+try:
+    from .services import achievement as achievement_service
+except ImportError:  # pragma: no cover - depends on deployment vintage
+    achievement_service = None  # type: ignore[assignment]
 
 # (board_name, window) pairs rendered without a category filter. ``None``
 # window means the board ignores the parameter (total/velocity/rookie).
@@ -55,7 +62,9 @@ BOARD_FILES: tuple[tuple[str, int | None], ...] = (
 )
 
 NPM_RANGES: tuple[str, ...] = ranking.NPM_RANGES
-ACHIEVEMENT_KINDS: tuple[str, ...] = achievement_service.KINDS
+ACHIEVEMENT_KINDS: tuple[str, ...] = (
+    achievement_service.KINDS if achievement_service is not None else ()
+)
 
 _SAFE_NAME = re.compile(r"[^a-zA-Z0-9_-]+")
 

@@ -11,6 +11,8 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
+import pytest
+
 from backend.app.db import connect, init_db
 from backend.app.services import achievement as achievement_service
 from backend.app.services import ranking
@@ -78,6 +80,7 @@ def test_category_files_equal_filtered_total_board(tmp_path: Path, db):
 
 
 def test_achievement_files_match_service(tmp_path: Path, db):
+    pytest.importorskip("backend.app.services.achievement")
     db_path, conn = _build_db(tmp_path, db)
     out = tmp_path / "static"
     files = generate_static(db_path, out, npm_dir=None, conn=conn)
