@@ -116,12 +116,12 @@ export const api = {
   },
   categories: () => get<CategoriesResponse>('/api/v1/categories'),
   // Detail/series live as static JSON regenerated daily alongside the boards
-  // (/static/plugins/<slug>.json). The 404 fallback covers plugins added
+  // (/static/boards/plugins/<slug>.json). The 404 fallback covers plugins added
   // between a deploy and the next generation run; anything worse surfaces.
   plugin: async (slug: string): Promise<PluginDetail> => {
     const enc = encodeURIComponent(slug);
     try {
-      return await get<PluginDetail>(`/static/plugins/${enc}.json`);
+      return await get<PluginDetail>(`/static/boards/plugins/${enc}.json`);
     } catch (err) {
       if (err instanceof ApiError && err.status === 404) {
         return get<PluginDetail>(`/api/v1/plugins/${enc}`);
@@ -135,7 +135,7 @@ export const api = {
       // The static artifact is the 90-day curve (the widest window the UI
       // offers); shorter ranges slice the tail client-side, matching what
       // the API returns for days=N.
-      const full = await get<SeriesResponse>(`/static/plugins/${enc}.series.json`);
+      const full = await get<SeriesResponse>(`/static/boards/plugins/${enc}.series.json`);
       // Match the API's SQL cutoff (date > as_of - N days) instead of a raw
       // point count, so calendar gaps behave identically.
       const last = full.items.length ? full.items[full.items.length - 1].date : null;
