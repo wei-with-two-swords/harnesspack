@@ -4487,7 +4487,7 @@
    "slug": "6starlong-dsh-plugins",
    "name": "dsh-plugins",
    "category": "tools",
-   "npm": "@6starlong/dsh-disk-cleanup",
+   "npm": "",
    "harness": "dsh",
    "url": "https://github.com/6starlong/dsh-plugins",
    "note": ""
@@ -11970,6 +11970,17 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/apollodsh/dsh-session-forward",
+   "note": ""
+  },
+  {
+   "owner": "AporiFell",
+   "repo": "dsh-lessons",
+   "slug": "aporifell-dsh-lessons",
+   "name": "dsh-lessons",
+   "category": "agi",
+   "npm": "dsh-lessons",
+   "harness": "dsh",
+   "url": "https://github.com/AporiFell/dsh-lessons",
    "note": ""
   },
   {
@@ -32441,17 +32452,6 @@
    "npm": "onekey-models",
    "harness": "dsh",
    "url": "https://github.com/du-yuxuan/OneKey-Models",
-   "note": ""
-  },
-  {
-   "owner": "duahciM",
-   "repo": "dsh-lessons",
-   "slug": "duahcim-dsh-lessons",
-   "name": "dsh-lessons",
-   "category": "agi",
-   "npm": "dsh-lessons",
-   "harness": "dsh",
-   "url": "https://github.com/duahciM/dsh-lessons",
    "note": ""
   },
   {
@@ -88236,6 +88236,17 @@
    "note": ""
   },
   {
+   "owner": "not-average-joe",
+   "repo": "dsh-mindwrite",
+   "slug": "not-average-joe-dsh-mindwrite",
+   "name": "dsh-mindwrite",
+   "category": "docs",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/not-average-joe/dsh-mindwrite",
+   "note": ""
+  },
+  {
    "owner": "Notch-da",
    "repo": "dsh-c-cleaner",
    "slug": "notch-da-dsh-c-cleaner",
@@ -105965,6 +105976,17 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/shenkonghui/dsh-worktree-manager",
+   "note": ""
+  },
+  {
+   "owner": "shenlongze",
+   "repo": "dsh-ops-kit",
+   "slug": "shenlongze-dsh-ops-kit",
+   "name": "dsh-ops-kit",
+   "category": "remote",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/shenlongze/dsh-ops-kit",
    "note": ""
   },
   {

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T00:11:18Z",
+ "updated_at": "2026-12-01T02:12:22Z",
  "aliases": {
   "1250589385/dsh-quick-send": {
    "owner": "Raysnows",
@@ -304,6 +304,14 @@
    "slug": "doctorpancode-ncm-player5",
    "source": "snapshot-html-url",
    "detected_at": "2026-11-20T02:07:26Z"
+  },
+  "duahcim/dsh-lessons": {
+   "owner": "AporiFell",
+   "repo": "dsh-lessons",
+   "url": "https://github.com/AporiFell/dsh-lessons",
+   "slug": "aporifell-dsh-lessons",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-01T02:12:11Z"
   },
   "elk-9527/dsh-auto-archive": {
    "owner": "StanElka",
@@ -847,7 +855,7 @@
    "url": "https://github.com/shinji00222/dsh-persona-twin-bot",
    "slug": "shinji00222-dsh-persona-twin-bot",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-01T00:11:15Z"
+   "detected_at": "2026-12-01T02:12:19Z"
   },
   "songoao25/dsh-chatgpt-subscription": {
    "owner": "songoao25",
