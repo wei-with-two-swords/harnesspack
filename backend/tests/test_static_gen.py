@@ -16,7 +16,11 @@ import pytest
 from backend.app.db import connect, init_db
 from backend.app.services import achievement as achievement_service
 from backend.app.services import ranking
-from backend.app.static_gen import BOARD_FILES, generate_static
+from backend.app.static_gen import (
+    BOARD_FILES,
+    generate_achievements_static,
+    generate_static,
+)
 
 # The shared fixture builds snapshots for these days (conftest.SNAPSHOT_DAYS);
 # duplicated as a literal because the tests directory is not a package.
@@ -198,42 +202,33 @@ def test_plugin_files_skip_absent_slug(tmp_path: Path, db):
     assert not list(out.rglob("*.tmp"))
 
 
-def test_plugin_detail_and_series_files_match_service(tmp_path: Path, db):
+def test_achievements_only_regeneration_matches_service(tmp_path: Path, db):
+    """The settlement-path refresh writes exactly the four ach files,
+    semantically identical to the full sweep's output."""
+    pytest.importorskip("backend.app.services.achievement")
     db_path, conn = _build_db(tmp_path, db)
+    full_out = tmp_path / "static"
+    generate_static(db_path, full_out, npm_dir=None, conn=conn)
+    conn.close()
+
+    # Fresh output dir: only the ach files must appear.
+    ach_out = tmp_path / "static-ach"
+    files = generate_achievements_static(db_path, ach_out)
+    assert files == sorted(f"boards/ach/{k}.json" for k in achievement_service.KINDS)
+    assert not list(ach_out.rglob("*.tmp")), "atomic write left tmp files"
+    for kind in achievement_service.KINDS:
+        full = _strip_volatile(_read(full_out / "boards" / "ach" / f"{kind}.json"))
+        only = _strip_volatile(_read(ach_out / "boards" / "ach" / f"{kind}.json"))
+        assert only == full, kind
+
+
+def test_achievements_static_noop_without_achievement_module(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+):
+    """If the optional achievement module is absent, refresh degrades to a no-op."""
+    import backend.app.static_gen as sg
+
+    monkeypatch.setattr(sg, "achievement_service", None)
     out = tmp_path / "static"
-    stats: dict[str, int] = {}
-    generate_static(db_path, out, npm_dir=None, conn=conn, stats=stats)
-
-    slugs = [
-        r["slug"] for r in conn.execute("SELECT slug FROM plugins WHERE status='active'")
-    ]
-    assert stats.get("plugins") == len(slugs), stats
-    for slug in slugs:
-        detail = ranking.plugin_detail(conn, slug)
-        assert detail is not None, slug
-        expected_detail = {**detail, "generated_at": _read(
-            out / "boards" / "plugins" / f"{slug}.json")["generated_at"]}
-        assert _read(out / "boards" / "plugins" / f"{slug}.json") == expected_detail, slug
-
-        points = ranking.series(conn, slug, days=90)
-        expected_series = {
-            "slug": slug,
-            "days": 90,
-            "as_of": ranking.latest_date(conn),
-            "items": points or [],
-        }
-        actual = _read(out / "boards" / "plugins" / f"{slug}.series.json")
-        assert {k: v for k, v in actual.items() if k != "generated_at"} == expected_series, slug
-
-
-def test_plugin_files_skip_absent_slug(tmp_path: Path, db):
-    """A slug that vanished between listing and render must not crash the run."""
-    db_path, conn = _build_db(tmp_path, db)
-    out = tmp_path / "static"
-    stats: dict[str, int] = {}
-    generate_static(db_path, out, npm_dir=None, conn=conn, stats=stats)
-    # All fixture slugs are active, so every one has both files.
-    for slug in ("alpha-one", "beta-two"):
-        assert (out / "boards" / "plugins" / f"{slug}.json").exists()
-        assert (out / "boards" / "plugins" / f"{slug}.series.json").exists()
-    assert not list(out.rglob("*.tmp"))
+    assert generate_achievements_static(tmp_path / "missing.db", out) == []
+    assert not (out / "boards" / "ach").exists()

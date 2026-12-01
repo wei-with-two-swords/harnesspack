@@ -241,6 +241,17 @@ def cmd_settle_achievements(args: argparse.Namespace) -> int:
     finally:
         conn.close()
     _print(result)
+    # Refresh the static ach/*.json champion files so a newly settled period
+    # is visible immediately; the full sweep only runs in the morning chain.
+    # Non-fatal: settlement is already committed, and tomorrow's sweep would
+    # catch up anyway.
+    try:
+        from .static_gen import generate_achievements_static
+
+        files = generate_achievements_static(settings.db_path, settings.static_dir)
+        print(f"static gen: refreshed {len(files)} achievement board files")
+    except Exception as exc:  # noqa: BLE001 - static refresh must not fail settlement
+        print(f"warning: achievement static refresh failed: {exc}", file=sys.stderr)
     return 0
 
 

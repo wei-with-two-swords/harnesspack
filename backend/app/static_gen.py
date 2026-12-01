@@ -222,6 +222,49 @@ def generate_static(
     return sorted(written)
 
 
+def generate_achievements_static(
+    db_path: str | Path,
+    out_dir: str | Path,
+    conn: sqlite3.Connection | None = None,
+) -> list[str]:
+    """Re-render only the ``ach/<kind>.json`` champion files.
+
+    Lightweight companion to :func:`generate_static` for the settlement
+    path: a monthly/yearly settlement must be visible on the frontend
+    immediately, but the full sweep (detail+series for every plugin)
+    takes hours and only runs in the morning chain.
+
+    Args:
+        db_path: Path to the SQLite database (ignored when ``conn`` given).
+        out_dir: Output directory (files land in ``boards/ach/`` beneath it).
+        conn: Reuse an existing connection (tests); otherwise a short-lived
+            read-only connection is opened.
+
+    Returns:
+        Sorted list of written paths, relative to ``out_dir``.
+    """
+    if achievement_service is None:
+        return []
+    out_root = Path(out_dir) / "boards"
+    stamp = _generated_at()
+    written: list[str] = []
+    own_conn = conn is None
+    if own_conn:
+        conn = sqlite3.connect(f"file:{db_path}?mode=ro", uri=True)
+        conn.row_factory = sqlite3.Row
+    assert conn is not None
+    try:
+        for kind in ACHIEVEMENT_KINDS:
+            payload = achievement_service.list_achievements(conn, kind)
+            body = {**payload, "total": len(payload.get("items") or []), "generated_at": stamp}
+            _dump(out_root / "ach" / f"{kind}.json", body)
+            written.append(f"boards/ach/{kind}.json")
+    finally:
+        if own_conn:
+            conn.close()
+    return sorted(written)
+
+
 def main(argv: list[str] | None = None) -> int:
     """CLI entry: ``python -m backend.app.static_gen [--db X] [--out Y]``."""
     parser = argparse.ArgumentParser(description="Render static board JSON files")
