@@ -17825,6 +17825,17 @@
    "note": ""
   },
   {
+   "owner": "bluefateludi",
+   "repo": "dsh-token-seismograph",
+   "slug": "bluefateludi-dsh-token-seismograph",
+   "name": "dsh-token-seismograph",
+   "category": "usage",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/bluefateludi/dsh-token-seismograph",
+   "note": ""
+  },
+  {
    "owner": "BlueOcean3214",
    "repo": "dsh-handoff-session",
    "slug": "blueocean3214-dsh-handoff-session",
@@ -34469,6 +34480,17 @@
   },
   {
    "owner": "elegant01",
+   "repo": "dsh-library",
+   "slug": "elegant01-dsh-library",
+   "name": "dsh-wb-desk",
+   "category": "docs",
+   "npm": "dsh-wb-desk",
+   "harness": "dsh",
+   "url": "https://github.com/elegant01/dsh-library",
+   "note": ""
+  },
+  {
+   "owner": "elegant01",
    "repo": "dsh-mcp-connectors",
    "slug": "elegant01-dsh-mcp-connectors",
    "name": "dsh-mcp-connectors",
@@ -34498,17 +34520,6 @@
    "npm": "dsh-scalpel",
    "harness": "dsh",
    "url": "https://github.com/elegant01/dsh-scalpel",
-   "note": ""
-  },
-  {
-   "owner": "elegant01",
-   "repo": "dsh-wb-desk",
-   "slug": "elegant01-dsh-wb-desk",
-   "name": "dsh-wb-desk",
-   "category": "docs",
-   "npm": "dsh-wb-desk",
-   "harness": "dsh",
-   "url": "https://github.com/elegant01/dsh-wb-desk",
    "note": ""
   },
   {
@@ -45722,6 +45733,17 @@
   },
   {
    "owner": "handelxh",
+   "repo": "dsh-synology-nas",
+   "slug": "handelxh-dsh-synology-nas",
+   "name": "dsh-synology-nas",
+   "category": "remote",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/handelxh/dsh-synology-nas",
+   "note": ""
+  },
+  {
+   "owner": "handelxh",
    "repo": "dsh-zed-cc-workbench",
    "slug": "handelxh-dsh-zed-cc-workbench",
    "name": "dsh-zed-cc-workbench",
@@ -48919,6 +48941,17 @@
    "npm": "@himleoing/dsh-progress",
    "harness": "dsh",
    "url": "https://github.com/HimLeoing/dsh-progress",
+   "note": ""
+  },
+  {
+   "owner": "hindsightai",
+   "repo": "hindsight",
+   "slug": "hindsightai-hindsight",
+   "name": "hindsight",
+   "category": "memory",
+   "npm": "@vectorize-io/hindsight-coding-agents",
+   "harness": "dsh",
+   "url": "https://github.com/hindsightai/hindsight",
    "note": ""
   },
   {
@@ -63450,6 +63483,17 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/kiive357q/dsh-nekojishi-vn",
+   "note": ""
+  },
+  {
+   "owner": "kikokikoTHU",
+   "repo": "dsh-issue-tree",
+   "slug": "kikokikothu-dsh-issue-tree",
+   "name": "dsh-issue-tree",
+   "category": "tools",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/kikokikoTHU/dsh-issue-tree",
    "note": ""
   },
   {
@@ -101888,13 +101932,13 @@
   },
   {
    "owner": "renjiegod",
-   "repo": "dsh-godbot",
-   "slug": "renjiegod-dsh-godbot",
+   "repo": "godbot",
+   "slug": "renjiegod-godbot",
    "name": "dsh-godbot",
    "category": "workflow",
    "npm": "",
    "harness": "dsh",
-   "url": "https://github.com/renjiegod/dsh-godbot",
+   "url": "https://github.com/renjiegod/godbot",
    "note": ""
   },
   {
@@ -122028,17 +122072,6 @@
    "note": ""
   },
   {
-   "owner": "vectorize-io",
-   "repo": "hindsight",
-   "slug": "vectorize-io-hindsight",
-   "name": "hindsight",
-   "category": "memory",
-   "npm": "@vectorize-io/hindsight-coding-agents",
-   "harness": "dsh",
-   "url": "https://github.com/vectorize-io/hindsight",
-   "note": ""
-  },
-  {
    "owner": "Veduis",
    "repo": "dsh-workspace-tints",
    "slug": "veduis-dsh-workspace-tints",
@@ -122304,6 +122337,17 @@
   },
   {
    "owner": "veritaswiki",
+   "repo": "dsh-evolution",
+   "slug": "veritaswiki-dsh-evolution",
+   "name": "skill-evolution",
+   "category": "skill",
+   "npm": "skill-evolution",
+   "harness": "dsh",
+   "url": "https://github.com/veritaswiki/dsh-evolution",
+   "note": ""
+  },
+  {
+   "owner": "veritaswiki",
    "repo": "dsh-expert-panel",
    "slug": "veritaswiki-dsh-expert-panel",
    "name": "dsh-expert-panel",
@@ -122333,17 +122377,6 @@
    "npm": "dsh-sidebar-fold-native",
    "harness": "dsh",
    "url": "https://github.com/veritaswiki/dsh-sidebar-fold",
-   "note": ""
-  },
-  {
-   "owner": "veritaswiki",
-   "repo": "skill-evolution",
-   "slug": "veritaswiki-skill-evolution",
-   "name": "skill-evolution",
-   "category": "skill",
-   "npm": "skill-evolution",
-   "harness": "dsh",
-   "url": "https://github.com/veritaswiki/skill-evolution",
    "note": ""
   },
   {

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T00:11:24Z",
+ "updated_at": "2026-12-02T02:18:05Z",
  "aliases": {
   "1250589385/dsh-quick-send": {
    "owner": "Raysnows",
@@ -312,6 +312,14 @@
    "slug": "aporifell-dsh-lessons",
    "source": "snapshot-html-url",
    "detected_at": "2026-12-01T02:12:11Z"
+  },
+  "elegant01/dsh-wb-desk": {
+   "owner": "elegant01",
+   "repo": "dsh-library",
+   "url": "https://github.com/elegant01/dsh-library",
+   "slug": "elegant01-dsh-library",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-02T02:17:51Z"
   },
   "elk-9527/dsh-auto-archive": {
    "owner": "StanElka",
@@ -817,6 +825,14 @@
    "source": "snapshot-html-url",
    "detected_at": "2026-11-23T04:20:31Z"
   },
+  "renjiegod/dsh-godbot": {
+   "owner": "renjiegod",
+   "repo": "godbot",
+   "url": "https://github.com/renjiegod/godbot",
+   "slug": "renjiegod-godbot",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-02T02:18:00Z"
+  },
   "sayzwx/dsh-xingkong-theme": {
    "owner": "sayzwx",
    "repo": "dsh-custom-model",
@@ -855,7 +871,7 @@
    "url": "https://github.com/shinji00222/dsh-persona-twin-bot",
    "slug": "shinji00222-dsh-persona-twin-bot",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-02T00:11:21Z"
+   "detected_at": "2026-12-02T02:18:00Z"
   },
   "songoao25/dsh-chatgpt-subscription": {
    "owner": "songoao25",
@@ -904,6 +920,22 @@
    "slug": "tripo-developer-tripo3d-plugin-dsh",
    "source": "snapshot-html-url",
    "detected_at": "2026-11-20T02:08:22Z"
+  },
+  "vectorize-io/hindsight": {
+   "owner": "hindsightai",
+   "repo": "hindsight",
+   "url": "https://github.com/hindsightai/hindsight",
+   "slug": "hindsightai-hindsight",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-02T02:18:02Z"
+  },
+  "veritaswiki/skill-evolution": {
+   "owner": "veritaswiki",
+   "repo": "dsh-evolution",
+   "url": "https://github.com/veritaswiki/dsh-evolution",
+   "slug": "veritaswiki-dsh-evolution",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-02T02:18:02Z"
   },
   "vitas/dsh-web-search-openrouter": {
    "owner": "vitas",
