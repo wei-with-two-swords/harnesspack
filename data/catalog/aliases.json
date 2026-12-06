@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T07:37:37Z",
+ "updated_at": "2026-12-06T07:25:30Z",
  "aliases": {
   "1250589385/dsh-quick-send": {
    "owner": "Raysnows",
@@ -175,7 +175,7 @@
    "url": "https://github.com/AporiFell/dsh-PraxiFold",
    "slug": "aporifell-dsh-praxifold",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-05T07:37:23Z"
+   "detected_at": "2026-12-06T07:25:11Z"
   },
   "asthestarsfalll/dsh-answer-card": {
    "owner": "Asthestarsfalll",
@@ -273,6 +273,14 @@
    "source": "snapshot-html-url",
    "detected_at": "2026-11-20T02:07:04Z"
   },
+  "chenxy-dev/dsh-web-remote": {
+   "owner": "ChenXY-dev",
+   "repo": "dsh-palm-plugin",
+   "url": "https://github.com/ChenXY-dev/dsh-palm-plugin",
+   "slug": "chenxy-dev-dsh-palm-plugin",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-06T07:25:15Z"
+  },
   "chy1021653908/want-to-type": {
    "owner": "moon-ai-kingdom",
    "repo": "want-to-type",
@@ -312,6 +320,14 @@
    "slug": "ctianye-dsh-gearbox",
    "source": "snapshot-html-url",
    "detected_at": "2026-11-20T02:07:26Z"
+  },
+  "cuoduidui/dsh-plugin-capability-manager": {
+   "owner": "cuoduidui",
+   "repo": "dsh-capability-trimmer",
+   "url": "https://github.com/cuoduidui/dsh-capability-trimmer",
+   "slug": "cuoduidui-dsh-capability-trimmer",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-06T07:25:16Z"
   },
   "cxdyun/dsh-skills-marketplace": {
    "owner": "cxdywhb",
@@ -543,7 +559,7 @@
    "url": "https://github.com/jh-skd/dsh-session-fork",
    "slug": "jh-skd-dsh-session-fork",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-05T07:37:30Z"
+   "detected_at": "2026-12-06T07:25:21Z"
   },
   "jidekaixin2dian/dsh-context-budget": {
    "owner": "jidekaixin2dian",
@@ -873,6 +889,14 @@
    "source": "snapshot-html-url",
    "detected_at": "2026-11-29T01:40:25Z"
   },
+  "psyduck25/dsh-session-manager": {
+   "owner": "Miopsyduck",
+   "repo": "dsh-session-manager",
+   "url": "https://github.com/Miopsyduck/dsh-session-manager",
+   "slug": "miopsyduck-dsh-session-manager",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-06T07:25:25Z"
+  },
   "qcwygm/dsh-config-sync": {
    "owner": "QcWyGm",
    "repo": "dsh-config-sync-plugin",
@@ -967,7 +991,7 @@
    "url": "https://github.com/shinji00222/dsh-persona-twin-bot",
    "slug": "shinji00222-dsh-persona-twin-bot",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-05T07:37:34Z"
+   "detected_at": "2026-12-06T07:25:26Z"
   },
   "songoao25/dsh-chatgpt-subscription": {
    "owner": "songoao25",

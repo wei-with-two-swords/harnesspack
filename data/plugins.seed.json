@@ -1,6 +1,6 @@
 {
  "version": 7,
- "updated_at": "2026-12-05",
+ "updated_at": "2026-12-06",
  "source": "awesome-dsh-plugin catalog",
  "inclusion_rule": "名单与分类来自 awesome-dsh-plugin 精选清单（CC0-1.0，https://github.com/awesome-dsh-plugin/awesome-dsh-plugin），按其 data/plugins 条目收录、按仓库去重（子目录条目归一到仓库）；分类沿用上游 23 类。移除规则：上游删除、仓库 404/archived、90 天无 commit/release 且 star 无净增长（先进观察区）即退出榜单，历史曲线保留。另：GitHub topic 扫描发现的、上游尚未收录的仓库以 watch 观察条目并入（scripts/discover_topic.py），上游收录后自动升级为正式条目。",
  "plugins": [
@@ -7413,7 +7413,7 @@
    "slug": "acgnnsj-dsh-terminal-panel-prompt",
    "name": "dsh-terminal-panel-prompt",
    "category": "tools",
-   "npm": "",
+   "npm": "dsh-terminal-panel-prompt",
    "harness": "dsh",
    "url": "https://github.com/ACGNnsj/dsh-terminal-panel-prompt",
    "note": ""
@@ -18094,7 +18094,7 @@
    "slug": "bioaievolu-dsh-pane-find",
    "name": "dsh-pane-find",
    "category": "tools",
-   "npm": "",
+   "npm": "dsh-pane-find",
    "harness": "dsh",
    "url": "https://github.com/BioAIEvolu/dsh-pane-find",
    "note": ""
@@ -27231,13 +27231,13 @@
   },
   {
    "owner": "cuoduidui",
-   "repo": "dsh-plugin-capability-manager",
-   "slug": "cuoduidui-dsh-plugin-capability-manager",
+   "repo": "dsh-capability-trimmer",
+   "slug": "cuoduidui-dsh-capability-trimmer",
    "name": "dsh-plugin-capability-manager",
    "category": "tools",
    "npm": "",
    "harness": "dsh",
-   "url": "https://github.com/cuoduidui/dsh-plugin-capability-manager",
+   "url": "https://github.com/cuoduidui/dsh-capability-trimmer",
    "note": ""
   },
   {
@@ -38323,7 +38323,7 @@
    "slug": "fanyingnie2163663-weave-observatory",
    "name": "weave-observatory",
    "category": "ui",
-   "npm": "",
+   "npm": "dsh-client-ui-weave",
    "harness": "dsh",
    "url": "https://github.com/fanyingnie2163663/weave-observatory",
    "note": ""
@@ -72412,7 +72412,7 @@
    "slug": "lijianbin2-dsh-keynav",
    "name": "dsh-keynav",
    "category": "ui",
-   "npm": "",
+   "npm": "dsh-keynav",
    "harness": "dsh",
    "url": "https://github.com/lijianbin2/dsh-keynav",
    "note": ""
@@ -72423,7 +72423,7 @@
    "slug": "lijianbin2-dsh-next-auto-update",
    "name": "dsh-next-auto-update",
    "category": "dev",
-   "npm": "",
+   "npm": "dsh-next-auto-update",
    "harness": "dsh",
    "url": "https://github.com/lijianbin2/dsh-next-auto-update",
    "note": ""
@@ -85783,6 +85783,17 @@
    "note": ""
   },
   {
+   "owner": "Miopsyduck",
+   "repo": "dsh-session-manager",
+   "slug": "miopsyduck-dsh-session-manager",
+   "name": "dsh-session-manager",
+   "category": "session",
+   "npm": "@psyduck25/dsh-session-manager",
+   "harness": "dsh",
+   "url": "https://github.com/Miopsyduck/dsh-session-manager",
+   "note": ""
+  },
+  {
    "owner": "miorin-chan",
    "repo": "dsh-next-actions",
    "slug": "miorin-chan-dsh-next-actions",
@@ -87647,7 +87658,7 @@
    "slug": "morning-start-dsh-code-toolkit",
    "name": "dsh-code-toolkit",
    "category": "git",
-   "npm": "@morning-start/dsh-code-toolkit",
+   "npm": "",
    "harness": "dsh",
    "url": "https://github.com/morning-start/dsh-code-toolkit",
    "note": ""
@@ -100886,17 +100897,6 @@
    "note": ""
   },
   {
-   "owner": "psyduck25",
-   "repo": "dsh-session-manager",
-   "slug": "psyduck25-dsh-session-manager",
-   "name": "dsh-session-manager",
-   "category": "session",
-   "npm": "@psyduck25/dsh-session-manager",
-   "harness": "dsh",
-   "url": "https://github.com/psyduck25/dsh-session-manager",
-   "note": ""
-  },
-  {
    "owner": "ptilroko",
    "repo": "dsh-tool-picker",
    "slug": "ptilroko-dsh-tool-picker",
@@ -101122,7 +101122,7 @@
    "slug": "pygent-ai-lara-dsh",
    "name": "lara-dsh",
    "category": "agi",
-   "npm": "",
+   "npm": "lara-dsh",
    "harness": "dsh",
    "url": "https://github.com/pygent-ai/lara-dsh",
    "note": ""
@@ -119140,7 +119140,7 @@
    "slug": "sweeete-six-step",
    "name": "six-step",
    "category": "workflow",
-   "npm": "",
+   "npm": "dsh-six-step",
    "harness": "dsh",
    "url": "https://github.com/sweeete/six-step",
    "note": ""
@@ -119624,7 +119624,7 @@
    "slug": "t-splines-dsh-lite",
    "name": "dsh-lite",
    "category": "ui",
-   "npm": "",
+   "npm": "dsh-lite",
    "harness": "dsh",
    "url": "https://github.com/T-splines/dsh-lite",
    "note": ""
@@ -120163,7 +120163,7 @@
    "slug": "tanhonn-dsh-plantuml",
    "name": "dsh-plantuml",
    "category": "ui",
-   "npm": "",
+   "npm": "@tanhonn/dsh-plantuml",
    "harness": "dsh",
    "url": "https://github.com/TanHonN/dsh-plantuml",
    "note": ""
@@ -120581,7 +120581,7 @@
    "slug": "tatacrayon-dsh-rampart",
    "name": "dsh-rampart",
    "category": "dev",
-   "npm": "",
+   "npm": "dsh-rampart",
    "harness": "dsh",
    "url": "https://github.com/tataCrayon/dsh-rampart",
    "note": ""
@@ -127687,7 +127687,7 @@
    "slug": "vtoropov1337-dsh-voice-input-ru",
    "name": "dsh-voice-input-ru",
    "category": "voice",
-   "npm": "",
+   "npm": "dsh-voice-input-ru",
    "harness": "dsh",
    "url": "https://github.com/VToropov1337/dsh-voice-input-ru",
    "note": ""
@@ -138599,7 +138599,7 @@
    "slug": "xkshct198570-dsh-persona-hub",
    "name": "dsh-persona-hub",
    "category": "identity",
-   "npm": "",
+   "npm": "dsh-persona-hub",
    "harness": "dsh",
    "url": "https://github.com/xkshct198570/dsh-persona-hub",
    "note": ""
@@ -138610,7 +138610,7 @@
    "slug": "xkshct198570-dsh-tied-memory",
    "name": "dsh-tied-memory",
    "category": "memory",
-   "npm": "",
+   "npm": "dsh-tied-memory",
    "harness": "dsh",
    "url": "https://github.com/xkshct198570/dsh-tied-memory",
    "note": ""
