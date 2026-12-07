@@ -15,5 +15,9 @@ EnvironmentFile=/etc/harnesspack.env
 ExecStart=/usr/bin/bash /opt/harnesspack/deploy/scripts/capture.sh
 # capture (GitHub pull + ingest) now includes the full static generation:
 # ~13k plugin detail+series JSON files take ~1h on this 1-core box.
+# MemoryMax (NOT MemoryHigh -- a soft limit deadlocked this box on 11-30):
+# static_gen peaks at ~345MB; capping it keeps a runaway sweep from
+# triggering a GLOBAL oom that freezes the whole 1GB box (2026-12-06).
 TimeoutStartSec=10800
+MemoryMax=460M
 Nice=10
