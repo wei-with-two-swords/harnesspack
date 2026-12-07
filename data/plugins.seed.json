@@ -9668,7 +9668,7 @@
    "slug": "akslcw-negative-ledger",
    "name": "dsh-negative-ledger",
    "category": "memory",
-   "npm": "@akslcw/dsh-negative-ledger",
+   "npm": "",
    "harness": "dsh",
    "url": "https://github.com/akslcw/negative-ledger",
    "note": ""
@@ -14090,7 +14090,7 @@
    "slug": "atorber-dsh-connect-godagent",
    "name": "dsh-connect-godagent",
    "category": "model",
-   "npm": "dsh-connect-godagent",
+   "npm": "@dsh-pro/dsh-connect-godagent",
    "harness": "dsh",
    "url": "https://github.com/atorber/dsh-connect-godagent",
    "note": ""
@@ -20085,7 +20085,7 @@
    "slug": "bytedd-dsh-feishu-prompt-library",
    "name": "dsh-plugin-feishu-prompt-library",
    "category": "tools",
-   "npm": "dsh-plugin-feishu-prompt-library",
+   "npm": "",
    "harness": "dsh",
    "url": "https://github.com/bytedd/dsh-feishu-prompt-library",
    "note": ""
@@ -35298,7 +35298,7 @@
    "slug": "echouniverse-dsh-zoteroplugin",
    "name": "dsh-zoteroplugin",
    "category": "tools",
-   "npm": "",
+   "npm": "@hanxu131/dsh-zotero",
    "harness": "dsh",
    "url": "https://github.com/ECHOUniverse/dsh-zoteroplugin",
    "note": ""
@@ -37069,7 +37069,7 @@
    "slug": "eternalsparks-dsh-image-search",
    "name": "dsh-image-search",
    "category": "browser",
-   "npm": "",
+   "npm": "@eternalsparks/dsh-image-search",
    "harness": "dsh",
    "url": "https://github.com/EternalSparks/dsh-image-search",
    "note": ""
@@ -45484,7 +45484,7 @@
    "slug": "gougou1993-dsh-mysql-client",
    "name": "dsh-mysql-client",
    "category": "dev",
-   "npm": "",
+   "npm": "@oakzhong/dsh-mysql-client",
    "harness": "dsh",
    "url": "https://github.com/gougou1993/dsh-mysql-client",
    "note": ""
@@ -45495,7 +45495,7 @@
    "slug": "gougou1993-dsh-off-duty",
    "name": "dsh-off-duty",
    "category": "tools",
-   "npm": "",
+   "npm": "@oakzhong/dsh-off-duty",
    "harness": "dsh",
    "url": "https://github.com/gougou1993/dsh-off-duty",
    "note": ""
@@ -45506,7 +45506,7 @@
    "slug": "gougou1993-dsh-redis-client",
    "name": "dsh-redis-client",
    "category": "dev",
-   "npm": "",
+   "npm": "@oakzhong/dsh-redis-client",
    "harness": "dsh",
    "url": "https://github.com/gougou1993/dsh-redis-client",
    "note": ""
@@ -45517,7 +45517,7 @@
    "slug": "gougou1993-dsh-tree-new-bee-api-client",
    "name": "dsh-tree-new-bee-api-client",
    "category": "dev",
-   "npm": "",
+   "npm": "@oakzhong/dsh-tree-new-bee-api-client",
    "harness": "dsh",
    "url": "https://github.com/gougou1993/dsh-tree-new-bee-api-client",
    "note": ""
@@ -63700,7 +63700,7 @@
    "slug": "jyz48prsbr-netizen-dsh-chatglm-link",
    "name": "dsh-chatglm-link",
    "category": "browser",
-   "npm": "",
+   "npm": "dsh-chatglm-link",
    "harness": "dsh",
    "url": "https://github.com/jyz48prsbr-netizen/dsh-chatglm-link",
    "note": ""
@@ -63711,7 +63711,7 @@
    "slug": "jyz48prsbr-netizen-dsh-gilded-sidebar",
    "name": "dsh-gilded-sidebar",
    "category": "theme",
-   "npm": "",
+   "npm": "dsh-gilded-sidebar",
    "harness": "dsh",
    "url": "https://github.com/jyz48prsbr-netizen/dsh-gilded-sidebar",
    "note": ""
@@ -63722,7 +63722,7 @@
    "slug": "jyz48prsbr-netizen-dsh-llm-effort-zh",
    "name": "dsh-llm-effort-zh",
    "category": "theme",
-   "npm": "",
+   "npm": "dsh-llm-effort-zh",
    "harness": "dsh",
    "url": "https://github.com/jyz48prsbr-netizen/dsh-llm-effort-zh",
    "note": ""
@@ -63733,7 +63733,7 @@
    "slug": "jyz48prsbr-netizen-dsh-mimo-studio-link",
    "name": "dsh-mimo-studio-link",
    "category": "browser",
-   "npm": "",
+   "npm": "dsh-mimo-studio-link",
    "harness": "dsh",
    "url": "https://github.com/jyz48prsbr-netizen/dsh-mimo-studio-link",
    "note": ""
@@ -63744,7 +63744,7 @@
    "slug": "jyz48prsbr-netizen-dsh-my-rules",
    "name": "dsh-my-rules",
    "category": "workflow",
-   "npm": "",
+   "npm": "dsh-my-rules-plugin",
    "harness": "dsh",
    "url": "https://github.com/jyz48prsbr-netizen/dsh-my-rules",
    "note": ""
@@ -63755,7 +63755,7 @@
    "slug": "jyz48prsbr-netizen-dsh-plugin-autoupdate",
    "name": "dsh-plugin-autoupdate",
    "category": "dev",
-   "npm": "",
+   "npm": "dsh-plugin-autoupdater",
    "harness": "dsh",
    "url": "https://github.com/jyz48prsbr-netizen/dsh-plugin-autoupdate",
    "note": ""
@@ -63766,7 +63766,7 @@
    "slug": "jyz48prsbr-netizen-dsh-prompt-enhancer",
    "name": "dsh-prompt-enhancer",
    "category": "ui",
-   "npm": "",
+   "npm": "dsh-prompt-enhancer-workbuddy",
    "harness": "dsh",
    "url": "https://github.com/jyz48prsbr-netizen/dsh-prompt-enhancer",
    "note": ""
@@ -63777,7 +63777,7 @@
    "slug": "jyz48prsbr-netizen-dsh-screen-control",
    "name": "dsh-screen-control",
    "category": "tools",
-   "npm": "",
+   "npm": "dsh-screen-control",
    "harness": "dsh",
    "url": "https://github.com/jyz48prsbr-netizen/dsh-screen-control",
    "note": ""
@@ -63788,7 +63788,7 @@
    "slug": "jyz48prsbr-netizen-dsh-sidebar-entry-toggle",
    "name": "dsh-sidebar-entry-toggle",
    "category": "ui",
-   "npm": "",
+   "npm": "dsh-sidebar-entry-toggle",
    "harness": "dsh",
    "url": "https://github.com/jyz48prsbr-netizen/dsh-sidebar-entry-toggle",
    "note": ""
@@ -63799,7 +63799,7 @@
    "slug": "jyz48prsbr-netizen-dsh-sidebar-refresh",
    "name": "dsh-sidebar-refresh",
    "category": "ui",
-   "npm": "",
+   "npm": "dsh-sidebar-refresh",
    "harness": "dsh",
    "url": "https://github.com/jyz48prsbr-netizen/dsh-sidebar-refresh",
    "note": ""
@@ -63810,7 +63810,7 @@
    "slug": "jyz48prsbr-netizen-dsh-web-link",
    "name": "dsh-web-link",
    "category": "browser",
-   "npm": "",
+   "npm": "dsh-web-link",
    "harness": "dsh",
    "url": "https://github.com/jyz48prsbr-netizen/dsh-web-link",
    "note": ""
@@ -80838,7 +80838,7 @@
    "slug": "lzzut-tarot-astrology",
    "name": "tarot-astrology",
    "category": "skill",
-   "npm": "",
+   "npm": "dsh-tarot-astrology",
    "harness": "dsh",
    "url": "https://github.com/lzzut/tarot-astrology",
    "note": ""
@@ -85722,7 +85722,7 @@
    "slug": "miopsyduck-dsh-session-manager",
    "name": "dsh-session-manager",
    "category": "session",
-   "npm": "@psyduck25/dsh-session-manager",
+   "npm": "",
    "harness": "dsh",
    "url": "https://github.com/Miopsyduck/dsh-session-manager",
    "note": ""
@@ -98526,7 +98526,7 @@
    "slug": "perrylink-dsh-research-suite",
    "name": "dsh-research-suite",
    "category": "tools",
-   "npm": "dsh-research-suite-plugin",
+   "npm": "@perrylink/dsh-research-suite",
    "harness": "dsh",
    "url": "https://github.com/PerryLink/dsh-research-suite",
    "note": ""
@@ -104961,7 +104961,7 @@
    "slug": "refreshing-czq-dsh-my-plugins",
    "name": "dsh-my-plugins",
    "category": "ui",
-   "npm": "",
+   "npm": "@zching_chen_/dsh-my-plugins",
    "harness": "dsh",
    "url": "https://github.com/Refreshing-CZQ/dsh-my-plugins",
    "note": ""
@@ -136696,7 +136696,7 @@
    "slug": "xiaomanla2026-dsh-xiaoman-sing",
    "name": "dsh-xiaoman-sing",
    "category": "voice",
-   "npm": "dsh-xiaoman-sing",
+   "npm": "",
    "harness": "dsh",
    "url": "https://github.com/xiaomanla2026/dsh-xiaoman-sing",
    "note": ""
@@ -136707,7 +136707,7 @@
    "slug": "xiaomanla2026-dsh-xiaoman-sing-qq",
    "name": "dsh-xiaoman-sing-qq",
    "category": "voice",
-   "npm": "dsh-xiaoman-sing-qq",
+   "npm": "dsh-xiaoman-cover-qq",
    "harness": "dsh",
    "url": "https://github.com/xiaomanla2026/dsh-xiaoman-sing-qq",
    "note": ""
