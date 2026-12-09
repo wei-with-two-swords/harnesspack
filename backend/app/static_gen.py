@@ -75,7 +75,7 @@ _SAFE_NAME = re.compile(r"[^a-zA-Z0-9_-]+")
 
 
 def _safe_component(name: str) -> str:
-    """Filesystem-safe slug for category names (mirrors og_cache rules)."""
+    """Filesystem-safe slug for category names."""
     cleaned = _SAFE_NAME.sub("-", name).strip("-")
     return cleaned or "other"
 

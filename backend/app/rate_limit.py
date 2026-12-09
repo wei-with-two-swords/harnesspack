@@ -28,9 +28,7 @@ EXEMPT_PATHS = frozenset(
     }
 )
 
-#: Image endpoints are much more expensive than JSON, so they get their own,
-#: smaller bucket (a social crawler fetching a preview must not drain the API).
-OG_PREFIX = "/og/"
+#: Community writes get dedicated buckets.
 COMMUNITY_PREFIX = "/api/community/"
 
 MAX_TRACKED_CLIENTS = 20_000
@@ -134,7 +132,6 @@ def install_rate_limit(
     app: Any,
     *,
     general_per_minute: int,
-    og_per_minute: int,
     api_anon_per_minute: int = 10,
     api_anon_per_day: int = 50,
     api_auth_per_minute: int = 50,
@@ -148,9 +145,8 @@ def install_rate_limit(
     community_like_per_minute: int = 30,
     community_like_per_day: int = 300,
 ) -> None:
-    """Attach middleware: page/image brakes plus the two-tier API quota."""
+    """Attach middleware: page brake plus the two-tier API quota."""
     general = SlidingWindowLimiter(general_per_minute)
-    images = SlidingWindowLimiter(og_per_minute)
     anon_minute = SlidingWindowLimiter(api_anon_per_minute)
     anon_day = DailyLimiter(api_anon_per_day)
     auth_minute = SlidingWindowLimiter(api_auth_per_minute)
@@ -252,12 +248,6 @@ def install_rate_limit(
                 return _deny(f"{tier}-minute", minute.limit, int(minute.window), minute_retry)
             if not day_ok:
                 return _deny(f"{tier}-day", day.limit, 86_400, day_retry)
-            return await call_next(request)
-
-        if path.startswith(OG_PREFIX):
-            allowed, retry_after = images.check(f"{ip}:img")
-            if not allowed:
-                return _deny("image", images.limit, int(images.window), retry_after)
             return await call_next(request)
 
         allowed, retry_after = general.check(f"{ip}:page")

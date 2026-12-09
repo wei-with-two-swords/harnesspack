@@ -57,7 +57,7 @@ SPA 的抓取信息由后端注入（`backend/app/main.py` 的 SPA handler + `ba
 - 每个公开路由都有独立的 `<title>`、`meta description`、canonical 与 Open Graph / Twitter 卡片；
 - 首页注入 WebSite + Dataset JSON-LD，榜单注入 ItemList，插件详情注入 SoftwareApplication + BreadcrumbList；
 - 未知插件/榜单/分类返回 404 + `noindex`，`/compare` 恒为 `noindex`（参数页）；
-- 首页与通用页共用 `/og/site.png`（1200×630，按快照日缓存）；
+- 首页与通用页共用 `/og/site.png`（1200×630 预制静态卡片，插件页同样返回该卡片）；
 - `sitemap.xml` 覆盖全部在册插件、六个榜单、23 个分类与静态页；`robots.txt` 禁止抓取 `/api/`。
 
 ## 抓取
@@ -138,7 +138,7 @@ v1 列表统一返回 `{items, total, as_of}`（社区列表返回 `{items, tota
 ## 徽章、分享图与订阅
 
 - README 徽章：![](https://harnesspack.dev/badge/<slug>.svg)，显示总榜名次与今日增量。
-- 分享图：https://harnesspack.dev/og/<slug>.png（1200×630，服务端生成并缓存）。
+- 分享图：https://harnesspack.dev/og/<slug>.png（1200×630 预制通用卡片，所有页面共用）。
 - RSS：https://harnesspack.dev/feed.xml（竞速榜前 20 + 最近名单变更）。
 - 提交插件：https://harnesspack.dev/about#submit，名单与分类以上游 awesome-dsh-plugin 为准。
 
@@ -155,7 +155,7 @@ v1 列表统一返回 `{items, total, as_of}`（社区列表返回 `{items, tota
 - 代码：MIT，见 `LICENSE`。
 - 每日快照（`data/snapshots/`）：CC BY 4.0，转载需署名并链接 `https://harnesspack.dev`，详见 `DATA-LICENSE.md`。
 - 站点文案、图表与模板：CC BY-NC 4.0，禁止整体复制成竞争站点。
-- API 默认每 IP 每分钟 120 次（`/og/` 20 次），超限返回 `429` + `Retry-After`；批量数据请直接读仓库里的快照文件。
+- API 默认每 IP 每分钟 120 次，超限返回 `429` + `Retry-After`；批量数据请直接读仓库里的快照文件。
 - 完整条款：https://harnesspack.dev/about#terms
 
 

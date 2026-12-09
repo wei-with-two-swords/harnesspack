@@ -1,25 +1,26 @@
 """Share/embed endpoints: SVG badge, OG image and RSS feed.
 
 Everything here is derived from the same snapshot data as the API; nothing is
-stored separately, so a board change is reflected on the next request. OG images
-are cached on disk with a content hash and bounded, serialized generation (see
-:mod:`backend.app.og_cache`) so a crawler sweep cannot exhaust worker memory.
+stored separately, so a board change is reflected on the next request.
+
+OG sharing uses a single pre-made brand card (``backend/assets/og/``, rendered
+by :mod:`backend.app.og_card`) served for every ``/og/*`` request. The old
+per-plugin PIL pipeline peaked at 10-15 MB per crawler request and drove the
+1G server into OOM; a static FileResponse costs nothing and Cloudflare caches
+it at the edge anyway.
 """
 
 from __future__ import annotations
 
-import io
 import sqlite3
 from datetime import datetime, timezone
-from functools import lru_cache
 from email.utils import format_datetime
 from pathlib import Path
 from xml.sax.saxutils import escape as xml_escape
 
 from fastapi import APIRouter, Depends, HTTPException, Request
-from fastapi.responses import Response
+from fastapi.responses import FileResponse, Response
 
-from .. import og_cache
 from ..db import connect
 from ..services import changelog as changelog_service
 from ..services import ranking
@@ -28,69 +29,7 @@ router = APIRouter(tags=["meta"], include_in_schema=False)
 
 BLUE = "#4cc9f0"
 INK = "#070b10"
-SURFACE = "#0e141c"
-LINE = "#1e2a3a"
-MUTED = "#8b9bb4"
 WHITE = "#dbe6f3"
-RISE = "#4ade80"
-FALL = "#f87171"
-GOLD = "#f5b544"
-
-_FONTS = [
-    "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
-    "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
-    "C:/Windows/Fonts/arialbd.ttf",
-    "C:/Windows/Fonts/arial.ttf",
-]
-
-# Bundled Noto Sans SC subset (ASCII + CJK punctuation + U+4E00-9FFF) so a
-# Chinese plugin name renders on social cards instead of collapsing into
-# spaces. Subset keeps the file ~7MB; FreeType mmaps it and _font() caches
-# one instance per size, so the memory cost is negligible.
-_CJK_FONT = Path(__file__).resolve().parents[2] / "assets" / "NotoSansSC-subset.otf"
-
-
-@lru_cache(maxsize=32)
-def _font(size: int, cjk: bool = False):
-    """Font objects are immutable and safe to share across render threads.
-
-    Without this cache every draw call re-reads a TTF file; a burst of OG
-    renders loaded the same font hundreds of times and spiked worker memory.
-    """
-    from PIL import ImageFont
-
-    if cjk and _CJK_FONT.exists():
-        return ImageFont.truetype(str(_CJK_FONT), size=size)
-    for candidate in _FONTS:
-        if Path(candidate).exists():
-            return ImageFont.truetype(candidate, size=size)
-    return ImageFont.load_default(size=size)
-
-
-def _has_cjk(text: str) -> bool:
-    return any(0x2E80 <= ord(ch) <= 0x9FFF or 0xFF00 <= ord(ch) <= 0xFFEF for ch in text)
-
-
-def _clean(text: str, limit: int = 48) -> str:
-    """Collapse whitespace and strip control chars, keep non-ASCII text."""
-    cleaned = "".join(ch if ord(ch) >= 32 else " " for ch in text)
-    cleaned = " ".join(cleaned.split())
-    return cleaned[:limit].rstrip() if cleaned else ""
-
-
-def _fit(draw, text: str, font, max_width: int) -> str:
-    """Truncate to max_width pixels, appending an ellipsis when cut."""
-    if draw.textlength(text, font=font) <= max_width:
-        return text
-    ellipsis = "…"
-    low, high = 0, len(text)
-    while low < high:
-        mid = (low + high + 1) // 2
-        if draw.textlength(text[:mid] + ellipsis, font=font) <= max_width:
-            low = mid
-        else:
-            high = mid - 1
-    return text[:low].rstrip() + ellipsis
 
 
 def get_conn(request: Request):
@@ -135,143 +74,30 @@ def badge(slug: str, conn: sqlite3.Connection = Depends(get_conn)) -> Response:
 
 _OG_MIME = {"png": "image/png", "webp": "image/webp"}
 
-
-def _encode(image, fmt: str) -> bytes:
-    """Encode a rendered card. WebP at q88 is ~60% smaller than optimized PNG."""
-    buffer = io.BytesIO()
-    if fmt == "webp":
-        image.save(buffer, format="WEBP", quality=88, method=5)
-    else:
-        image.save(buffer, format="PNG", optimize=True)
-    return buffer.getvalue()
+# Pre-made brand card (regenerate with `python -m app.og_card` from backend/).
+_OG_CARD_DIR = Path(__file__).resolve().parents[2] / "assets" / "og"
 
 
-@router.get("/og/site.webp")
-@router.get("/og/site.png")
-@og_cache.guard
-def og_site(request: Request, conn: sqlite3.Connection = Depends(get_conn)) -> Response:
-    """Site-wide social card used by the home page and every non-plugin route.
+@router.get("/og/{stub}")
+def og_card(stub: str) -> Response:
+    """Serve the static card for every /og/<name>.<ext> request.
 
-    Served as WebP (.webp, referenced by meta tags) and PNG (.png, kept for
-    links already circulating externally).
+    ``stub`` covers the historical URLs (``site.webp``/``site.png``) and every
+    per-plugin ``<slug>.webp``/``<slug>.png`` link already circulating in the
+    wild -- they all get the same card, so meta tags never need a per-plugin
+    render. Unknown extensions 404.
     """
-    fmt = "webp" if request.url.path.endswith(".webp") else "png"
-    from PIL import Image, ImageDraw
-
-    day = ranking.latest_date(conn) or "unknown"
-    row = conn.execute(
-        "SELECT COUNT(*) AS plugins, COALESCE(SUM(stars_latest), 0) AS stars FROM plugins WHERE status = 'active'"
-    ).fetchone()
-    days = conn.execute("SELECT COUNT(DISTINCT date) AS days FROM stars").fetchone()["days"]
-    cache_dir = Path(request.app.state.settings.db_path).parent / "cache" / "og"
-    cache_dir.mkdir(parents=True, exist_ok=True)
-    digest = og_cache.content_key("site", day, row["plugins"], row["stars"], days)
-    cached = og_cache.cache_path(cache_dir, "site", day, digest, ext=f".{fmt}")
-    headers = {"Cache-Control": "public, max-age=3600"}
-    hit = og_cache.read_cached(cached)
-    if hit is not None:
-        return Response(content=hit, media_type=_OG_MIME[fmt], headers=headers)
-
-    def render() -> bytes:
-        width, height = 1200, 630
-        image = Image.new("RGB", (width, height), INK)
-        draw = ImageDraw.Draw(image)
-        draw.rectangle([0, 0, width, 6], fill=BLUE)
-        draw.text((100, 70), "HarnessPack", font=_font(40), fill=BLUE)
-        draw.text((100, 124), "DSH plugin star race / daily snapshot", font=_font(20), fill=MUTED)
-        draw.rounded_rectangle([60, 180, 1140, 470], radius=24, fill=SURFACE, outline=LINE, width=2)
-
-        stats = [
-            ("PLUGINS TRACKED", f"{row['plugins']:,}"),
-            ("TOTAL STARS", f"{row['stars']:,}"),
-            ("SNAPSHOT DAYS", str(days)),
-        ]
-        x = 100
-        for label, value in stats:
-            draw.text((x, 220), label, font=_font(18), fill=MUTED)
-            draw.text((x, 252), value, font=_font(72), fill=WHITE)
-            x += 340
-
-        draw.text((100, 380), "Ranks by real star growth, not by ads.", font=_font(22), fill=GOLD)
-        draw.text((100, 600), f"harnesspack.dev · {day}", font=_font(16), fill=MUTED)
-
-        return _encode(image, fmt)
-
-    payload = og_cache.render_once(cached, render)
-    og_cache.prune(cache_dir)
-    return Response(content=payload, media_type=_OG_MIME[fmt], headers=headers)
-
-
-@router.get("/og/{slug}.webp")
-@router.get("/og/{slug}.png")
-@og_cache.guard
-def og_image(slug: str, request: Request, conn: sqlite3.Connection = Depends(get_conn)) -> Response:
-    fmt = "webp" if request.url.path.endswith(".webp") else "png"
-    from PIL import Image, ImageDraw
-
-    detail = ranking.plugin_detail(conn, slug)
-    if detail is None:
-        raise HTTPException(status_code=404, detail="plugin not found")
-    day = detail.get("as_of") or "unknown"
-    cache_dir = Path(request.app.state.settings.db_path).parent / "cache" / "og"
-    cache_dir.mkdir(parents=True, exist_ok=True)
-    digest = og_cache.content_key(
-        slug,
-        detail.get("name"),
-        detail.get("owner"),
-        detail.get("repo"),
-        detail.get("stars"),
-        detail.get("delta"),
-        detail.get("rank_total"),
-        detail.get("category"),
-        day,
+    ext = stub.rsplit(".", 1)[-1].lower() if "." in stub else ""
+    if ext not in _OG_MIME:
+        raise HTTPException(status_code=404, detail="not found")
+    path = _OG_CARD_DIR / f"card.{ext}"
+    if not path.is_file():
+        raise HTTPException(status_code=404, detail="card missing")
+    return FileResponse(
+        path,
+        media_type=_OG_MIME[ext],
+        headers={"Cache-Control": "public, max-age=86400"},
     )
-    cached = og_cache.cache_path(cache_dir, slug, day, digest, ext=f".{fmt}")
-    headers = {"Cache-Control": "public, max-age=3600"}
-    hit = og_cache.read_cached(cached)
-    if hit is not None:
-        return Response(content=hit, media_type=_OG_MIME[fmt], headers=headers)
-
-    def render() -> bytes:
-        width, height = 1200, 630
-        image = Image.new("RGB", (width, height), INK)
-        draw = ImageDraw.Draw(image)
-        draw.rectangle([0, 0, width, 6], fill=BLUE)
-        draw.rounded_rectangle([60, 140, 1140, 520], radius=24, fill=SURFACE, outline=LINE, width=2)
-
-        title = _clean(detail["name"], 40) or f"{detail['owner']}/{detail['repo']}"
-        repo = _clean(f"{detail['owner']}/{detail['repo']}", 40)
-        draw.text((100, 70), "HarnessPack", font=_font(34), fill=BLUE)
-        draw.text((100, 112), "DSH plugin star race / daily snapshot", font=_font(18), fill=MUTED)
-        title_font = _font(64, cjk=_has_cjk(title))
-        draw.text((100, 180), _fit(draw, title, title_font, 1000), font=title_font, fill=WHITE)
-        draw.text((100, 280), repo, font=_font(26), fill=MUTED)
-
-        stars = detail.get("stars")
-        draw.text((100, 360), "STARS" if stars is not None else "STARS (unavailable)", font=_font(20), fill=MUTED)
-        draw.text((100, 392), f"{stars:,}" if stars is not None else "—", font=_font(88), fill=WHITE)
-
-        stats: list[tuple[str, str, str]] = []
-        if detail.get("rank_total"):
-            stats.append(("TOTAL RANK", f"#{detail['rank_total']}", GOLD))
-        delta = detail.get("delta")
-        if delta is not None:
-            stats.append(("TODAY", f"{delta:+d}", RISE if delta > 0 else FALL))
-        if detail.get("category"):
-            stats.append(("CATEGORY", _clean(detail["category"], 14), BLUE))
-        x = 100
-        for label, value, color in stats[:3]:
-            draw.text((x, 570 - 60), label, font=_font(18), fill=MUTED)
-            draw.text((x, 570 - 36), value, font=_font(34), fill=color)
-            x += 300
-
-        draw.text((100, 600), f"harnesspack.dev · {day}", font=_font(16), fill=MUTED)
-
-        return _encode(image, fmt)
-
-    payload = og_cache.render_once(cached, render)
-    og_cache.prune(cache_dir)
-    return Response(content=payload, media_type=_OG_MIME[fmt], headers=headers)
 
 
 @router.get("/feed.xml")

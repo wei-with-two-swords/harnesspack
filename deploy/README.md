@@ -250,7 +250,7 @@ curl -s  https://harnesspack.dev/api/v1/dashboard | head -c 200
 3. `systemctl restart harnesspack-api`，`curl -s https://harnesspack.dev/api/auth/config` 应返回 `{"enabled":true}`。
 
 配额：`/api/*` 未登录 20 次/分钟、100 次/天（按 IP）；已登录 50 次/分钟、500 次/天（按账号）。
-普通页面、`/assets/` 和 `/og/` 使用原有宽松桶，不占 API 配额。超限返回 429 与 `Retry-After`。
+普通页面和 `/assets/` 使用原有宽松桶，不占 API 配额；`/og/` 是预制的静态卡片（FileResponse），开销趋近于零，也走宽松桶。超限返回 429 与 `Retry-After`。
 社区读取另走独立宽松桶；发帖 5 次/分、50 次/天，评论 10 次/分、100 次/天，点赞 30 次/分、300 次/天；删除自己内容不占写额度。
 
 ## 10. Cloudflare（当前已启用）
@@ -266,7 +266,8 @@ Cloudflare 回源到本机 443，Nginx 使用 Let's Encrypt 证书（已签发�
 
 ### 动态路由（badge / og / feed / 页面 SEO）
 
-Nginx 需要把下列路径反代到 API，否则会落到静态 index.html：
+Nginx 需要把下列路径反代到 API，否则会落到静态 index.html（`/og/` 在 API
+侧只是 FileResponse 返回预制的静态卡片，见 `backend/app/og_card.py`）：
 
     location /badge/   { proxy_pass http://harnesspack_api; }
     location /og/      { proxy_pass http://harnesspack_api; }
@@ -285,8 +286,8 @@ deploy/nginx/harnesspack.dev.conf 后要同步覆盖该文件再
 
 ### Cloudflare 缓存
 
-/badge/*.svg 与 /og/*.png 扩展名会被 Cloudflare 默认按静态资源缓存；首次上线或改版后，
-如果返回的是 HTML，需要在 Cloudflare 后台 Purge Cache（或对这两个路径规则设为 Bypass Cache）。
+/badge/*.svg 与 /og/*.png 扩展名会被 Cloudflare 默认按静态资源缓存；分享卡是仓库里
+预制的静态文件，改版后如边缘仍返回旧图，需在 Cloudflare 后台 Purge Cache。
 
 
 ## 11. 邮件：订阅日报与内存告警

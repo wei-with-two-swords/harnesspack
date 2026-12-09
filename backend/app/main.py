@@ -232,7 +232,6 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         install_rate_limit(
             app,
             general_per_minute=settings.rate_limit_per_minute,
-            og_per_minute=settings.og_rate_limit_per_minute,
             api_anon_per_minute=settings.api_anon_per_minute,
             api_anon_per_day=settings.api_anon_per_day,
             api_auth_per_minute=settings.api_auth_per_minute,

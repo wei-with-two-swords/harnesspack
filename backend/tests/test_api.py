@@ -180,6 +180,13 @@ def test_badge_og_and_feed(client):
     assert og_webp.headers["content-type"] == "image/webp"
     assert og_webp.content[:4] == b"RIFF"
 
+    # Every og URL serves the same pre-made static card.
+    assert og.content == site_og.content
+    assert og.headers["cache-control"] == "public, max-age=86400"
+
+    unknown = client.get("/og/alpha-one.gif")
+    assert unknown.status_code == 404
+
     feed = client.get("/feed.xml")
     assert feed.status_code == 200
     assert "<rss" in feed.text
@@ -296,7 +303,6 @@ def test_rate_limit_returns_429(tmp_path, data_dir):
         seed_path=seed,
         frontend_dist=tmp_path / "dist",
         rate_limit_per_minute=2,
-        og_rate_limit_per_minute=1,
         api_anon_per_minute=2,
         api_anon_per_day=100,
     )

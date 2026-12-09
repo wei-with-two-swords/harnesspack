@@ -28,7 +28,6 @@ class Settings:
     base_url: str = "http://127.0.0.1:8000"
     rate_limit_enabled: bool = True
     rate_limit_per_minute: int = 120
-    og_rate_limit_per_minute: int = 20
     # /api/* gets a tighter, two-tier quota than ordinary page browsing.
     api_anon_per_minute: int = 20
     api_anon_per_day: int = 100
@@ -79,7 +78,6 @@ def get_settings() -> Settings:
         base_url=os.environ.get("HARNESSPACK_BASE_URL", "http://127.0.0.1:8000"),
         rate_limit_enabled=os.environ.get("HARNESSPACK_RATE_LIMIT", "1") != "0",
         rate_limit_per_minute=int(os.environ.get("HARNESSPACK_RATE_LIMIT_PER_MIN", "120")),
-        og_rate_limit_per_minute=int(os.environ.get("HARNESSPACK_OG_LIMIT_PER_MIN", "20")),
         api_anon_per_minute=int(os.environ.get("HARNESSPACK_API_ANON_PER_MIN", "20")),
         api_anon_per_day=int(os.environ.get("HARNESSPACK_API_ANON_PER_DAY", "100")),
         api_auth_per_minute=int(os.environ.get("HARNESSPACK_API_AUTH_PER_MIN", "50")),

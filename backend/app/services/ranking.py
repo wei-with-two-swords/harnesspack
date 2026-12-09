@@ -593,9 +593,6 @@ def _plugin_ranks(
     candidate. Six board() calls used to materialize ~12k dicts each
     (~100 MB of transient garbage per detail request) and drove the worker
     into its OOM ceiling during the 2026-11-27 crawl storm.
-
-    Called from ``og_image`` while a render slot is held, so it must never
-    acquire the og render semaphore.
     """
     total_key = lambda r: (-r["stars"], r["name"].lower(), r["slug"])
     rows = _rows_on(conn, day, min_stars=BOARD_MIN_STARS)
