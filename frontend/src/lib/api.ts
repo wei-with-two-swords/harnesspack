@@ -11,12 +11,6 @@ import type {
   PluginDetail,
   PluginListItem,
   SeriesResponse,
-  CommunityPost,
-  CommunityComment,
-  CommunityList,
-  CommunityProfile,
-  LikeResult,
-  NotificationList,
 } from '../types';
 
 const BASE = (import.meta.env.VITE_API_BASE as string | undefined) ?? '';
@@ -174,32 +168,6 @@ export const api = {
     get<CompareResponse>(
       `/api/v1/compare?slugs=${encodeURIComponent(slugs.join(','))}&days=${days}`,
     ),
-  community: {
-    posts: (limit = 20, offset = 0) =>
-      get<CommunityList<CommunityPost>>(`/api/community/posts?limit=${limit}&offset=${offset}`),
-    post: (id: number) => get<CommunityPost>(`/api/community/posts/${id}`),
-    createPost: (body: string) =>
-      write<CommunityPost>('POST', '/api/community/posts', { body }),
-    deletePost: (id: number) => write<{ ok: boolean }>('DELETE', `/api/community/posts/${id}`),
-    comments: (postId: number, limit = 50, offset = 0) =>
-      get<CommunityList<CommunityComment>>(
-        `/api/community/posts/${postId}/comments?limit=${limit}&offset=${offset}`,
-      ),
-    createComment: (postId: number, body: string) =>
-      write<CommunityComment>('POST', `/api/community/posts/${postId}/comments`, { body }),
-    deleteComment: (id: number) =>
-      write<{ ok: boolean }>('DELETE', `/api/community/comments/${id}`),
-    like: (postId: number) =>
-      write<LikeResult>('POST', `/api/community/posts/${postId}/like`),
-    user: (login: string, limit = 20, offset = 0) =>
-      get<CommunityProfile>(
-        `/api/community/users/${encodeURIComponent(login)}?limit=${limit}&offset=${offset}`,
-      ),
-    unreadCount: () => get<{ unread: number }>('/api/community/notifications/unread-count'),
-    notifications: (limit = 20, offset = 0) =>
-      get<NotificationList>(`/api/community/notifications?limit=${limit}&offset=${offset}`),
-    markRead: () => write<{ updated: number }>('POST', '/api/community/notifications/read'),
-  },
   subscribe: (email: string) =>
     write<{ status: string; email: string }>('POST', '/api/subscribe', { email }),
 };

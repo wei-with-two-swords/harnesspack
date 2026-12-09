@@ -99,8 +99,9 @@ def test_robots_and_sitemap(client):
     assert 'xmlns:xhtml=' in body
     assert "http://testserver/about" in body
     assert "http://testserver/changelog" in body
-    assert "http://testserver/api" in body
-    assert "http://testserver/community" in body
+    # Retired pages must not be advertised to crawlers.
+    assert "http://testserver/api" not in body
+    assert "http://testserver/community" not in body
     # Removed legacy pages must not be advertised to crawlers.
     for stale in (
         "<loc>http://testserver/rankings",
@@ -116,7 +117,7 @@ def test_robots_and_sitemap(client):
         "<loc>http://testserver/sponsors<",
     ):
         assert stale not in body
-    assert body.count("<url>") == 9
+    assert body.count("<url>") == 7
 
 
 def test_spa_missing_dist_returns_404(client):
@@ -311,7 +312,7 @@ def test_rate_limit_returns_429(tmp_path, data_dir):
 
 
 def test_new_static_pages_have_meta(client_with_dist):
-    for path in ("/about", "/changelog", "/api", "/community"):
+    for path in ("/about", "/changelog"):
         response = client_with_dist.get(path)
         assert response.status_code == 200
         assert "<title>" in response.text

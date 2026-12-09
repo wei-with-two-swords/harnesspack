@@ -11,11 +11,6 @@ const PluginDetail = lazy(() => import('./pages/PluginDetail'));
 const About = lazy(() => import('./pages/About'));
 const Changelog = lazy(() => import('./pages/Changelog'));
 const Compare = lazy(() => import('./pages/Compare'));
-const ApiDocs = lazy(() => import('./pages/ApiDocs'));
-const Community = lazy(() => import('./pages/Community'));
-const CommunityPost = lazy(() => import('./pages/CommunityPost'));
-const CommunityUser = lazy(() => import('./pages/CommunityUser'));
-const Notifications = lazy(() => import('./pages/Notifications'));
 const Subscribe = lazy(() => import('./pages/Subscribe'));
 const NotFound = lazy(() => import('./pages/NotFound'));
 
@@ -62,17 +57,17 @@ export default function App() {
           element={
             <Suspense fallback={<Loading />}>
               <Routes>
-                <Route path="/api" element={<ApiDocs />} />
-                <Route path="/community" element={<Community />} />
-                <Route path="/community/notifications" element={<Notifications />} />
-                <Route path="/community/p/:id" element={<CommunityPost />} />
-                <Route path="/community/u/:login" element={<CommunityUser />} />
                 <Route path="/plugins/:slug" element={<PluginDetail />} />
                 <Route path="/subscribe" element={<Subscribe />} />
                 <Route path="/about" element={<About />} />
                 <Route path="/changelog" element={<Changelog />} />
-                <Route path="/about/api" element={<Navigate to="/api" replace />} />
                 <Route path="/compare" element={<Compare />} />
+                {/* Legacy URLs: the community and the public API docs were
+                    retired; send stragglers (and crawlers) somewhere useful. */}
+                <Route path="/community" element={<Navigate to="/" replace />} />
+                <Route path="/community/*" element={<Navigate to="/" replace />} />
+                <Route path="/api" element={<Navigate to="/about" replace />} />
+                <Route path="/about/api" element={<Navigate to="/about" replace />} />
                 <Route path="*" element={<NotFound />} />
               </Routes>
             </Suspense>

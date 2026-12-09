@@ -1,6 +1,5 @@
-import { useState, type ReactNode } from 'react';
-import { Link, NavLink } from 'react-router-dom';
-import { Menu } from 'lucide-react';
+import { type ReactNode } from 'react';
+import { Link } from 'react-router-dom';
 import { ThemeSwitcher } from './ThemeSwitcher';
 import { LangSwitcher } from './LangSwitcher';
 import { BackToTop } from './BackToTop';
@@ -38,64 +37,22 @@ const FRIEND_LINKS = [
 
 export default function Layout({ children }: { children: ReactNode }) {
   const { t } = useI18n();
-  const [navOpen, setNavOpen] = useState(false);
-
-  const NAV = [
-    { to: '/', key: 'nav.rankings', end: true },
-    { to: '/community', key: 'nav.community', end: false },
-    { to: '/api', key: 'nav.api', end: false },
-  ];
-
-  const closeNav = () => setNavOpen(false);
 
   return (
     <div className="d-flex flex-column min-vh-100">
       <header>
         <nav className="navbar hp-navbar">
           <div className="container">
-            <Link to="/" className="navbar-brand" onClick={closeNav}>
+            <Link to="/" className="navbar-brand">
               <Logo />
               <span>HarnessPack</span>
             </Link>
 
-            <ul className="nav navbar-nav desktop-nav">
-              {NAV.map((item) => (
-                <li key={item.to} className="nav-item">
-                  <NavLink to={item.to} end={item.end}
-                    className={({ isActive }) => `nav-link text-nowrap${isActive ? ' active' : ''}`}>
-                    {t(item.key)}
-                  </NavLink>
-                </li>
-              ))}
-            </ul>
-
             <div className="d-flex align-items-center gap-2" style={{ marginLeft: 'auto' }}>
               <LangSwitcher />
               <ThemeSwitcher />
-              <button
-                type="button"
-                className="btn-icon mobile-menu-btn"
-                aria-label={t('nav.menu')}
-                aria-expanded={navOpen}
-                onClick={() => setNavOpen((v) => !v)}
-              >
-                <Menu aria-hidden="true" />
-              </button>
             </div>
           </div>
-          {navOpen ? (
-            <div className="mobile-nav">
-              <div className="container">
-                {NAV.map((item) => (
-                  <NavLink key={item.to} to={item.to} end={item.end}
-                    className={({ isActive }) => `nav-link${isActive ? ' active' : ''}`}
-                    onClick={() => setNavOpen(false)}>
-                    {t(item.key)}
-                  </NavLink>
-                ))}
-              </div>
-            </div>
-          ) : null}
         </nav>
       </header>
 

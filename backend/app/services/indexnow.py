@@ -36,8 +36,6 @@ def build_urls(conn: sqlite3.Connection, base_url: str) -> list[str]:
         f"{base}/",
         f"{base}/changelog",
         f"{base}/about",
-        f"{base}/api",
-        f"{base}/community",
         f"{base}/compare",
         f"{base}/subscribe",
     ]

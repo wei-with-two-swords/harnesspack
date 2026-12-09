@@ -139,7 +139,6 @@ def plugin_jsonld(detail: dict[str, Any], base: str) -> list[dict[str, Any]]:
                     "applicationCategory": "DeveloperApplication",
                     "operatingSystem": "Any",
                     "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
-                    "softwareHelp": f"{base}/api",
                     "author": {"@type": "Organization", "name": detail["owner"]},
                 },
                 {
