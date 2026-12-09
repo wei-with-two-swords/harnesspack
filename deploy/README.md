@@ -216,7 +216,7 @@ curl -s  https://harnesspack.dev/sitemap.xml | head -3
 curl -s  https://harnesspack.dev/api/v1/dashboard | head -c 200
 ```
 
-浏览器：`/`、`/?board=velocity`、`/plugins/anthropics-skills`、`/about`、`/changelog`、`/api`、`/community` 均能打开；移动端卡片列表正常。旧的独立榜单页与 `/sponsors`、`/submit` 等路径已移除。
+浏览器：`/`、`/?board=velocity`、`/plugins/anthropics-skills`、`/about`、`/changelog` 均能打开；移动端卡片列表正常。社区与独立 API 说明页已下线，旧 `/community*`、`/api`、`/about/api` 地址自动重定向到现有页面；其余旧的独立榜单页与 `/sponsors`、`/submit` 等路径已移除。
 
 ## 9. 日常运维
 
@@ -228,12 +228,12 @@ curl -s  https://harnesspack.dev/api/v1/dashboard | head -c 200
 
 ## 9.1 GitHub 登录与 API 限流
 
-站点用 GitHub OAuth 区分 API 配额（会话是 HMAC 签名的 Cookie；社区首次发言时才懒创建 users 行）：
+站点用 GitHub OAuth 区分 API 配额（会话是 HMAC 签名的 Cookie；社区已下线，登录目前只影响配额档位）：
 
 1. 在 GitHub → Settings → Developer settings → OAuth Apps 新建应用：
    - Homepage URL：`https://harnesspack.dev`
    - Redirect URIs（旧界面叫 Authorization callback URL；GitHub 2026-08 起改称 Redirect URIs，并支持多个）：`https://harnesspack.dev/api/auth/github/callback`
-   - 只登记这一个精确地址；**不要开 Allow wildcard matching**（站点有 `/community/p/:id` 等 UGC 路由，通配会把 code 送到不可控路径）。
+   - 只登记这一个精确地址；**不要开 Allow wildcard matching**（通配会把 code 送到不可控路径）。
    - **不要勾 Enable Device Flow**：那是给 CLI / 无浏览器设备用的授权方式，本站是标准网页登录，用不到。
    - **Expire user access tokens 保持默认勾选**：本站换到 token 后立刻读一次 `/user`，只存自己的签名 Cookie，不保存 GitHub token，短期令牌没有影响。
 2. 把凭据写入 `/etc/harnesspack-api.env`（`root:harnesspack`，`640`）：
@@ -251,7 +251,6 @@ curl -s  https://harnesspack.dev/api/v1/dashboard | head -c 200
 
 配额：`/api/*` 未登录 20 次/分钟、100 次/天（按 IP）；已登录 50 次/分钟、500 次/天（按账号）。
 普通页面和 `/assets/` 使用原有宽松桶，不占 API 配额；`/og/` 是预制的静态卡片（FileResponse），开销趋近于零，也走宽松桶。超限返回 429 与 `Retry-After`。
-社区读取另走独立宽松桶；发帖 5 次/分、50 次/天，评论 10 次/分、100 次/天，点赞 30 次/分、300 次/天；删除自己内容不占写额度。
 
 ## 10. Cloudflare（当前已启用）
 
@@ -346,7 +345,7 @@ deploy/scripts/smoke.sh https://harnesspack.dev index-XXXXXXXX.js
 - `HARNESSPACK_INDEXNOW_KEY` 设一个 32 位十六进制 key（`openssl rand -hex 16`）后，
   站点会自动挂出 `/<key>.txt` 验证文件，CLI 才会真正推送；不设则全部跳过。
 - CLI：`python -m backend.app.cli indexnow`（同日幂等，`--force` 强制重推）。
-- 推送内容：首页/changelog/about/api/community/compare/subscribe + 增量榜 Top200
+- 推送内容：首页/changelog/about/compare/subscribe + 增量榜 Top200
   + 近 3 天新收录插件，上限 500 条；`push_log` 表记录每日结果。
 - 单元：`deploy/systemd/harnesspack-indexnow.{service,timer}`，每天 10:30（UTC+8）推一次。
 
