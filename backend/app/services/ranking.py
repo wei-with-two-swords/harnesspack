@@ -36,6 +36,10 @@ GROWTH_MIN_BASE = 50
 ROOKIE_DAYS = 30
 ROOKIE_MIN_STARS = 10
 QUALITY_MIN_DAYS = 3
+# Star boards rank only plugins that cleared this floor; smaller plugins are
+# still recorded (library, search, detail pages, aggregates) but never ranked.
+# 89% of the catalog sits below 10 stars and dominated the board tail noise.
+BOARD_MIN_STARS = 10
 
 
 class BoardError(ValueError):
@@ -86,7 +90,10 @@ def _db_signature(conn: sqlite3.Connection) -> tuple[str, int, int] | None:
 
 @lru_cache(maxsize=4)
 def _rows_cached(
-    signature: tuple[str, int, int], day: str, category: str | None
+    signature: tuple[str, int, int],
+    day: str,
+    category: str | None,
+    min_stars: int | None,
 ) -> tuple[dict[str, Any], ...]:
     # maxsize=4, not more: each entry holds ~12k full rows (14 fields incl.
     # description) -- roughly 15-20 MB. Sixteen slots pinned ~320 MB of RSS
@@ -99,13 +106,16 @@ def _rows_cached(
     conn = sqlite3.connect(f"file:{signature[0]}?mode=ro", uri=True)
     conn.row_factory = sqlite3.Row
     try:
-        return _query_rows(conn, day, category)
+        return _query_rows(conn, day, category, min_stars)
     finally:
         conn.close()
 
 
 def _query_rows(
-    conn: sqlite3.Connection, day: str, category: str | None
+    conn: sqlite3.Connection,
+    day: str,
+    category: str | None,
+    min_stars: int | None = None,
 ) -> tuple[dict[str, Any], ...]:
     sql = """
         SELECT p.id, p.slug, p.owner, p.repo, p.name, p.description, p.category,
@@ -119,14 +129,22 @@ def _query_rows(
     if category:
         sql += " AND p.category = ?"
         params.append(category)
+    if min_stars is not None:
+        sql += " AND COALESCE(s.count, 0) >= ?"
+        params.append(min_stars)
     return tuple(dict(r) for r in conn.execute(sql, params).fetchall())
 
 
-def _rows_on(conn: sqlite3.Connection, day: str, category: str | None = None) -> list[dict[str, Any]]:
+def _rows_on(
+    conn: sqlite3.Connection,
+    day: str,
+    category: str | None = None,
+    min_stars: int | None = None,
+) -> list[dict[str, Any]]:
     signature = _db_signature(conn)
     if signature is not None:
-        return list(_rows_cached(signature, day, category))
-    return list(_query_rows(conn, day, category))
+        return list(_rows_cached(signature, day, category, min_stars))
+    return list(_query_rows(conn, day, category, min_stars))
 
 
 def _rank_map(rows: list[dict[str, Any]]) -> dict[str, int]:
@@ -179,9 +197,13 @@ def board(
     if day is None:
         return _empty(name, None, window if name in ("growth", "darkhorse", "quality") else None, "no snapshots")
 
-    rows = _rows_on(conn, day, category)
+    rows = _rows_on(conn, day, category, min_stars=BOARD_MIN_STARS)
     prev_day = _previous_date(conn, day)
-    prev_rank = _rank_map(_rows_on(conn, prev_day, category)) if prev_day else {}
+    prev_rank = (
+        _rank_map(_rows_on(conn, prev_day, category, min_stars=BOARD_MIN_STARS))
+        if prev_day
+        else {}
+    )
 
     if name == "total":
         items = []
@@ -250,7 +272,7 @@ def board(
         return {"board": name, "as_of": day, "window": window, "items": items}
 
     base_day = (Date.fromisoformat(day) - timedelta(days=window)).isoformat()
-    base_rows = _rows_on(conn, base_day, category)
+    base_rows = _rows_on(conn, base_day, category, min_stars=BOARD_MIN_STARS)
     if not base_rows:
         return _empty(name, day, window, f"missing snapshot for {base_day}")
 
@@ -298,7 +320,7 @@ def rookie_board(
     cutoff = (Date.fromisoformat(day) - timedelta(days=ROOKIE_DAYS)).isoformat()
     rows = [
         r
-        for r in _rows_on(conn, day, category)
+        for r in _rows_on(conn, day, category, min_stars=ROOKIE_MIN_STARS)
         if r["repo_created_at"]
         and cutoff <= r["repo_created_at"][:10] <= day
         and (r["stars"] or 0) >= ROOKIE_MIN_STARS
@@ -542,6 +564,9 @@ def categories(conn: sqlite3.Connection, on: str | None = None) -> dict[str, Any
     items = []
     for name, group in groups.items():
         group.sort(key=lambda r: (-r["stars"], r["name"].lower(), r["slug"]))
+        # Top three mirror the ranked category board (>= BOARD_MIN_STARS),
+        # while count / total_stars keep recording the whole catalog.
+        ranked = [r for r in group if (r["stars"] or 0) >= BOARD_MIN_STARS]
         items.append(
             {
                 "category": name,
@@ -549,7 +574,7 @@ def categories(conn: sqlite3.Connection, on: str | None = None) -> dict[str, Any
                 "total_stars": sum(r["stars"] for r in group),
                 "top": [
                     {"slug": r["slug"], "name": r["name"], "stars": r["stars"]}
-                    for r in group[:3]
+                    for r in ranked[:3]
                 ],
             }
         )
@@ -573,7 +598,7 @@ def _plugin_ranks(
     acquire the og render semaphore.
     """
     total_key = lambda r: (-r["stars"], r["name"].lower(), r["slug"])
-    rows = _rows_on(conn, day)
+    rows = _rows_on(conn, day, min_stars=BOARD_MIN_STARS)
     total_order = sorted(rows, key=total_key)
     total_index = {r["slug"]: i + 1 for i, r in enumerate(total_order)}
     ranks: dict[str, Any] = {"rank_total": total_index.get(slug)}
@@ -588,7 +613,7 @@ def _plugin_ranks(
     # growth: exact base-day snapshot required; base stars must clear the floor.
     def growth_rank(window: int) -> int | None:
         base_day = (Date.fromisoformat(day) - timedelta(days=window)).isoformat()
-        base_rows = _rows_on(conn, base_day)
+        base_rows = _rows_on(conn, base_day, min_stars=BOARD_MIN_STARS)
         if not base_rows:
             return None
         base = {r["slug"]: r for r in base_rows}
@@ -611,7 +636,7 @@ def _plugin_ranks(
     # darkhorse: improvement of the total rank over the window.
     def darkhorse_rank(window: int) -> int | None:
         base_day = (Date.fromisoformat(day) - timedelta(days=window)).isoformat()
-        base_rows = _rows_on(conn, base_day)
+        base_rows = _rows_on(conn, base_day, min_stars=BOARD_MIN_STARS)
         if not base_rows:
             return None
         base_rank = _rank_map(base_rows)
@@ -672,7 +697,9 @@ def _plugin_ranks(
         # rank_category = None and still gets the top-5 peer cards.
         ranks["rank_category"] = None
         ranks["peers"] = []
-        ordered = sorted(_rows_on(conn, day, category), key=total_key)
+        ordered = sorted(
+            _rows_on(conn, day, category, min_stars=BOARD_MIN_STARS), key=total_key
+        )
         peers: list[dict[str, Any]] = []
         for i, row in enumerate(ordered):
             if row["slug"] == slug:

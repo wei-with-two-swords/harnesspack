@@ -359,3 +359,45 @@ def test_detail_ranks_match_boards_adversarial(tmp_path):
             assert detail["rank_category"] is None, slug
         assert detail["peers"] == expected_peers, slug
     conn.close()
+
+
+def test_below_floor_plugins_recorded_but_never_ranked(db):
+    """Plugins under BOARD_MIN_STARS stay recorded (library, aggregates,
+    detail page) but never appear on any star board or rank map."""
+    pid = db.execute(
+        """
+        INSERT INTO plugins (slug, owner, repo, name, category, url, status,
+                             repo_created_at, stars_latest)
+        VALUES ('tiny-one', 'tiny', 'one', 'Tiny One', 'workflow',
+                'https://github.com/tiny/one', 'active',
+                '2026-11-01T00:00:00Z', 5)
+        """
+    ).lastrowid
+    db.execute(
+        "INSERT INTO stars (plugin_id, date, count, delta, is_anomaly)"
+        " VALUES (?, '2026-11-12', 5, 5, 0)",
+        (pid,),
+    )
+    db.commit()
+
+    # Excluded from every star board, even with a positive delta.
+    for name in ("total", "velocity", "growth", "darkhorse", "quality"):
+        payload = ranking.board(db, name)
+        assert all(item["slug"] != "tiny-one" for item in payload["items"]), name
+    assert all(
+        item["slug"] != "tiny-one"
+        for item in ranking.board(db, "total", category="workflow")["items"]
+    )
+
+    # Detail ranks mirror the boards: unranked, not a 5th-place filler.
+    detail = ranking.plugin_detail(db, "tiny-one")
+    assert detail is not None
+    assert detail["rank_total"] is None
+    assert detail["rank_velocity"] is None
+    assert detail["rank_category"] is None
+    # Star count is still recorded on the detail page.
+    assert detail["stars"] == 5
+
+    # Catalog aggregates keep recording it ("only record, don't rank").
+    kpis = ranking.dashboard(db)["kpis"]
+    assert kpis["total_stars"] == 210 + 200 + 140 + 105 + 5
