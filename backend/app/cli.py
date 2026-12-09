@@ -131,6 +131,11 @@ def cmd_check_memory(args: argparse.Namespace) -> int:
     State file tracks consecutive over-threshold readings so a single spike
     stays quiet and one sustained episode triggers exactly one alert, plus a
     recovery notice when memory comes back down.
+
+    With ``--log PATH`` every numeric sample is appended to a flat file
+    (``<utc-time> <service> <mb>``), giving a zero-cost RSS time series to
+    spot slow ratchets between alerts. Best-effort: a log write failure must
+    never break the alert run.
     """
     import json as _json
     import subprocess
@@ -153,6 +158,14 @@ def cmd_check_memory(args: argparse.Namespace) -> int:
         _print({"status": "unknown", "service": args.service, "checked_at": now})
         return 0
     current_mb = int(raw) / (1024 * 1024)
+    if getattr(args, "log", None):
+        try:
+            log_path = Path(args.log)
+            log_path.parent.mkdir(parents=True, exist_ok=True)
+            with log_path.open("a", encoding="utf-8") as fh:
+                fh.write(f"{now} {args.service} {current_mb:.1f}\n")
+        except OSError as exc:
+            print(f"warning: memory probe log write failed: {exc}", file=sys.stderr)
     state_path = Path(args.state)
     state_path.parent.mkdir(parents=True, exist_ok=True)
     try:
@@ -273,6 +286,7 @@ def build_parser() -> argparse.ArgumentParser:
     memory.add_argument("--threshold-mb", type=int, default=300)
     memory.add_argument("--consecutive", type=int, default=3)
     memory.add_argument("--state", default="/var/lib/harnesspack/memalert.json")
+    memory.add_argument("--log", default=None, help="append each sample as '<time> <service> <mb>'")
     indexnow = sub.add_parser("indexnow", help="push changed URLs to Bing IndexNow")
     indexnow.add_argument("--force", action="store_true", help="push even if today already pushed")
     settle = sub.add_parser("settle-achievements", help="settle the last complete month and year champions")

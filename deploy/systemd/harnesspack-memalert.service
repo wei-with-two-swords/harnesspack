@@ -13,7 +13,8 @@ Environment=HARNESSPACK_DB=/opt/harnesspack/data/harnesspack.db
 EnvironmentFile=-/etc/harnesspack-mail.env
 ExecStart=/opt/harnesspack/.venv/bin/python -m backend.app.cli check-memory \
     --service harnesspack-api --threshold-mb 300 --consecutive 3 \
-    --state /var/lib/harnesspack/memalert.json
+    --state /var/lib/harnesspack/memalert.json \
+    --log /opt/harnesspack/data/memory-probe.log
 TimeoutStartSec=120
 Nice=10
 
