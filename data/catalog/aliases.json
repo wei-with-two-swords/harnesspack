@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T00:57:28Z",
+ "updated_at": "2026-12-09T01:13:21Z",
  "aliases": {
   "1250589385/dsh-quick-send": {
    "owner": "Raysnows",
@@ -183,7 +183,7 @@
    "url": "https://github.com/AporiFell/dsh-PraxiFold",
    "slug": "aporifell-dsh-praxifold",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-09T00:57:04Z"
+   "detected_at": "2026-12-09T01:12:56Z"
   },
   "asthestarsfalll/dsh-answer-card": {
    "owner": "Asthestarsfalll",
@@ -311,7 +311,7 @@
    "url": "https://github.com/ChenXY-dev/dsh-palm-plugin",
    "slug": "chenxy-dev-dsh-palm-plugin",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-09T00:57:05Z"
+   "detected_at": "2026-12-09T01:13:00Z"
   },
   "chy1021653908/want-to-type": {
    "owner": "moon-ai-kingdom",
@@ -391,7 +391,7 @@
    "url": "https://github.com/DreamTraveller-tech/dsh-token-frugal",
    "slug": "dreamtraveller-tech-dsh-token-frugal",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-09T00:57:08Z"
+   "detected_at": "2026-12-09T01:13:01Z"
   },
   "duahcim/dsh-lessons": {
    "owner": "AporiFell",
@@ -456,6 +456,14 @@
    "slug": "clickyotter-dsh-wecom-soul-bot",
    "source": "snapshot-html-url",
    "detected_at": "2026-11-20T02:07:29Z"
+  },
+  "geng-zy/aurabot-qq-mac": {
+   "owner": "Geng-zy",
+   "repo": "kith-mac",
+   "url": "https://github.com/Geng-zy/kith-mac",
+   "slug": "geng-zy-kith-mac",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-09T01:13:02Z"
   },
   "ghostmss86-afk/dsh-skin-studio": {
    "owner": "ghostmss86-afk",
@@ -615,7 +623,7 @@
    "url": "https://github.com/jh-skd/dsh-session-fork",
    "slug": "jh-skd-dsh-session-fork",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-09T00:57:11Z"
+   "detected_at": "2026-12-09T01:13:06Z"
   },
   "jidekaixin2dian/dsh-context-budget": {
    "owner": "jidekaixin2dian",
@@ -688,6 +696,14 @@
    "slug": "kouzakiumi-dsh-google-one",
    "source": "snapshot-html-url",
    "detected_at": "2026-11-30T01:41:29Z"
+  },
+  "lau4tin1/dsh-skill-router": {
+   "owner": "ttianyu2",
+   "repo": "dsh-skill-router",
+   "url": "https://github.com/ttianyu2/dsh-skill-router",
+   "slug": "ttianyu2-dsh-skill-router",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-09T01:13:07Z"
   },
   "ldq0102261819/dsh-market-seed": {
    "owner": "mysteriousPldq",
@@ -1111,7 +1127,7 @@
    "url": "https://github.com/shinji00222/dsh-persona-twin-bot",
    "slug": "shinji00222-dsh-persona-twin-bot",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-09T00:57:19Z"
+   "detected_at": "2026-12-09T01:13:14Z"
   },
   "songoao25/dsh-chatgpt-subscription": {
    "owner": "songoao25",

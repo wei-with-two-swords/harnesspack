@@ -44930,13 +44930,13 @@
   },
   {
    "owner": "Geng-zy",
-   "repo": "aurabot-qq-mac",
-   "slug": "geng-zy-aurabot-qq-mac",
+   "repo": "kith-mac",
+   "slug": "geng-zy-kith-mac",
    "name": "aurabot-qq-mac",
    "category": "identity",
    "npm": "",
    "harness": "dsh",
-   "url": "https://github.com/Geng-zy/aurabot-qq-mac",
+   "url": "https://github.com/Geng-zy/kith-mac",
    "note": ""
   },
   {
@@ -71469,17 +71469,6 @@
    "npm": "dsh-cad",
    "harness": "dsh",
    "url": "https://github.com/LAU-MARS/dsh-cad",
-   "note": ""
-  },
-  {
-   "owner": "lau4tin1",
-   "repo": "dsh-skill-router",
-   "slug": "lau4tin1-dsh-skill-router",
-   "name": "dsh-skill-router",
-   "category": "skill",
-   "npm": "",
-   "harness": "dsh",
-   "url": "https://github.com/lau4tin1/dsh-skill-router",
    "note": ""
   },
   {
@@ -128218,6 +128207,17 @@
    "npm": "@tt-a1i/archify-dsh",
    "harness": "dsh",
    "url": "https://github.com/tt-a1i/archify",
+   "note": ""
+  },
+  {
+   "owner": "ttianyu2",
+   "repo": "dsh-skill-router",
+   "slug": "ttianyu2-dsh-skill-router",
+   "name": "dsh-skill-router",
+   "category": "skill",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/ttianyu2/dsh-skill-router",
    "note": ""
   },
   {
