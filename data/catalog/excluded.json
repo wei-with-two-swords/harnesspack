@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-09T01:22:39Z",
+ "updated_at": "2026-12-09T03:11:51Z",
  "rule": "repository not found for 3+ consecutive snapshots; auto-restored when ok again",
  "excluded": {
   "1052326311-dsh-plan-lattice": {
