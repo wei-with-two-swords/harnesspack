@@ -142,6 +142,42 @@ def _merge_into_archive(archive: dict, fetched: dict[str, dict]) -> int:
     return added
 
 
+def _flush_archive(archive: dict) -> None:
+    """Atomically write the archive so a crash never truncates it.
+
+    The archive dict is the single copy we keep in RAM (~250 MB for 2.5M day
+    entries); merging batches as they arrive and flushing periodically keeps
+    one crash from losing the whole run, unlike the old write-at-end flow.
+    """
+    tmp = ARCHIVE_PATH.with_suffix(".tmp")
+    tmp.write_text(json.dumps(archive, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    tmp.replace(ARCHIVE_PATH)
+
+
+class _RawWriter:
+    """Append-only JSONL audit log: one package result per line.
+
+    The old flow accumulated every response in a dict and dumped one big JSON
+    at the end -- a second full copy of the fetched data in RAM. Streaming
+    lines keeps the audit trail at near-zero memory cost.
+    """
+
+    def __init__(self, path: Path, start: dt.date, end: dt.date) -> None:
+        self._fh = path.open("w", encoding="utf-8")
+        header = {
+            "source": "api.npmjs.org/downloads",
+            "window": {"start": start.isoformat(), "end": end.isoformat()},
+            "fetched_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
+        }
+        self._fh.write(json.dumps(header, ensure_ascii=False) + "\n")
+
+    def write(self, package: str, days: dict) -> None:
+        self._fh.write(json.dumps({package: days}, ensure_ascii=False, separators=(",", ":")) + "\n")
+
+    def close(self) -> None:
+        self._fh.close()
+
+
 def _sum_window(days: dict[str, int], window: int, end: dt.date | None = None) -> int:
     end = end or TODAY
     cutoff = (end - dt.timedelta(days=window - 1)).isoformat()
@@ -246,13 +282,9 @@ def main() -> int:
     print(f"fetching range {start} .. {end}", flush=True)
 
     archive: dict[str, dict] = json.loads(ARCHIVE_PATH.read_text(encoding="utf-8")) if ARCHIVE_PATH.exists() else {}
-    fetched: dict[str, dict] = {}
-    raw_payload: dict = {
-        "source": "api.npmjs.org/downloads",
-        "window": {"start": start.isoformat(), "end": end.isoformat()},
-        "fetched_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
-        "packages": {},
-    }
+    added = 0
+    raw_path = RAW_DIR / f"{TODAY.isoformat()}.jsonl"
+    raw = _RawWriter(raw_path, start, end)
 
     if args.retry_empty:
         # Resume mode: only re-fetch packages with no data in the archive.
@@ -265,49 +297,57 @@ def main() -> int:
                 return _fetch_scoped(package, start, end)
             return package, _fetch_batch([package], start, end).get(package, {})
 
+        recovered = 0
         with ThreadPoolExecutor(max_workers=args.workers) as pool:
             futures = [pool.submit(_retry_one, package) for package in targets]
             for i, future in enumerate(as_completed(futures), 1):
                 package, days = future.result()
                 if days:
-                    fetched[package] = days
-                    raw_payload["packages"][package] = days
+                    recovered += 1
+                    added += _merge_into_archive(archive, {package: days})
+                    raw.write(package, days)
                 if i % 100 == 0 or i == len(targets):
-                    print(f"  retried {i}/{len(targets)}, recovered {sum(1 for v in fetched.values() if v)}", flush=True)
-        added = _merge_into_archive(archive, fetched)
-        ARCHIVE_PATH.write_text(json.dumps(archive, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-        raw_path = RAW_DIR / f"{TODAY.isoformat()}-retry.json"
-        raw_path.write_text(json.dumps(raw_payload, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+                    _flush_archive(archive)
+                    print(
+                        f"  retried {i}/{len(targets)}, recovered {recovered}",
+                        flush=True,
+                    )
+        raw.close()
+        _flush_archive(archive)
         _write_summary(archive, package_to_slugs, added, start, end)
         print(f"recovered {added} data points, wrote {ARCHIVE_PATH.name}, {LATEST_PATH.name}, {raw_path.name}", flush=True)
         return 0
 
-    # Bulk plain packages.
+    # Bulk plain packages. Each batch is merged into the archive immediately
+    # (no `fetched` side copy) and the archive is flushed every 10 batches.
     batches = [plain[i : i + BATCH_SIZE] for i in range(0, len(plain), BATCH_SIZE)]
     print(f"bulk: {len(batches)} batches of <= {BATCH_SIZE}", flush=True)
     for i, batch in enumerate(batches, 1):
         result = _fetch_batch(batch, start, end)
-        fetched.update(result)
-        raw_payload["packages"].update(result)
+        added += _merge_into_archive(archive, result)
+        for package, days in result.items():
+            raw.write(package, days)
         if i % 10 == 0 or i == len(batches):
+            _flush_archive(archive)
             print(f"  bulk {i}/{len(batches)}", flush=True)
         time.sleep(0.1)
 
-    # Scoped packages, concurrent.
+    # Scoped packages, concurrent; merge and flush as results stream in.
     print(f"scoped: {len(scoped)} single requests", flush=True)
+    flushed = 0
     with ThreadPoolExecutor(max_workers=args.workers) as pool:
         futures = [pool.submit(_fetch_scoped, package, start, end) for package in scoped]
         for i, future in enumerate(as_completed(futures), 1):
             package, days = future.result()
-            fetched[package] = days
-            raw_payload["packages"][package] = days
+            added += _merge_into_archive(archive, {package: days})
+            raw.write(package, days)
             if i % 200 == 0 or i == len(scoped):
+                flushed += 1
+                _flush_archive(archive)
                 print(f"  scoped {i}/{len(scoped)}", flush=True)
 
-    added = _merge_into_archive(archive, fetched)
-    ARCHIVE_PATH.write_text(json.dumps(archive, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    raw_path = RAW_DIR / f"{TODAY.isoformat()}.json"
-    raw_path.write_text(json.dumps(raw_payload, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    raw.close()
+    _flush_archive(archive)
 
     _write_summary(archive, package_to_slugs, added, start, end)
 

@@ -16,8 +16,13 @@ ExecStart=/opt/harnesspack/.venv/bin/python scripts/snapshot_npm.py --incrementa
 # static_gen here: it used to overlap capture's sweep on this 1GB box and
 # the pair of ~300MB generators caused global OOM kills (2026-12-05/06).
 # 1379 scoped packages need one request each and npm rate-limits them hard
-# (~60 min observed). Keep a 2h ceiling; the script writes files only at the end.
+# (~60 min observed). Keep a 2h ceiling.
+# MemoryMax: the archive parse (~2.5M day entries, ~250MB of dicts) plus the
+# merge/dump spikes must stay contained -- on 2026-12-11 an unbounded npm
+# fetch + capture's static_gen + the API together exhausted the box and it
+# hung for 2h (global OOM at 15:01, journald gave up at 15:07).
 TimeoutStartSec=7200
+MemoryMax=350M
 Nice=10
 
 [Install]

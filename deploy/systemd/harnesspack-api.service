@@ -1,5 +1,5 @@
 [Unit]
-Description=HarnessPack API (FastAPI + uvicorn)
+Description=HarnessPack API (FastAPI + gunicorn/uvicorn worker)
 After=network-online.target
 Wants=network-online.target
 
@@ -25,9 +25,20 @@ Environment=MALLOC_ARENA_MAX=2
 Environment=MALLOC_MMAP_THRESHOLD_=131072
 Environment=MALLOC_TRIM_THRESHOLD_=131072
 EnvironmentFile=/etc/harnesspack-api.env
-ExecStart=/opt/harnesspack/.venv/bin/uvicorn backend.app.main:app \
-    --host 127.0.0.1 --port 8000 --workers 1 \
-    --proxy-headers --forwarded-allow-ips=127.0.0.1
+# Worker rotation (memory ratchet fix, data-backed by memory-probe.log):
+# even with the malloc tuning above and the OG renderer removed, the worker's
+# RSS still climbs ~50 MB/day to a ~325 MB plateau (2026-12-10 curve).
+# max_requests recycles the worker after ~2000 requests (jitter staggers it
+# so two workers never recycle together), pinning RSS near its fresh-start
+# level. Recycle is a 1-2 s blip: master respawns immediately, and with
+# workers=1 both recycles are rare and short.
+ExecStart=/opt/harnesspack/.venv/bin/gunicorn backend.app.main:app \
+    -k uvicorn.workers.UvicornWorker \
+    --workers 1 --bind 127.0.0.1:8000 \
+    --max-requests 2000 --max-requests-jitter 400 \
+    --timeout 60 --graceful-timeout 30 \
+    --forwarded-allow-ips=127.0.0.1 \
+    --access-logfile -
 # Hard cap: keep a runaway API from starving nginx/SSH on this 1G box.
 # Deliberately NO MemoryHigh: on this mostly-anon, unswappable workload the
 # kernel's over-high throttle does not degrade latency gracefully -- it parks

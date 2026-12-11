@@ -17,8 +17,11 @@ log() { echo "[$(date -u +%Y-%m-%dT%H:%M:%SZ)] $*"; }
 
 log "capture start date=$DATE"
 
-# Pick up anything pushed by another runner since the last run.
-git pull --rebase --autostash || log "warn: git pull failed, continuing"
+# Pick up anything pushed by another runner since the last run. Explicit
+# refspecs: the bare `git pull --rebase` form dies with "Cannot rebase onto
+# multiple branches" when the repo's upstream config carries several fetch
+# lines (observed on the server, 2026-12-11).
+git pull --rebase --autostash origin main || log "warn: git pull failed, continuing"
 
 # Catalog -> seed -> snapshot. The catalog is the only network step that is
 # not GitHub, so a failure there must not abort the run.

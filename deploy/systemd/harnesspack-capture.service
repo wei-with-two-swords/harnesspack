@@ -1,5 +1,10 @@
 [Unit]
 Description=HarnessPack server-side snapshot capture
+# On 2026-12-11 a failed capture was re-started within the same second (timer
+# elapse queued while the unit was active), compounding a global-OOM spiral.
+# Rate-limit re-starts so a failing run cannot cascade.
+StartLimitIntervalSec=900
+StartLimitBurst=2
 Wants=network-online.target
 After=network-online.target
 

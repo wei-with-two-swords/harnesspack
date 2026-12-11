@@ -2,9 +2,12 @@
 Description=Run npm downloads snapshot daily after the star capture window
 
 [Timer]
-# 04:10 UTC = 12:10 Beijing; the daily capture (catalog + stars) finishes its
-# last run at 03:10 UTC, so newly added plugins are already in the DB.
-OnCalendar=*-*-* 04:10:00 UTC
+# 12:00 UTC = 20:00 Beijing, well clear of the capture window (00:10-03:10
+# UTC runs may each take up to 4h with static_gen, so anything before ~08:00
+# UTC risks overlapping a capture round -- the overlap plus the npm archive
+# parse caused the 2026-12-11 global-OOM hang). Persistent catch-up after a
+# reboot also lands in this quiet window.
+OnCalendar=*-*-* 12:00:00 UTC
 Persistent=true
 RandomizedDelaySec=300
 
