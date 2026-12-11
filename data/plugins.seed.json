@@ -3635,17 +3635,6 @@
    "note": ""
   },
   {
-   "owner": "349840432m-dev",
-   "repo": "dsh-session-tidy",
-   "slug": "349840432m-dev-dsh-session-tidy",
-   "name": "dsh-session-tidy",
-   "category": "session",
-   "npm": "",
-   "harness": "dsh",
-   "url": "https://github.com/349840432m-dev/dsh-session-tidy",
-   "note": ""
-  },
-  {
    "owner": "3546514206",
    "repo": "dsh-qdrant",
    "slug": "3546514206-dsh-qdrant",
@@ -29618,13 +29607,13 @@
   },
   {
    "owner": "dafeiyu1342",
-   "repo": "anima-engine",
-   "slug": "dafeiyu1342-anima-engine",
+   "repo": "lianxi",
+   "slug": "dafeiyu1342-lianxi",
    "name": "anima-engine",
    "category": "agi",
    "npm": "",
    "harness": "dsh",
-   "url": "https://github.com/dafeiyu1342/anima-engine",
+   "url": "https://github.com/dafeiyu1342/lianxi",
    "note": ""
   },
   {
@@ -36448,6 +36437,17 @@
    "note": ""
   },
   {
+   "owner": "Dylanslin",
+   "repo": "dsh-session-tidy",
+   "slug": "dylanslin-dsh-session-tidy",
+   "name": "dsh-session-tidy",
+   "category": "session",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/Dylanslin/dsh-session-tidy",
+   "note": ""
+  },
+  {
    "owner": "DylanYeung0929",
    "repo": "dsh-session-bridge",
    "slug": "dylanyeung0929-dsh-session-bridge",
@@ -43104,13 +43104,13 @@
   },
   {
    "owner": "Fqh22",
-   "repo": "dsh-rag",
-   "slug": "fqh22-dsh-rag",
+   "repo": "workspace-memory",
+   "slug": "fqh22-workspace-memory",
    "name": "dsh-rag",
    "category": "memory",
    "npm": "dsh-rag-panel",
    "harness": "dsh",
-   "url": "https://github.com/Fqh22/dsh-rag",
+   "url": "https://github.com/Fqh22/workspace-memory",
    "note": ""
   },
   {
@@ -44640,6 +44640,39 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/gabsferreira/dsh-web-search-searchapi",
+   "note": ""
+  },
+  {
+   "owner": "GakkiLov3",
+   "repo": "dsh-mcp-status",
+   "slug": "gakkilov3-dsh-mcp-status",
+   "name": "dsh-mcp-status",
+   "category": "ui",
+   "npm": "dsh-mcp-status",
+   "harness": "dsh",
+   "url": "https://github.com/GakkiLov3/dsh-mcp-status",
+   "note": ""
+  },
+  {
+   "owner": "GakkiLov3",
+   "repo": "dsh-session-smart-rename",
+   "slug": "gakkilov3-dsh-session-smart-rename",
+   "name": "dsh-session-smart-rename",
+   "category": "session",
+   "npm": "dsh-session-smart-rename",
+   "harness": "dsh",
+   "url": "https://github.com/GakkiLov3/dsh-session-smart-rename",
+   "note": ""
+  },
+  {
+   "owner": "GakkiLov3",
+   "repo": "dsh-tokeneconomizer",
+   "slug": "gakkilov3-dsh-tokeneconomizer",
+   "name": "dsh-tokeneconomizer",
+   "category": "usage",
+   "npm": "dsh-te",
+   "harness": "dsh",
+   "url": "https://github.com/GakkiLov3/dsh-tokeneconomizer",
    "note": ""
   },
   {
@@ -64389,6 +64422,17 @@
   },
   {
    "owner": "JoblessJoe",
+   "repo": "cognitex",
+   "slug": "joblessjoe-cognitex",
+   "name": "smart-compaction",
+   "category": "session",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/JoblessJoe/cognitex",
+   "note": ""
+  },
+  {
+   "owner": "JoblessJoe",
    "repo": "deep-projects",
    "slug": "joblessjoe-deep-projects",
    "name": "deep-projects",
@@ -64440,17 +64484,6 @@
    "npm": "dsh-vitals",
    "harness": "dsh",
    "url": "https://github.com/JoblessJoe/dsh-vitals",
-   "note": ""
-  },
-  {
-   "owner": "JoblessJoe",
-   "repo": "smart-compaction",
-   "slug": "joblessjoe-smart-compaction",
-   "name": "smart-compaction",
-   "category": "session",
-   "npm": "",
-   "harness": "dsh",
-   "url": "https://github.com/JoblessJoe/smart-compaction",
    "note": ""
   },
   {
@@ -119916,39 +119949,6 @@
    "note": ""
   },
   {
-   "owner": "SonettoGu14",
-   "repo": "dsh-mcp-status",
-   "slug": "sonettogu14-dsh-mcp-status",
-   "name": "dsh-mcp-status",
-   "category": "ui",
-   "npm": "dsh-mcp-status",
-   "harness": "dsh",
-   "url": "https://github.com/SonettoGu14/dsh-mcp-status",
-   "note": ""
-  },
-  {
-   "owner": "SonettoGu14",
-   "repo": "dsh-session-smart-rename",
-   "slug": "sonettogu14-dsh-session-smart-rename",
-   "name": "dsh-session-smart-rename",
-   "category": "session",
-   "npm": "dsh-session-smart-rename",
-   "harness": "dsh",
-   "url": "https://github.com/SonettoGu14/dsh-session-smart-rename",
-   "note": ""
-  },
-  {
-   "owner": "SonettoGu14",
-   "repo": "dsh-tokeneconomizer",
-   "slug": "sonettogu14-dsh-tokeneconomizer",
-   "name": "dsh-tokeneconomizer",
-   "category": "usage",
-   "npm": "dsh-te",
-   "harness": "dsh",
-   "url": "https://github.com/SonettoGu14/dsh-tokeneconomizer",
-   "note": ""
-  },
-  {
    "owner": "songer522",
    "repo": "dsh-launcher",
    "slug": "songer522-dsh-launcher",
@@ -125934,13 +125934,13 @@
   },
   {
    "owner": "TAsteroid",
-   "repo": "DSH-Email-Automation",
-   "slug": "tasteroid-dsh-email-automation",
+   "repo": "DSH-Email-Plugin",
+   "slug": "tasteroid-dsh-email-plugin",
    "name": "DSH-Email-Automation",
    "category": "tools",
    "npm": "dsh-email-plugin",
    "harness": "dsh",
-   "url": "https://github.com/TAsteroid/DSH-Email-Automation",
+   "url": "https://github.com/TAsteroid/DSH-Email-Plugin",
    "note": ""
   },
   {

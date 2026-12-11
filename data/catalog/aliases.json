@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T09:19:37Z",
+ "updated_at": "2026-12-11T14:57:55Z",
  "aliases": {
   "1250589385/dsh-quick-send": {
    "owner": "Raysnows",
@@ -113,6 +113,14 @@
    "source": "snapshot-html-url",
    "detected_at": "2026-12-11T09:19:11Z"
   },
+  "349840432m-dev/dsh-session-tidy": {
+   "owner": "Dylanslin",
+   "repo": "dsh-session-tidy",
+   "url": "https://github.com/Dylanslin/dsh-session-tidy",
+   "slug": "dylanslin-dsh-session-tidy",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-11T14:57:36Z"
+  },
   "398894496-arch/dsh-krouter": {
    "owner": "398894496-arch",
    "repo": "KRouter",
@@ -191,7 +199,7 @@
    "url": "https://github.com/AporiFell/dsh-PraxiFold",
    "slug": "aporifell-dsh-praxifold",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-11T09:19:12Z"
+   "detected_at": "2026-12-11T14:57:37Z"
   },
   "asthestarsfalll/dsh-answer-card": {
    "owner": "Asthestarsfalll",
@@ -319,7 +327,7 @@
    "url": "https://github.com/ChenXY-dev/dsh-palm-plugin",
    "slug": "chenxy-dev-dsh-palm-plugin",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-11T09:19:16Z"
+   "detected_at": "2026-12-11T14:57:40Z"
   },
   "chy1021653908/want-to-type": {
    "owner": "moon-ai-kingdom",
@@ -377,6 +385,14 @@
    "source": "snapshot-html-url",
    "detected_at": "2026-11-20T02:07:26Z"
   },
+  "dafeiyu1342/anima-engine": {
+   "owner": "dafeiyu1342",
+   "repo": "lianxi",
+   "url": "https://github.com/dafeiyu1342/lianxi",
+   "slug": "dafeiyu1342-lianxi",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-11T14:57:41Z"
+  },
   "doctor-pan-code/dsh-useof-skill-panel": {
    "owner": "doctorpancode",
    "repo": "dsh-useof-skill-panel",
@@ -399,7 +415,7 @@
    "url": "https://github.com/DreamTraveller-tech/dsh-token-frugal",
    "slug": "dreamtraveller-tech-dsh-token-frugal",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-11T09:19:17Z"
+   "detected_at": "2026-12-11T14:57:41Z"
   },
   "duahcim/dsh-lessons": {
    "owner": "AporiFell",
@@ -464,6 +480,14 @@
    "slug": "clickyotter-dsh-wecom-soul-bot",
    "source": "snapshot-html-url",
    "detected_at": "2026-11-20T02:07:29Z"
+  },
+  "fqh22/dsh-rag": {
+   "owner": "Fqh22",
+   "repo": "workspace-memory",
+   "url": "https://github.com/Fqh22/workspace-memory",
+   "slug": "fqh22-workspace-memory",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-11T14:57:42Z"
   },
   "geng-zy/aurabot-qq-mac": {
    "owner": "Geng-zy",
@@ -631,7 +655,7 @@
    "url": "https://github.com/jh-skd/dsh-session-fork",
    "slug": "jh-skd-dsh-session-fork",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-11T09:19:24Z"
+   "detected_at": "2026-12-11T14:57:45Z"
   },
   "jidekaixin2dian/dsh-context-budget": {
    "owner": "jidekaixin2dian",
@@ -648,6 +672,14 @@
    "slug": "jminn0-android-adb-direct",
    "source": "snapshot-html-url",
    "detected_at": "2026-11-23T03:52:15Z"
+  },
+  "joblessjoe/smart-compaction": {
+   "owner": "JoblessJoe",
+   "repo": "cognitex",
+   "url": "https://github.com/JoblessJoe/cognitex",
+   "slug": "joblessjoe-cognitex",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-11T14:57:45Z"
   },
   "kadima-code/dsh-subagent-fold": {
    "owner": "Kadima-code",
@@ -1135,7 +1167,7 @@
    "url": "https://github.com/shinji00222/collective-intelligence",
    "slug": "shinji00222-collective-intelligence",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-11T09:19:31Z"
+   "detected_at": "2026-12-11T14:57:50Z"
   },
   "shinji00222/dsh-persona-twin-bot": {
    "owner": "shinji00222",
@@ -1144,6 +1176,30 @@
    "slug": "shinji00222-collective-intelligence",
    "source": "snapshot-html-url",
    "detected_at": "2026-12-10T01:41:20Z"
+  },
+  "sonettogu14/dsh-mcp-status": {
+   "owner": "GakkiLov3",
+   "repo": "dsh-mcp-status",
+   "url": "https://github.com/GakkiLov3/dsh-mcp-status",
+   "slug": "gakkilov3-dsh-mcp-status",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-11T14:57:50Z"
+  },
+  "sonettogu14/dsh-session-smart-rename": {
+   "owner": "GakkiLov3",
+   "repo": "dsh-session-smart-rename",
+   "url": "https://github.com/GakkiLov3/dsh-session-smart-rename",
+   "slug": "gakkilov3-dsh-session-smart-rename",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-11T14:57:50Z"
+  },
+  "sonettogu14/dsh-tokeneconomizer": {
+   "owner": "GakkiLov3",
+   "repo": "dsh-tokeneconomizer",
+   "url": "https://github.com/GakkiLov3/dsh-tokeneconomizer",
+   "slug": "gakkilov3-dsh-tokeneconomizer",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-11T14:57:50Z"
   },
   "songoao25/dsh-chatgpt-subscription": {
    "owner": "songoao25",
@@ -1200,6 +1256,14 @@
    "slug": "stijnus-dsh-prompt-rewrite",
    "source": "snapshot-html-url",
    "detected_at": "2026-12-06T02:32:59Z"
+  },
+  "tasteroid/dsh-email-automation": {
+   "owner": "TAsteroid",
+   "repo": "DSH-Email-Plugin",
+   "url": "https://github.com/TAsteroid/DSH-Email-Plugin",
+   "slug": "tasteroid-dsh-email-plugin",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-11T14:57:50Z"
   },
   "thelou1s/dsh-doing": {
    "owner": "thelou1s",
