@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T14:23:46Z",
+ "updated_at": "2026-12-11T09:19:37Z",
  "aliases": {
   "1250589385/dsh-quick-send": {
    "owner": "Raysnows",
@@ -105,6 +105,14 @@
    "source": "snapshot-html-url",
    "detected_at": "2026-11-20T02:06:55Z"
   },
+  "349840432m-dev/dsh-session-dashboard": {
+   "owner": "Dylanslin",
+   "repo": "dsh-session-dashboard",
+   "url": "https://github.com/Dylanslin/dsh-session-dashboard",
+   "slug": "dylanslin-dsh-session-dashboard",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-11T09:19:11Z"
+  },
   "398894496-arch/dsh-krouter": {
    "owner": "398894496-arch",
    "repo": "KRouter",
@@ -183,7 +191,7 @@
    "url": "https://github.com/AporiFell/dsh-PraxiFold",
    "slug": "aporifell-dsh-praxifold",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-10T14:23:31Z"
+   "detected_at": "2026-12-11T09:19:12Z"
   },
   "asthestarsfalll/dsh-answer-card": {
    "owner": "Asthestarsfalll",
@@ -311,7 +319,7 @@
    "url": "https://github.com/ChenXY-dev/dsh-palm-plugin",
    "slug": "chenxy-dev-dsh-palm-plugin",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-10T14:23:33Z"
+   "detected_at": "2026-12-11T09:19:16Z"
   },
   "chy1021653908/want-to-type": {
    "owner": "moon-ai-kingdom",
@@ -391,7 +399,7 @@
    "url": "https://github.com/DreamTraveller-tech/dsh-token-frugal",
    "slug": "dreamtraveller-tech-dsh-token-frugal",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-10T14:23:34Z"
+   "detected_at": "2026-12-11T09:19:17Z"
   },
   "duahcim/dsh-lessons": {
    "owner": "AporiFell",
@@ -623,7 +631,7 @@
    "url": "https://github.com/jh-skd/dsh-session-fork",
    "slug": "jh-skd-dsh-session-fork",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-10T14:23:38Z"
+   "detected_at": "2026-12-11T09:19:24Z"
   },
   "jidekaixin2dian/dsh-context-budget": {
    "owner": "jidekaixin2dian",
@@ -1127,7 +1135,7 @@
    "url": "https://github.com/shinji00222/collective-intelligence",
    "slug": "shinji00222-collective-intelligence",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-10T14:23:43Z"
+   "detected_at": "2026-12-11T09:19:31Z"
   },
   "shinji00222/dsh-persona-twin-bot": {
    "owner": "shinji00222",
