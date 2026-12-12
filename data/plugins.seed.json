@@ -152685,6 +152685,17 @@
    "note": ""
   },
   {
+   "owner": "Yukikaze10086",
+   "repo": "dsh-buildwordbook",
+   "slug": "yukikaze10086-dsh-buildwordbook",
+   "name": "dsh-buildwordbook",
+   "category": "tools",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/Yukikaze10086/dsh-buildwordbook",
+   "note": ""
+  },
+  {
    "owner": "YukimuraSol",
    "repo": "dsh-cursor-modes",
    "slug": "yukimurasol-dsh-cursor-modes",
