@@ -8486,17 +8486,6 @@
    "note": ""
   },
   {
-   "owner": "Aeroflot2021",
-   "repo": "dsh-market-ru",
-   "slug": "aeroflot2021-dsh-market-ru",
-   "name": "dsh-market-ru",
-   "category": "market",
-   "npm": "",
-   "harness": "dsh",
-   "url": "https://github.com/Aeroflot2021/dsh-market-ru",
-   "note": ""
-  },
-  {
    "owner": "Aeroscis",
    "repo": "dsh-run-deck",
    "slug": "aeroscis-dsh-run-deck",
@@ -121255,6 +121244,17 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/sonhoang23/dsh-uml",
+   "note": ""
+  },
+  {
+   "owner": "Sonnet360",
+   "repo": "dsh-market-ru",
+   "slug": "sonnet360-dsh-market-ru",
+   "name": "dsh-market-ru",
+   "category": "market",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/Sonnet360/dsh-market-ru",
    "note": ""
   },
   {
