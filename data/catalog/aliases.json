@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T00:10:55Z",
+ "updated_at": "2026-12-13T01:41:37Z",
  "aliases": {
   "1250589385/dsh-quick-send": {
    "owner": "Raysnows",
@@ -199,7 +199,7 @@
    "url": "https://github.com/AporiFell/dsh-PraxiFold",
    "slug": "aporifell-dsh-praxifold",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-13T00:10:29Z"
+   "detected_at": "2026-12-13T01:41:09Z"
   },
   "asthestarsfalll/dsh-answer-card": {
    "owner": "Asthestarsfalll",
@@ -208,6 +208,22 @@
    "slug": "asthestarsfalll-answer-card",
    "source": "snapshot-html-url",
    "detected_at": "2026-11-27T01:40:30Z"
+  },
+  "aureth-labs/dsh-aurabot-qq": {
+   "owner": "aureth-labs",
+   "repo": "dsh-aurabot",
+   "url": "https://github.com/aureth-labs/dsh-aurabot",
+   "slug": "aureth-labs-dsh-aurabot",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-13T01:41:10Z"
+  },
+  "axezhangjh-tech/miaochuan-dsh-plugin": {
+   "owner": "Axezjh",
+   "repo": "miaochuan-dsh-plugin",
+   "url": "https://github.com/Axezjh/miaochuan-dsh-plugin",
+   "slug": "axezjh-miaochuan-dsh-plugin",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-13T01:41:10Z"
   },
   "azurekyrielight/dsh-mingyuanhu": {
    "owner": "LzuMxn",
@@ -327,7 +343,7 @@
    "url": "https://github.com/ChenXY-dev/dsh-palm-plugin",
    "slug": "chenxy-dev-dsh-palm-plugin",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-13T00:10:33Z"
+   "detected_at": "2026-12-13T01:41:14Z"
   },
   "chy1021653908/want-to-type": {
    "owner": "moon-ai-kingdom",
@@ -393,6 +409,14 @@
    "source": "snapshot-html-url",
    "detected_at": "2026-12-11T14:57:41Z"
   },
+  "deepnoseedown/dsh-weather-sandbox": {
+   "owner": "deepnoseedown",
+   "repo": "dsh-ai-world",
+   "url": "https://github.com/deepnoseedown/dsh-ai-world",
+   "slug": "deepnoseedown-dsh-ai-world",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-13T01:41:15Z"
+  },
   "doctor-pan-code/dsh-useof-skill-panel": {
    "owner": "doctorpancode",
    "repo": "dsh-useof-skill-panel",
@@ -415,7 +439,7 @@
    "url": "https://github.com/DreamTraveller-tech/dsh-token-frugal",
    "slug": "dreamtraveller-tech-dsh-token-frugal",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-13T00:10:35Z"
+   "detected_at": "2026-12-13T01:41:15Z"
   },
   "duahcim/dsh-lessons": {
    "owner": "AporiFell",
@@ -488,6 +512,14 @@
    "slug": "fqh22-workspace-memory",
    "source": "snapshot-html-url",
    "detected_at": "2026-12-11T14:57:42Z"
+  },
+  "ftshare-lab/dsh_kline": {
+   "owner": "FtShare-Lab",
+   "repo": "SuperKLine",
+   "url": "https://github.com/FtShare-Lab/SuperKLine",
+   "slug": "ftshare-lab-superkline",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-13T01:41:17Z"
   },
   "geng-zy/aurabot-qq-mac": {
    "owner": "Geng-zy",
@@ -601,6 +633,14 @@
    "source": "snapshot-html-url",
    "detected_at": "2026-11-20T02:07:33Z"
   },
+  "hellonil/dsh-auto-todo": {
+   "owner": "hellonil",
+   "repo": "dsh-workbench",
+   "url": "https://github.com/hellonil/dsh-workbench",
+   "slug": "hellonil-dsh-workbench",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-13T01:41:21Z"
+  },
   "hongcheng-li/dsh-magpie": {
    "owner": "Hongcheng-LI",
    "repo": "dsh-magpie-quota",
@@ -624,6 +664,30 @@
    "slug": "iamwuzhanglin-dsh-session-recycler-cross",
    "source": "snapshot-html-url",
    "detected_at": "2026-12-09T00:57:10Z"
+  },
+  "imaused/dsh-kb-lite": {
+   "owner": "gmzybzc",
+   "repo": "dsh-kb-lite",
+   "url": "https://github.com/gmzybzc/dsh-kb-lite",
+   "slug": "gmzybzc-dsh-kb-lite",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-13T01:41:21Z"
+  },
+  "imaused/dsh-mcp-bridge": {
+   "owner": "gmzybzc",
+   "repo": "dsh-mcp-bridge",
+   "url": "https://github.com/gmzybzc/dsh-mcp-bridge",
+   "slug": "gmzybzc-dsh-mcp-bridge",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-13T01:41:21Z"
+  },
+  "imaused/dsh-memory-archiver": {
+   "owner": "gmzybzc",
+   "repo": "dsh-memory-archiver",
+   "url": "https://github.com/gmzybzc/dsh-memory-archiver",
+   "slug": "gmzybzc-dsh-memory-archiver",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-13T01:41:21Z"
   },
   "jason-skd/dsh-session-fork": {
    "owner": "jh76111",
@@ -655,7 +719,7 @@
    "url": "https://github.com/jh-skd/dsh-session-fork",
    "slug": "jh-skd-dsh-session-fork",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-13T00:10:41Z"
+   "detected_at": "2026-12-13T01:41:22Z"
   },
   "jidekaixin2dian/dsh-context-budget": {
    "owner": "jidekaixin2dian",
@@ -921,6 +985,14 @@
    "source": "snapshot-html-url",
    "detected_at": "2026-12-09T00:57:14Z"
   },
+  "menglian001/dsh-token-usage": {
+   "owner": "shuhe-ya",
+   "repo": "dsh-token-usage",
+   "url": "https://github.com/shuhe-ya/dsh-token-usage",
+   "slug": "shuhe-ya-dsh-token-usage",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-13T01:41:26Z"
+  },
   "minglink/dsh-infinite-gen-4": {
    "owner": "Minglink",
    "repo": "dsh-infinite-gen-5",
@@ -1167,7 +1239,7 @@
    "url": "https://github.com/shinji00222/collective-intelligence",
    "slug": "shinji00222-collective-intelligence",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-13T00:10:50Z"
+   "detected_at": "2026-12-13T01:41:31Z"
   },
   "shinji00222/dsh-persona-twin-bot": {
    "owner": "shinji00222",
@@ -1256,6 +1328,30 @@
    "slug": "stijnus-dsh-prompt-rewrite",
    "source": "snapshot-html-url",
    "detected_at": "2026-12-06T02:32:59Z"
+  },
+  "sunclxxx/dsh-captions": {
+   "owner": "sunclxxx",
+   "repo": "dsh-scribe",
+   "url": "https://github.com/sunclxxx/dsh-scribe",
+   "slug": "sunclxxx-dsh-scribe",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-13T01:41:31Z"
+  },
+  "sunclxxx/dsh-lite": {
+   "owner": "sunclxxx",
+   "repo": "dsh-webdesk",
+   "url": "https://github.com/sunclxxx/dsh-webdesk",
+   "slug": "sunclxxx-dsh-webdesk",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-13T01:41:31Z"
+  },
+  "sunmingqi-1/dsh-tree": {
+   "owner": "SwimLabs",
+   "repo": "dsh-tree",
+   "url": "https://github.com/SwimLabs/dsh-tree",
+   "slug": "swimlabs-dsh-tree",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-13T01:41:31Z"
   },
   "tasteroid/dsh-email-automation": {
    "owner": "TAsteroid",
@@ -1544,6 +1640,14 @@
    "slug": "yakumioto-dsh-workspace-settings",
    "source": "snapshot-html-url",
    "detected_at": "2026-11-23T04:20:39Z"
+  },
+  "yekai1024/dsh-plugin-tabs": {
+   "owner": "yekai1024",
+   "repo": "dsh-plugin-organizer",
+   "url": "https://github.com/yekai1024/dsh-plugin-organizer",
+   "slug": "yekai1024-dsh-plugin-organizer",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-13T01:41:35Z"
   },
   "yeweiliang7063/dsh-tcm": {
    "owner": "yeweiliang7063",
