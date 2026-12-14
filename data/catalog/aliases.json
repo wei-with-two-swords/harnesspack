@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T00:10:52Z",
+ "updated_at": "2026-12-14T13:57:55Z",
  "aliases": {
   "1250589385/dsh-quick-send": {
    "owner": "Raysnows",
@@ -207,7 +207,7 @@
    "url": "https://github.com/AporiFell/dsh-PraxiFold",
    "slug": "aporifell-dsh-praxifold",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-14T00:10:25Z"
+   "detected_at": "2026-12-14T13:57:36Z"
   },
   "asthestarsfalll/dsh-answer-card": {
    "owner": "Asthestarsfalll",
@@ -305,6 +305,14 @@
    "source": "snapshot-html-url",
    "detected_at": "2026-12-07T02:35:39Z"
   },
+  "ccneedb/dsh-information-environment-governance": {
+   "owner": "WeAreFoolish",
+   "repo": "dsh-information-environment-governance",
+   "url": "https://github.com/WeAreFoolish/dsh-information-environment-governance",
+   "slug": "wearefoolish-dsh-information-environment-governance",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-14T13:57:39Z"
+  },
   "ch4acko3/bites-the-dsh": {
    "owner": "memorax-ai",
    "repo": "bites-the-dsh",
@@ -351,7 +359,7 @@
    "url": "https://github.com/ChenXY-dev/dsh-palm-plugin",
    "slug": "chenxy-dev-dsh-palm-plugin",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-14T00:10:29Z"
+   "detected_at": "2026-12-14T13:57:39Z"
   },
   "chy1021653908/want-to-type": {
    "owner": "moon-ai-kingdom",
@@ -417,6 +425,30 @@
    "source": "snapshot-html-url",
    "detected_at": "2026-12-11T14:57:41Z"
   },
+  "dawangjiaowolaixunshan-dot/dsh-banana-canvas": {
+   "owner": "dawangjiaowolaixunshan-dot",
+   "repo": "dsh-image-video-canvas-bslab",
+   "url": "https://github.com/dawangjiaowolaixunshan-dot/dsh-image-video-canvas-bslab",
+   "slug": "dawangjiaowolaixunshan-dot-dsh-image-video-canvas-bslab",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-14T13:57:40Z"
+  },
+  "dawangjiaowolaixunshan-dot/dsh-finder-reveal": {
+   "owner": "dawangjiaowolaixunshan-dot",
+   "repo": "dsh-compact-preview-bslab",
+   "url": "https://github.com/dawangjiaowolaixunshan-dot/dsh-compact-preview-bslab",
+   "slug": "dawangjiaowolaixunshan-dot-dsh-compact-preview-bslab",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-14T13:57:40Z"
+  },
+  "dawangjiaowolaixunshan-dot/dsh-go-effort": {
+   "owner": "dawangjiaowolaixunshan-dot",
+   "repo": "dsh-quota-gemini-bslab",
+   "url": "https://github.com/dawangjiaowolaixunshan-dot/dsh-quota-gemini-bslab",
+   "slug": "dawangjiaowolaixunshan-dot-dsh-quota-gemini-bslab",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-14T13:57:40Z"
+  },
   "deepnoseedown/dsh-weather-sandbox": {
    "owner": "deepnoseedown",
    "repo": "dsh-ai-world",
@@ -447,7 +479,7 @@
    "url": "https://github.com/DreamTraveller-tech/dsh-token-frugal",
    "slug": "dreamtraveller-tech-dsh-token-frugal",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-14T00:10:30Z"
+   "detected_at": "2026-12-14T13:57:40Z"
   },
   "duahcim/dsh-lessons": {
    "owner": "AporiFell",
@@ -727,7 +759,7 @@
    "url": "https://github.com/jh-skd/dsh-session-fork",
    "slug": "jh-skd-dsh-session-fork",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-14T00:10:37Z"
+   "detected_at": "2026-12-14T13:57:44Z"
   },
   "jidekaixin2dian/dsh-context-budget": {
    "owner": "jidekaixin2dian",
@@ -752,6 +784,14 @@
    "slug": "joblessjoe-cognitex",
    "source": "snapshot-html-url",
    "detected_at": "2026-12-11T14:57:45Z"
+  },
+  "juptu/xingchi-turn-compaction": {
+   "owner": "Juptu",
+   "repo": "relay-turn-compaction",
+   "url": "https://github.com/Juptu/relay-turn-compaction",
+   "slug": "juptu-relay-turn-compaction",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-14T13:57:44Z"
   },
   "kadima-code/dsh-subagent-fold": {
    "owner": "Kadima-code",
@@ -1209,6 +1249,14 @@
    "source": "snapshot-html-url",
    "detected_at": "2026-12-09T00:57:19Z"
   },
+  "samuelchung2010/dshift": {
+   "owner": "SamuelChung2010",
+   "repo": "dsh-better-chat",
+   "url": "https://github.com/SamuelChung2010/dsh-better-chat",
+   "slug": "samuelchung2010-dsh-better-chat",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-14T13:57:49Z"
+  },
   "sayzwx/dsh-xingkong-theme": {
    "owner": "sayzwx",
    "repo": "dsh-custom-model",
@@ -1247,7 +1295,7 @@
    "url": "https://github.com/shinji00222/collective-intelligence",
    "slug": "shinji00222-collective-intelligence",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-14T00:10:46Z"
+   "detected_at": "2026-12-14T13:57:49Z"
   },
   "shinji00222/dsh-persona-twin-bot": {
    "owner": "shinji00222",
@@ -1256,6 +1304,22 @@
    "slug": "shinji00222-collective-intelligence",
    "source": "snapshot-html-url",
    "detected_at": "2026-12-10T01:41:20Z"
+  },
+  "sinogate-admin/dsh-plugin-shenkongdu": {
+   "owner": "sinogate-hq",
+   "repo": "dsh-plugin-shenkongdu",
+   "url": "https://github.com/sinogate-hq/dsh-plugin-shenkongdu",
+   "slug": "sinogate-hq-dsh-plugin-shenkongdu",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-14T13:57:49Z"
+  },
+  "sinogate-admin/dsh-plugin-sinogate": {
+   "owner": "sinogate-hq",
+   "repo": "dsh-plugin-sinogate",
+   "url": "https://github.com/sinogate-hq/dsh-plugin-sinogate",
+   "slug": "sinogate-hq-dsh-plugin-sinogate",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-14T13:57:49Z"
   },
   "sonettogu14/dsh-mcp-status": {
    "owner": "GakkiLov3",
