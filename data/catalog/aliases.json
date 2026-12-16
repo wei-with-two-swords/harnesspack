@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T06:51:42Z",
+ "updated_at": "2026-12-16T11:43:24Z",
  "aliases": {
   "1250589385/dsh-quick-send": {
    "owner": "Raysnows",
@@ -129,6 +129,14 @@
    "source": "snapshot-html-url",
    "detected_at": "2026-11-20T02:06:55Z"
   },
+  "4444wjt/dsh-plugin-veriscope": {
+   "owner": "wjt-dev",
+   "repo": "dsh-plugin-veriscope",
+   "url": "https://github.com/wjt-dev/dsh-plugin-veriscope",
+   "slug": "wjt-dev-dsh-plugin-veriscope",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-16T11:43:04Z"
+  },
   "6mikao9/dsh-wsl-workspace": {
    "owner": "dsh-wsl-workspace-maintainers",
    "repo": "dsh-wsl-workspace",
@@ -177,6 +185,14 @@
    "source": "snapshot-html-url",
    "detected_at": "2026-12-13T03:10:28Z"
   },
+  "aiprobuilder/flowx": {
+   "owner": "AIpRoBuilder",
+   "repo": "Utter",
+   "url": "https://github.com/AIpRoBuilder/Utter",
+   "slug": "aiprobuilder-utter",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-16T11:43:04Z"
+  },
   "akslcw/dsh-negative-ledger": {
    "owner": "akslcw",
    "repo": "negative-ledger",
@@ -207,7 +223,7 @@
    "url": "https://github.com/AporiFell/dsh-PraxiFold",
    "slug": "aporifell-dsh-praxifold",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-16T06:51:15Z"
+   "detected_at": "2026-12-16T11:43:05Z"
   },
   "asthestarsfalll/dsh-answer-card": {
    "owner": "Asthestarsfalll",
@@ -359,7 +375,7 @@
    "url": "https://github.com/ChenXY-dev/dsh-palm-plugin",
    "slug": "chenxy-dev-dsh-palm-plugin",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-16T06:51:19Z"
+   "detected_at": "2026-12-16T11:43:06Z"
   },
   "chriszzx/dsh-bookshelf": {
    "owner": "Chriszzx",
@@ -503,7 +519,7 @@
    "url": "https://github.com/DreamTraveller-tech/dsh-token-frugal",
    "slug": "dreamtraveller-tech-dsh-token-frugal",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-16T06:51:20Z"
+   "detected_at": "2026-12-16T11:43:07Z"
   },
   "duahcim/dsh-lessons": {
    "owner": "AporiFell",
@@ -815,7 +831,7 @@
    "url": "https://github.com/jh-skd/dsh-session-fork",
    "slug": "jh-skd-dsh-session-fork",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-16T06:51:25Z"
+   "detected_at": "2026-12-16T11:43:09Z"
   },
   "jidekaixin2dian/dsh-context-budget": {
    "owner": "jidekaixin2dian",
@@ -1257,6 +1273,14 @@
    "source": "snapshot-html-url",
    "detected_at": "2026-11-20T02:08:14Z"
   },
+  "qing-gu-web/dsh-prompt-expansion": {
+   "owner": "Zy219233",
+   "repo": "dsh-prompt-expansion",
+   "url": "https://github.com/Zy219233/dsh-prompt-expansion",
+   "slug": "zy219233-dsh-prompt-expansion",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-16T11:43:13Z"
+  },
   "qiu-kkkk/deepseek-harness-bt-": {
    "owner": "QIU-KKKK",
    "repo": "DeepSeek-Harness-BT",
@@ -1296,6 +1320,14 @@
    "slug": "renjiegod-godbot",
    "source": "snapshot-html-url",
    "detected_at": "2026-12-02T02:18:00Z"
+  },
+  "rocco623/dsh-codex-memory": {
+   "owner": "rocca623",
+   "repo": "dsh-codex-memory",
+   "url": "https://github.com/rocca623/dsh-codex-memory",
+   "slug": "rocca623-dsh-codex-memory",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-16T11:43:13Z"
   },
   "s1lencewill/dsh-knowledge-public": {
    "owner": "s1lencewill",
@@ -1359,7 +1391,7 @@
    "url": "https://github.com/shinji00222/collective-intelligence",
    "slug": "shinji00222-collective-intelligence",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-16T06:51:33Z"
+   "detected_at": "2026-12-16T11:43:14Z"
   },
   "shinji00222/dsh-persona-twin-bot": {
    "owner": "shinji00222",
@@ -1489,6 +1521,14 @@
    "source": "snapshot-html-url",
    "detected_at": "2026-12-13T01:41:31Z"
   },
+  "sunset-bound/dsh-channel-hub": {
+   "owner": "Sunset-Bound",
+   "repo": "dsh-workbuddy-trae-hub",
+   "url": "https://github.com/Sunset-Bound/dsh-workbuddy-trae-hub",
+   "slug": "sunset-bound-dsh-workbuddy-trae-hub",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-16T11:43:14Z"
+  },
   "tasteroid/dsh-email-automation": {
    "owner": "TAsteroid",
    "repo": "DSH-Email-Plugin",
@@ -1544,6 +1584,14 @@
    "slug": "veritaswiki-dsh-evolution",
    "source": "snapshot-html-url",
    "detected_at": "2026-12-02T02:18:02Z"
+  },
+  "violet-amethyst/meeting-crew": {
+   "owner": "amethyst-cosmos",
+   "repo": "meeting-crew",
+   "url": "https://github.com/amethyst-cosmos/meeting-crew",
+   "slug": "amethyst-cosmos-meeting-crew",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-16T11:43:15Z"
   },
   "vitas/dsh-web-search-openrouter": {
    "owner": "vitas",
@@ -1849,6 +1897,14 @@
    "source": "snapshot-html-url",
    "detected_at": "2026-11-26T01:40:48Z"
   },
+  "yunado/dsh-qwen-local-qol": {
+   "owner": "Yunado",
+   "repo": "dsh-local-qol",
+   "url": "https://github.com/Yunado/dsh-local-qol",
+   "slug": "yunado-dsh-local-qol",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-16T11:43:18Z"
+  },
   "yunado/dsh-qwen38-local-qol": {
    "owner": "Yunado",
    "repo": "dsh-qwen-local-qol",
@@ -1936,6 +1992,14 @@
    "slug": "zixuiu-dshgo-voice-studio",
    "source": "snapshot-html-url",
    "detected_at": "2026-12-04T02:25:32Z"
+  },
+  "zjj869849885/dsh-mold": {
+   "owner": "baihui3311",
+   "repo": "dsh-mold",
+   "url": "https://github.com/baihui3311/dsh-mold",
+   "slug": "baihui3311-dsh-mold",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-16T11:43:22Z"
   },
   "zsenpro/creating": {
    "owner": "zsenpro",
