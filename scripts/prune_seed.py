@@ -47,20 +47,29 @@ def parse_args() -> argparse.Namespace:
 
 
 def load_recent_snapshots(directory: Path, window: int) -> list[tuple[str, dict]]:
-    """Return the most recent `window` snapshots as (date, payload), oldest first."""
-    entries: list[tuple[dt.date, dict]] = []
+    """Return the most recent `window` snapshots as (date, payload), oldest first.
+
+    Snapshots are named YYYY-MM-DD.json, so sort the paths by stem first and
+    parse only the tail: memory stays O(window) instead of O(all snapshots).
+    The old behaviour parsed every file before slicing, which by 2026-12-16
+    meant ~27 payloads (~1.5GB of dicts) funnelled through the capture
+    service's 460MB MemoryMax -- every run died in the OOM killer.
+    """
+    days: list[tuple[dt.date, Path]] = []
     for path in directory.glob("*.json"):
         try:
-            day = dt.date.fromisoformat(path.stem)
+            days.append((dt.date.fromisoformat(path.stem), path))
         except ValueError:
             continue
+    days.sort(key=lambda item: item[0])
+    entries: list[tuple[str, dict]] = []
+    for day, path in days[-max(window, 1):]:
         try:
             payload = json.loads(path.read_text(encoding="utf-8"))
         except (OSError, json.JSONDecodeError):
             continue
-        entries.append((day, payload))
-    entries.sort(key=lambda item: item[0])
-    return [(day.isoformat(), payload) for day, _ in entries[-max(window, 1):]]
+        entries.append((day.isoformat(), payload))
+    return entries
 
 
 def status_of(payload: dict, slug: str) -> str | None:
