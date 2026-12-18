@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T00:11:33Z",
+ "updated_at": "2026-12-18T01:41:27Z",
  "aliases": {
   "1250589385/dsh-quick-send": {
    "owner": "Raysnows",
@@ -223,7 +223,7 @@
    "url": "https://github.com/AporiFell/dsh-PraxiFold",
    "slug": "aporifell-dsh-praxifold",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-18T00:10:54Z"
+   "detected_at": "2026-12-18T01:41:05Z"
   },
   "asthestarsfalll/dsh-answer-card": {
    "owner": "Asthestarsfalll",
@@ -375,7 +375,7 @@
    "url": "https://github.com/ChenXY-dev/dsh-palm-plugin",
    "slug": "chenxy-dev-dsh-palm-plugin",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-18T00:10:59Z"
+   "detected_at": "2026-12-18T01:41:06Z"
   },
   "chriszzx/dsh-bookshelf": {
    "owner": "Chriszzx",
@@ -527,7 +527,7 @@
    "url": "https://github.com/DreamTraveller-tech/dsh-token-frugal",
    "slug": "dreamtraveller-tech-dsh-token-frugal",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-18T00:11:01Z"
+   "detected_at": "2026-12-18T01:41:07Z"
   },
   "duahcim/dsh-lessons": {
    "owner": "AporiFell",
@@ -847,7 +847,7 @@
    "url": "https://github.com/jh-skd/dsh-session-fork",
    "slug": "jh-skd-dsh-session-fork",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-18T00:11:08Z"
+   "detected_at": "2026-12-18T01:41:10Z"
   },
   "jidekaixin2dian/dsh-context-budget": {
    "owner": "jidekaixin2dian",
@@ -952,6 +952,14 @@
    "slug": "mysteriouspldq-dsh-market-seed",
    "source": "snapshot-html-url",
    "detected_at": "2026-11-20T02:07:54Z"
+  },
+  "lean-duong/dsh-mode-model-link": {
+   "owner": "Lean-Duong",
+   "repo": "dsh-model-per-mode",
+   "url": "https://github.com/Lean-Duong/dsh-model-per-mode",
+   "slug": "lean-duong-dsh-model-per-mode",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-18T01:41:10Z"
   },
   "lesliewylie/agent-loop-workflow": {
    "owner": "YaoleWu",
@@ -1145,6 +1153,14 @@
    "source": "snapshot-html-url",
    "detected_at": "2026-11-20T02:08:08Z"
   },
+  "miorin-chan/dsh-vcs-panel": {
+   "owner": "miorin-chan",
+   "repo": "dsh-repo-atelier",
+   "url": "https://github.com/miorin-chan/dsh-repo-atelier",
+   "slug": "miorin-chan-dsh-repo-atelier",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-18T01:41:13Z"
+  },
   "missher12/dsh-project-ops": {
    "owner": "Missher12",
    "repo": "Missher-DSH-Project-Ops",
@@ -1264,6 +1280,14 @@
    "slug": "pordlm-dsh-antigravity-bridge",
    "source": "snapshot-html-url",
    "detected_at": "2026-12-03T02:20:47Z"
+  },
+  "proteuscrypto/wapliss-for-deepseek": {
+   "owner": "wapliss",
+   "repo": "whatsapp-for-deepseek",
+   "url": "https://github.com/wapliss/whatsapp-for-deepseek",
+   "slug": "wapliss-whatsapp-for-deepseek",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-18T01:41:14Z"
   },
   "pseudonymzjt/dsh-direct-human-style": {
    "owner": "flowingchar",
@@ -1415,7 +1439,7 @@
    "url": "https://github.com/shinji00222/collective-intelligence",
    "slug": "shinji00222-collective-intelligence",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-18T00:11:17Z"
+   "detected_at": "2026-12-18T01:41:15Z"
   },
   "shinji00222/dsh-persona-twin-bot": {
    "owner": "shinji00222",
@@ -1935,7 +1959,7 @@
    "url": "https://github.com/Yunado/dsh-local-qol",
    "slug": "yunado-dsh-local-qol",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-18T00:11:26Z"
+   "detected_at": "2026-12-18T01:41:20Z"
   },
   "yunado/dsh-qwen38-local-qol": {
    "owner": "Yunado",
