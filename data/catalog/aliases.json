@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T03:11:02Z",
+ "updated_at": "2026-12-19T05:02:24Z",
  "aliases": {
   "1250589385/dsh-quick-send": {
    "owner": "Raysnows",
@@ -231,7 +231,7 @@
    "url": "https://github.com/AporiFell/dsh-PraxiFold",
    "slug": "aporifell-dsh-praxifold",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-19T03:10:46Z"
+   "detected_at": "2026-12-19T05:02:08Z"
   },
   "asthestarsfalll/dsh-answer-card": {
    "owner": "Asthestarsfalll",
@@ -383,7 +383,7 @@
    "url": "https://github.com/ChenXY-dev/dsh-palm-plugin",
    "slug": "chenxy-dev-dsh-palm-plugin",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-19T03:10:46Z"
+   "detected_at": "2026-12-19T05:02:10Z"
   },
   "chriszzx/dsh-bookshelf": {
    "owner": "Chriszzx",
@@ -543,7 +543,7 @@
    "url": "https://github.com/DreamTraveller-tech/dsh-token-frugal",
    "slug": "dreamtraveller-tech-dsh-token-frugal",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-19T03:10:47Z"
+   "detected_at": "2026-12-19T05:02:12Z"
   },
   "duahcim/dsh-lessons": {
    "owner": "AporiFell",
@@ -887,7 +887,7 @@
    "url": "https://github.com/jh-skd/dsh-session-fork",
    "slug": "jh-skd-dsh-session-fork",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-19T03:10:50Z"
+   "detected_at": "2026-12-19T05:02:14Z"
   },
   "jidekaixin2dian/dsh-context-budget": {
    "owner": "jidekaixin2dian",
@@ -1503,7 +1503,7 @@
    "url": "https://github.com/shinji00222/collective-intelligence",
    "slug": "shinji00222-collective-intelligence",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-19T03:10:54Z"
+   "detected_at": "2026-12-19T05:02:19Z"
   },
   "shinji00222/dsh-persona-twin-bot": {
    "owner": "shinji00222",
@@ -2023,7 +2023,7 @@
    "url": "https://github.com/Yunado/dsh-local-qol",
    "slug": "yunado-dsh-local-qol",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-19T03:10:59Z"
+   "detected_at": "2026-12-19T05:02:22Z"
   },
   "yunado/dsh-qwen38-local-qol": {
    "owner": "Yunado",
