@@ -1,357 +1,297 @@
 {
  "version": 1,
- "updated_at": "2026-12-19T01:40:44Z",
+ "updated_at": "2026-12-19T03:11:10Z",
  "rule": "repository not found for 3+ consecutive snapshots; auto-restored when ok again",
  "excluded": {
-  "alvinhuang0509-design-dsh-connect-teleagent": {
-   "reason": "repository not found",
-   "since": "2026-12-19",
-   "streak": 3
-  },
-  "analoty-dsh-auto-click": {
-   "reason": "repository not found",
-   "since": "2026-12-19",
-   "streak": 5
-  },
-  "ariakage-dsh-claude-effort-slider": {
-   "reason": "repository not found",
-   "since": "2026-12-19",
-   "streak": 5
-  },
-  "ascrm-dsh-memory": {
-   "reason": "repository not found",
-   "since": "2026-12-19",
-   "streak": 3
-  },
-  "aspirinaskd-edge-browser-bridge": {
-   "reason": "repository not found",
-   "since": "2026-12-19",
-   "streak": 3
-  },
-  "asxiuxiu-dsh-quick-open": {
-   "reason": "repository not found",
-   "since": "2026-12-19",
-   "streak": 5
-  },
-  "bushizhanghan-dsh-arg-guard": {
-   "reason": "repository not found",
-   "since": "2026-12-19",
-   "streak": 3
-  },
-  "bushizhanghan-dsh-compaction-audit": {
-   "reason": "repository not found",
-   "since": "2026-12-19",
-   "streak": 3
-  },
-  "bushizhanghan-dsh-context-budget": {
-   "reason": "repository not found",
-   "since": "2026-12-19",
-   "streak": 3
-  },
-  "bushizhanghan-dsh-openfoam-doctor": {
-   "reason": "repository not found",
-   "since": "2026-12-19",
-   "streak": 3
-  },
-  "bushizhanghan-dsh-page-monitor": {
-   "reason": "repository not found",
-   "since": "2026-12-19",
-   "streak": 3
-  },
-  "bushizhanghan-dsh-profile-doctor": {
-   "reason": "repository not found",
-   "since": "2026-12-19",
-   "streak": 3
-  },
-  "bushizhanghan-dsh-routing-forensics": {
-   "reason": "repository not found",
-   "since": "2026-12-19",
-   "streak": 3
-  },
-  "bushizhanghan-dsh-workspace-switch-cost": {
-   "reason": "repository not found",
-   "since": "2026-12-19",
-   "streak": 3
-  },
-  "canarybuilds-dsh-mobile-ui": {
-   "reason": "repository not found",
-   "since": "2026-12-19",
-   "streak": 3
-  },
-  "caoqinnan-web-organize-workspace-sessions": {
-   "reason": "repository not found",
-   "since": "2026-12-19",
-   "streak": 3
-  },
-  "chelungung-dsh-memory-shelf": {
-   "reason": "repository not found",
-   "since": "2026-12-19",
-   "streak": 3
-  },
-  "chygyo-dsh-comcode-quota": {
-   "reason": "repository not found",
-   "since": "2026-12-19",
-   "streak": 3
-  },
-  "cotton1candy-dsh-cua-desktop": {
-   "reason": "repository not found",
-   "since": "2026-12-19",
-   "streak": 3
-  },
-  "demacia1314-dsh-airdrop": {
-   "reason": "repository not found",
-   "since": "2026-12-19",
-   "streak": 5
-  },
-  "disantosmyha-cloud-tempguard": {
-   "reason": "repository not found",
-   "since": "2026-12-19",
-   "streak": 3
-  },
-  "dreamaniax-dsh-syn-config": {
-   "reason": "repository not found",
-   "since": "2026-12-19",
-   "streak": 3
-  },
-  "felixjiashengfu-dsh-haoba-mode": {
-   "reason": "repository not found",
-   "since": "2026-12-19",
-   "streak": 3
-  },
-  "fiatlux2333-dsh-cicada": {
+  "23swccp-dsh-undo": {
    "reason": "repository not found",
    "since": "2026-12-19",
    "streak": 4
   },
-  "fleetingecho-dsh-powerdesk": {
-   "reason": "repository not found",
-   "since": "2026-12-19",
-   "streak": 3
-  },
-  "fufuf-c-dsh-token": {
-   "reason": "repository not found",
-   "since": "2026-12-19",
-   "streak": 3
-  },
-  "gwsbhqt-dsh-insight": {
-   "reason": "repository not found",
-   "since": "2026-12-19",
-   "streak": 3
-  },
-  "hao0311-dsh-deferred-approvals": {
-   "reason": "repository not found",
-   "since": "2026-12-19",
-   "streak": 3
-  },
-  "hao0311-dsh-mimo-tts": {
-   "reason": "repository not found",
-   "since": "2026-12-19",
-   "streak": 3
-  },
-  "hao0311-dsh-model-price": {
-   "reason": "repository not found",
-   "since": "2026-12-19",
-   "streak": 3
-  },
-  "hao0311-dsh-sidebar-tidy": {
-   "reason": "repository not found",
-   "since": "2026-12-19",
-   "streak": 3
-  },
-  "hao0311-dsh-timebox": {
-   "reason": "repository not found",
-   "since": "2026-12-19",
-   "streak": 3
-  },
-  "happpsee-dsh-desktop-app": {
-   "reason": "repository not found",
-   "since": "2026-12-19",
-   "streak": 3
-  },
-  "koopmannleon19977-cmyk-dsh-unthrottle": {
+  "angli1997-dsh-plugin-sync": {
    "reason": "repository not found",
    "since": "2026-12-19",
    "streak": 4
   },
-  "lgquan-dsh-voco": {
-   "reason": "repository not found",
-   "since": "2026-12-19",
-   "streak": 5
-  },
-  "lmk2215-dsh-session-lock": {
-   "reason": "repository not found",
-   "since": "2026-12-19",
-   "streak": 3
-  },
-  "lonelymoon87-dsh-code-intel": {
-   "reason": "repository not found",
-   "since": "2026-12-19",
-   "streak": 3
-  },
-  "lonelymoon87-dsh-gitflow": {
-   "reason": "repository not found",
-   "since": "2026-12-19",
-   "streak": 3
-  },
-  "lucky8197-dsh-code-smell": {
-   "reason": "repository not found",
-   "since": "2026-12-19",
-   "streak": 3
-  },
-  "lucky8197-dsh-doc-guard": {
-   "reason": "repository not found",
-   "since": "2026-12-19",
-   "streak": 3
-  },
-  "lucky8197-dsh-git-hygiene": {
-   "reason": "repository not found",
-   "since": "2026-12-19",
-   "streak": 3
-  },
-  "lucky8197-dsh-weekly-digest": {
-   "reason": "repository not found",
-   "since": "2026-12-19",
-   "streak": 3
-  },
-  "mengge237-dsh-model-priority": {
-   "reason": "repository not found",
-   "since": "2026-12-19",
-   "streak": 3
-  },
-  "mihomooo-dsh-persona-panel": {
-   "reason": "repository not found",
-   "since": "2026-12-19",
-   "streak": 3
-  },
-  "mlte0907-dsh-remote-x": {
-   "reason": "repository not found",
-   "since": "2026-12-19",
-   "streak": 3
-  },
-  "nexscope-ai-dsh-nexscope-plugin": {
-   "reason": "repository not found",
-   "since": "2026-12-19",
-   "streak": 3
-  },
-  "ningyuanlee-dsh-personal-system-rules": {
-   "reason": "repository not found",
-   "since": "2026-12-19",
-   "streak": 5
-  },
-  "ningyuanlee-dsh-tavily-mcp": {
-   "reason": "repository not found",
-   "since": "2026-12-19",
-   "streak": 3
-  },
-  "philyue-dsh-llm-manage": {
-   "reason": "repository not found",
-   "since": "2026-12-19",
-   "streak": 3
-  },
-  "pzh-xsj-dsh-memory-with-soul": {
+  "anzhaohao-dragview": {
    "reason": "repository not found",
    "since": "2026-12-19",
    "streak": 4
   },
-  "q862877400-ux-dsh-fuhuobi": {
-   "reason": "repository not found",
-   "since": "2026-12-19",
-   "streak": 3
-  },
-  "ruiming-cn-dsh-ask-in-sidebar": {
-   "reason": "repository not found",
-   "since": "2026-12-19",
-   "streak": 3
-  },
-  "ruiming-cn-dsh-better-at": {
-   "reason": "repository not found",
-   "since": "2026-12-19",
-   "streak": 3
-  },
-  "skeltx-dsh-moduleapi": {
-   "reason": "repository not found",
-   "since": "2026-12-19",
-   "streak": 5
-  },
-  "superluckyduck-dsh-sales-copilot": {
+  "anzhaohao-dsh-side-chat-plus-plus": {
    "reason": "repository not found",
    "since": "2026-12-19",
    "streak": 4
   },
-  "tetrassky-dsh-hold": {
+  "apolenkov-dsh-provider-proxy": {
+   "reason": "repository not found",
+   "since": "2026-12-19",
+   "streak": 4
+  },
+  "bobostudio-dsh-session-lens": {
+   "reason": "repository not found",
+   "since": "2026-12-19",
+   "streak": 4
+  },
+  "charliesbyte-dsh-workspace-activity": {
+   "reason": "repository not found",
+   "since": "2026-12-19",
+   "streak": 4
+  },
+  "chiang21fcb-cn-linebreak": {
+   "reason": "repository not found",
+   "since": "2026-12-19",
+   "streak": 4
+  },
+  "codemonkey-pine-dsh-wallpaper": {
+   "reason": "repository not found",
+   "since": "2026-12-19",
+   "streak": 4
+  },
+  "duanyunlun-dsh-conversation-link": {
+   "reason": "repository not found",
+   "since": "2026-12-19",
+   "streak": 5
+  },
+  "duanyunlun-dsh-session-actions": {
+   "reason": "repository not found",
+   "since": "2026-12-19",
+   "streak": 5
+  },
+  "felixjiashengfu-dsh-force-collab": {
+   "reason": "repository not found",
+   "since": "2026-12-19",
+   "streak": 4
+  },
+  "felixjiashengfu-dsh-preview-theme": {
+   "reason": "repository not found",
+   "since": "2026-12-19",
+   "streak": 5
+  },
+  "huaizhuanghub-dsh-persona-dafeiyu": {
+   "reason": "repository not found",
+   "since": "2026-12-19",
+   "streak": 4
+  },
+  "immamdouhaboammar-get-fable": {
+   "reason": "repository not found",
+   "since": "2026-12-19",
+   "streak": 4
+  },
+  "imwhatiam-dsh-mosaic": {
+   "reason": "repository not found",
+   "since": "2026-12-19",
+   "streak": 4
+  },
+  "jing-hy-dsh-task-runner": {
+   "reason": "repository not found",
+   "since": "2026-12-19",
+   "streak": 4
+  },
+  "lostforest7-dsh-apirevise": {
+   "reason": "repository not found",
+   "since": "2026-12-19",
+   "streak": 4
+  },
+  "lostforest7-dsh-encoding": {
+   "reason": "repository not found",
+   "since": "2026-12-19",
+   "streak": 4
+  },
+  "lunaship-dsh-links": {
+   "reason": "repository not found",
+   "since": "2026-12-19",
+   "streak": 4
+  },
+  "lyp88997-dsh-browser-service": {
+   "reason": "repository not found",
+   "since": "2026-12-19",
+   "streak": 4
+  },
+  "lyp88997-dsh-moli-browser": {
+   "reason": "repository not found",
+   "since": "2026-12-19",
+   "streak": 4
+  },
+  "meihaoyidian-life-workbench": {
+   "reason": "repository not found",
+   "since": "2026-12-19",
+   "streak": 4
+  },
+  "physicolor-dsh-lifeline": {
+   "reason": "repository not found",
+   "since": "2026-12-19",
+   "streak": 4
+  },
+  "regrevia-everything2chart": {
+   "reason": "repository not found",
+   "since": "2026-12-19",
+   "streak": 5
+  },
+  "revolutionla-dsh-dream-skin": {
+   "reason": "repository not found",
+   "since": "2026-12-19",
+   "streak": 4
+  },
+  "shimingming520-dsh-conversation-process-collapse": {
+   "reason": "repository not found",
+   "since": "2026-12-19",
+   "streak": 4
+  },
+  "sjh9714-dsh-retry-guard": {
+   "reason": "repository not found",
+   "since": "2026-12-19",
+   "streak": 4
+  },
+  "taikaikaikai-pixel-dsh-tap": {
+   "reason": "repository not found",
+   "since": "2026-12-19",
+   "streak": 4
+  },
+  "vibedev-si-dsh-ecosystem": {
+   "reason": "repository not found",
+   "since": "2026-12-19",
+   "streak": 4
+  },
+  "wbin0001-dsh-comfyui-canvas": {
+   "reason": "repository not found",
+   "since": "2026-12-19",
+   "streak": 4
+  },
+  "wsl043-dsh-chat-manager": {
+   "reason": "repository not found",
+   "since": "2026-12-19",
+   "streak": 4
+  },
+  "wsl043-dsh-image-viewer": {
+   "reason": "repository not found",
+   "since": "2026-12-19",
+   "streak": 4
+  },
+  "xiangsu-ce-dsh-plugin-freecodego": {
+   "reason": "repository not found",
+   "since": "2026-12-19",
+   "streak": 4
+  },
+  "xiaweiliang060035-dsh-opencode-go-usage": {
+   "reason": "repository not found",
+   "since": "2026-12-19",
+   "streak": 4
+  },
+  "xqh-jason-dsh-sidebar-delete": {
+   "reason": "repository not found",
+   "since": "2026-12-19",
+   "streak": 4
+  },
+  "yeastcloud-dsh-anchor": {
+   "reason": "repository not found",
+   "since": "2026-12-19",
+   "streak": 4
+  },
+  "yffo-dsh-operator": {
+   "reason": "repository not found",
+   "since": "2026-12-19",
+   "streak": 4
+  },
+  "yueeeey-dsh-desktop-tools": {
+   "reason": "repository not found",
+   "since": "2026-12-19",
+   "streak": 4
+  },
+  "zhiyuanvision-lang-archlens": {
    "reason": "repository not found",
    "since": "2026-12-19",
    "streak": 3
   },
-  "tetrassky-dsh-offpeak": {
+  "zhiyuanvision-lang-bothpage": {
    "reason": "repository not found",
    "since": "2026-12-19",
    "streak": 3
   },
-  "topmindspace-dsh-super-mind": {
+  "zhiyuanvision-lang-claimdiff": {
    "reason": "repository not found",
    "since": "2026-12-19",
    "streak": 3
   },
-  "twinsearth-newagentuniversebydeepseek": {
+  "zhiyuanvision-lang-domcraft": {
    "reason": "repository not found",
    "since": "2026-12-19",
    "streak": 3
   },
-  "webkubor-dsh-env-inspector": {
+  "zhiyuanvision-lang-glotgrid": {
    "reason": "repository not found",
    "since": "2026-12-19",
    "streak": 3
   },
-  "wenzetan-dsh-quota-panel": {
+  "zhiyuanvision-lang-keepfix": {
    "reason": "repository not found",
    "since": "2026-12-19",
    "streak": 3
   },
-  "wsl043-dsh-reasoning-slider": {
+  "zhiyuanvision-lang-pactpulse": {
    "reason": "repository not found",
    "since": "2026-12-19",
    "streak": 3
   },
-  "wxid123-xiehome": {
+  "zhiyuanvision-lang-proofstage": {
    "reason": "repository not found",
    "since": "2026-12-19",
    "streak": 3
   },
-  "xiluovo-dsh-session-timeline": {
+  "zhiyuanvision-lang-schemadock": {
    "reason": "repository not found",
    "since": "2026-12-19",
    "streak": 3
   },
-  "yuioi666-dsh-conversation-nav-dots": {
+  "zhiyuanvision-lang-sheetforge": {
    "reason": "repository not found",
    "since": "2026-12-19",
    "streak": 3
   },
-  "yuioi666-dsh-plugin-model-capability": {
+  "zhiyuanvision-lang-shipshield": {
    "reason": "repository not found",
    "since": "2026-12-19",
    "streak": 3
   },
-  "zci514-dsh-nightwatch": {
+  "zhiyuanvision-lang-warmpass": {
    "reason": "repository not found",
    "since": "2026-12-19",
    "streak": 3
   },
-  "zhix-wang-dsh-tsinghua-course-sync": {
+  "zk-andy-dsh-frecency": {
    "reason": "repository not found",
    "since": "2026-12-19",
-   "streak": 3
+   "streak": 4
   },
-  "zhix-wang-dsh-wudaokou-ai-events": {
+  "zoahdev-dsh-artifacts": {
    "reason": "repository not found",
    "since": "2026-12-19",
-   "streak": 3
+   "streak": 4
   },
-  "zhizhuodemao-ai-reverse-resources": {
+  "zoahdev-dsh-browser-use": {
    "reason": "repository not found",
    "since": "2026-12-19",
-   "streak": 3
+   "streak": 4
+  },
+  "zoahdev-dsh-firecrawl": {
+   "reason": "repository not found",
+   "since": "2026-12-19",
+   "streak": 4
+  },
+  "zoahdev-dsh-poison-guard": {
+   "reason": "repository not found",
+   "since": "2026-12-19",
+   "streak": 4
+  },
+  "zoahdev-dsh-quality-score": {
+   "reason": "repository not found",
+   "since": "2026-12-19",
+   "streak": 4
+  },
+  "zoahdev-dsh-unplug": {
+   "reason": "repository not found",
+   "since": "2026-12-19",
+   "streak": 4
   }
  }
 }
