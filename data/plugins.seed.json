@@ -291,6 +291,17 @@
    "note": ""
   },
   {
+   "owner": "0disoft",
+   "repo": "dsh-natural-korean",
+   "slug": "0disoft-dsh-natural-korean",
+   "name": "dsh-natural-korean",
+   "category": "identity",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/0disoft/dsh-natural-korean",
+   "note": ""
+  },
+  {
    "owner": "0imzero",
    "repo": "dsh-workspace-menu",
    "slug": "0imzero-dsh-workspace-menu",
@@ -875,6 +886,17 @@
   },
   {
    "owner": "1194868144",
+   "repo": "dsh-aurora-theme",
+   "slug": "1194868144-dsh-aurora-theme",
+   "name": "dsh-aurora-theme",
+   "category": "theme",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/1194868144/dsh-aurora-theme",
+   "note": ""
+  },
+  {
+   "owner": "1194868144",
    "repo": "dsh-learning-coach",
    "slug": "1194868144-dsh-learning-coach",
    "name": "dsh-learning-coach",
@@ -995,6 +1017,17 @@
    "note": ""
   },
   {
+   "owner": "123456azngz-dot",
+   "repo": "dsh-dag-fanout",
+   "slug": "123456azngz-dot-dsh-dag-fanout",
+   "name": "dsh-dag-fanout",
+   "category": "workflow",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/123456azngz-dot/dsh-dag-fanout",
+   "note": ""
+  },
+  {
    "owner": "1234ab484",
    "repo": "dsh-question",
    "slug": "1234ab484-dsh-question",
@@ -1047,6 +1080,17 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/1292858901/dsh-persona-gateway",
+   "note": ""
+  },
+  {
+   "owner": "12lai12",
+   "repo": "dsh-bulk-session-delete",
+   "slug": "12lai12-dsh-bulk-session-delete",
+   "name": "dsh-bulk-session-delete",
+   "category": "session",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/12lai12/dsh-bulk-session-delete",
    "note": ""
   },
   {
@@ -3173,6 +3217,17 @@
    "note": ""
   },
   {
+   "owner": "23swccp",
+   "repo": "dsh-undo",
+   "slug": "23swccp-dsh-undo",
+   "name": "dsh-undo-plugin",
+   "category": "session",
+   "npm": "dsh-undo-plugin",
+   "harness": "dsh",
+   "url": "https://github.com/23swccp/dsh-undo",
+   "note": ""
+  },
+  {
    "owner": "2404376192",
    "repo": "dsh-dian-du",
    "slug": "2404376192-dsh-dian-du",
@@ -3951,6 +4006,17 @@
    "npm": "dsh-plugin-namecards",
    "harness": "dsh",
    "url": "https://github.com/3Tiga3/dsh-plugin-namecards",
+   "note": ""
+  },
+  {
+   "owner": "3wz",
+   "repo": "dsh-workspace-filter",
+   "slug": "3wz-dsh-workspace-filter",
+   "name": "dsh-workspace-filter",
+   "category": "ui",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/3wz/dsh-workspace-filter",
    "note": ""
   },
   {
@@ -5183,6 +5249,17 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/743715364-collab/dsh-desktop-butler1",
+   "note": ""
+  },
+  {
+   "owner": "74sharlock",
+   "repo": "dsh-wechat-gateway",
+   "slug": "74sharlock-dsh-wechat-gateway",
+   "name": "dsh-wechat-gateway",
+   "category": "identity",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/74sharlock/dsh-wechat-gateway",
    "note": ""
   },
   {
@@ -8167,6 +8244,17 @@
    "note": ""
   },
   {
+   "owner": "adamcjm",
+   "repo": "dsh-workbuddy-sky-theme",
+   "slug": "adamcjm-dsh-workbuddy-sky-theme",
+   "name": "dsh-workbuddy-sky-theme",
+   "category": "theme",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/adamcjm/dsh-workbuddy-sky-theme",
+   "note": ""
+  },
+  {
    "owner": "AdamsShen",
    "repo": "dsh-autopilot-harness",
    "slug": "adamsshen-dsh-autopilot-harness",
@@ -8340,6 +8428,17 @@
    "npm": "@adenxie/dsh-vercel",
    "harness": "dsh",
    "url": "https://github.com/AdenXie/dsh-vercel",
+   "note": ""
+  },
+  {
+   "owner": "ADgirmy",
+   "repo": "dsh-chatlike",
+   "slug": "adgirmy-dsh-chatlike",
+   "name": "dsh-chatlike",
+   "category": "session",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/ADgirmy/dsh-chatlike",
    "note": ""
   },
   {
@@ -9652,6 +9751,17 @@
    "note": ""
   },
   {
+   "owner": "aikesliu",
+   "repo": "dsh-feishu-msg-picker",
+   "slug": "aikesliu-dsh-feishu-msg-picker",
+   "name": "dsh-feishu-msg-picker",
+   "category": "tools",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/aikesliu/dsh-feishu-msg-picker",
+   "note": ""
+  },
+  {
    "owner": "Aily-DSH",
    "repo": "dsh-approval-inbox",
    "slug": "aily-dsh-dsh-approval-inbox",
@@ -9825,6 +9935,17 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/airenburen/dsh-windows-notify",
+   "note": ""
+  },
+  {
+   "owner": "airkate36",
+   "repo": "Wakefile",
+   "slug": "airkate36-wakefile",
+   "name": "Wakefile",
+   "category": "identity",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/airkate36/Wakefile",
    "note": ""
   },
   {
@@ -10653,6 +10774,17 @@
    "note": ""
   },
   {
+   "owner": "alei37",
+   "repo": "dsh-weaveflow",
+   "slug": "alei37-dsh-weaveflow",
+   "name": "dsh-weaveflow",
+   "category": "ui",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/alei37/dsh-weaveflow",
+   "note": ""
+  },
+  {
    "owner": "AleixRocal",
    "repo": "dsh-sidepanel-web",
    "slug": "aleixrocal-dsh-sidepanel-web",
@@ -10720,6 +10852,17 @@
   },
   {
    "owner": "alexbigdic",
+   "repo": "dsh-git-branch-dock",
+   "slug": "alexbigdic-dsh-git-branch-dock",
+   "name": "dsh-git-branch-dock",
+   "category": "git",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/alexbigdic/dsh-git-branch-dock",
+   "note": ""
+  },
+  {
+   "owner": "alexbigdic",
    "repo": "dsh-memo-kit",
    "slug": "alexbigdic-dsh-memo-kit",
    "name": "dsh-memo-kit",
@@ -10782,6 +10925,17 @@
    "npm": "@alexturbo/dsh-roblox-development",
    "harness": "dsh",
    "url": "https://github.com/alexmbright/dsh-roblox-development",
+   "note": ""
+  },
+  {
+   "owner": "ALexoyXD",
+   "repo": "dsh-free-time",
+   "slug": "alexoyxd-dsh-free-time",
+   "name": "dsh-free-time",
+   "category": "workflow",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/ALexoyXD/dsh-free-time",
    "note": ""
   },
   {
@@ -10870,6 +11024,17 @@
    "npm": "@aliangbaby/dsh-fusion-lean",
    "harness": "dsh",
    "url": "https://github.com/Aliang-code/dsh-fusion-lean",
+   "note": ""
+  },
+  {
+   "owner": "Aliarrrrr",
+   "repo": "dsh-pi-catalog-refresh",
+   "slug": "aliarrrrr-dsh-pi-catalog-refresh",
+   "name": "dsh-pi-catalog-refresh",
+   "category": "model",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/Aliarrrrr/dsh-pi-catalog-refresh",
    "note": ""
   },
   {
@@ -11555,17 +11720,6 @@
    "note": ""
   },
   {
-   "owner": "alvinhuang0509-design",
-   "repo": "dsh-connect-teleagent",
-   "slug": "alvinhuang0509-design-dsh-connect-teleagent",
-   "name": "dsh-connect-teleagent",
-   "category": "model",
-   "npm": "dsh-connect-teleagent",
-   "harness": "dsh",
-   "url": "https://github.com/alvinhuang0509-design/dsh-connect-teleagent",
-   "note": ""
-  },
-  {
    "owner": "alvinlui-hk",
    "repo": "dsh-browser-bridge",
    "slug": "alvinlui-hk-dsh-browser-bridge",
@@ -12193,17 +12347,6 @@
    "note": ""
   },
   {
-   "owner": "Analoty",
-   "repo": "dsh-auto-click",
-   "slug": "analoty-dsh-auto-click",
-   "name": "dsh-auto-click",
-   "category": "ui",
-   "npm": "dsh-auto-click",
-   "harness": "dsh",
-   "url": "https://github.com/Analoty/dsh-auto-click",
-   "note": ""
-  },
-  {
    "owner": "ananke2077",
    "repo": "dsh-office-desk",
    "slug": "ananke2077-dsh-office-desk",
@@ -12234,6 +12377,17 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/Anarrogantcat/dsh-identity",
+   "note": ""
+  },
+  {
+   "owner": "Anarrogantcat",
+   "repo": "dsh-identity-v2",
+   "slug": "anarrogantcat-dsh-identity-v2",
+   "name": "dsh-identity-v2",
+   "category": "identity",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/Anarrogantcat/dsh-identity-v2",
    "note": ""
   },
   {
@@ -12535,6 +12689,17 @@
   },
   {
    "owner": "angel291592",
+   "repo": "dsh-myintent",
+   "slug": "angel291592-dsh-myintent",
+   "name": "dsh-myintent",
+   "category": "session",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/angel291592/dsh-myintent",
+   "note": ""
+  },
+  {
+   "owner": "angel291592",
    "repo": "dsh-submodel",
    "slug": "angel291592-dsh-submodel",
    "name": "dsh-submodel",
@@ -12542,17 +12707,6 @@
    "npm": "dsh-submodel",
    "harness": "dsh",
    "url": "https://github.com/angel291592/dsh-submodel",
-   "note": ""
-  },
-  {
-   "owner": "angel291592",
-   "repo": "Intent-Router",
-   "slug": "angel291592-intent-router",
-   "name": "Intent-Router",
-   "category": "session",
-   "npm": "dsh-intent-router",
-   "harness": "dsh",
-   "url": "https://github.com/angel291592/Intent-Router",
    "note": ""
   },
   {
@@ -12718,6 +12872,17 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/AngleZhang-ZhangJiao/dsh-orchestrator2",
+   "note": ""
+  },
+  {
+   "owner": "AngLi1997",
+   "repo": "dsh-plugin-sync",
+   "slug": "angli1997-dsh-plugin-sync",
+   "name": "dsh-plugin-sync",
+   "category": "tools",
+   "npm": "dsh-plugin-sync",
+   "harness": "dsh",
+   "url": "https://github.com/AngLi1997/dsh-plugin-sync",
    "note": ""
   },
   {
@@ -12894,6 +13059,17 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/anitman/dsh-plugin-video-player",
+   "note": ""
+  },
+  {
+   "owner": "aniu66y-source",
+   "repo": "dsh-tool-call-guard",
+   "slug": "aniu66y-source-dsh-tool-call-guard",
+   "name": "dsh-tool-call-guard",
+   "category": "security",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/aniu66y-source/dsh-tool-call-guard",
    "note": ""
   },
   {
@@ -13125,6 +13301,17 @@
    "npm": "@anonyjcy/dsh-j-space",
    "harness": "dsh",
    "url": "https://github.com/AnonyJcy/dsh-j-space",
+   "note": ""
+  },
+  {
+   "owner": "Ansellwan",
+   "repo": "DeepSeekHarness-Session-Delete",
+   "slug": "ansellwan-deepseekharness-session-delete",
+   "name": "DeepSeekHarness-Session-Delete",
+   "category": "session",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/Ansellwan/DeepSeekHarness-Session-Delete",
    "note": ""
   },
   {
@@ -13422,6 +13609,28 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/Anzerwhite/dsh-local-codex",
+   "note": ""
+  },
+  {
+   "owner": "anzhaohao",
+   "repo": "DragView",
+   "slug": "anzhaohao-dragview",
+   "name": "DragView",
+   "category": "ui",
+   "npm": "dsh-dragview",
+   "harness": "dsh",
+   "url": "https://github.com/anzhaohao/DragView",
+   "note": ""
+  },
+  {
+   "owner": "anzhaohao",
+   "repo": "dsh-side-chat-plus-plus",
+   "slug": "anzhaohao-dsh-side-chat-plus-plus",
+   "name": "dsh-side-chat-plus-plus",
+   "category": "session",
+   "npm": "dsh-side-chat-plus-plus",
+   "harness": "dsh",
+   "url": "https://github.com/anzhaohao/dsh-side-chat-plus-plus",
    "note": ""
   },
   {
@@ -13752,6 +13961,17 @@
    "npm": "dsh-whale-widget-plus",
    "harness": "dsh",
    "url": "https://github.com/aploses/dsh-whale-widget-plus",
+   "note": ""
+  },
+  {
+   "owner": "apolenkov",
+   "repo": "dsh-provider-proxy",
+   "slug": "apolenkov-dsh-provider-proxy",
+   "name": "dsh-provider-proxy",
+   "category": "model",
+   "npm": "@apolenkov/dsh-provider-proxy",
+   "harness": "dsh",
+   "url": "https://github.com/apolenkov/dsh-provider-proxy",
    "note": ""
   },
   {
@@ -14261,6 +14481,28 @@
    "note": ""
   },
   {
+   "owner": "arfarfgit",
+   "repo": "dsh-relay",
+   "slug": "arfarfgit-dsh-relay",
+   "name": "dsh-relay",
+   "category": "workflow",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/arfarfgit/dsh-relay",
+   "note": ""
+  },
+  {
+   "owner": "arfarfgit",
+   "repo": "dsh-session-colors",
+   "slug": "arfarfgit-dsh-session-colors",
+   "name": "dsh-session-colors",
+   "category": "ui",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/arfarfgit/dsh-session-colors",
+   "note": ""
+  },
+  {
    "owner": "Arfrsa",
    "repo": "dsh-sidebar-sections",
    "slug": "arfrsa-dsh-sidebar-sections",
@@ -14269,17 +14511,6 @@
    "npm": "dsh-sidebar-sections",
    "harness": "dsh",
    "url": "https://github.com/Arfrsa/dsh-sidebar-sections",
-   "note": ""
-  },
-  {
-   "owner": "Ariakage",
-   "repo": "dsh-claude-effort-slider",
-   "slug": "ariakage-dsh-claude-effort-slider",
-   "name": "dsh-claude-effort-slider",
-   "category": "ui",
-   "npm": "",
-   "harness": "dsh",
-   "url": "https://github.com/Ariakage/dsh-claude-effort-slider",
    "note": ""
   },
   {
@@ -14525,6 +14756,17 @@
    "note": ""
   },
   {
+   "owner": "ArstraOBY",
+   "repo": "dsh-easy-style",
+   "slug": "arstraoby-dsh-easy-style",
+   "name": "dsh-easy-style",
+   "category": "ui",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/ArstraOBY/dsh-easy-style",
+   "note": ""
+  },
+  {
    "owner": "artaniszhou",
    "repo": "dsh-atan-daily",
    "slug": "artaniszhou-dsh-atan-daily",
@@ -14712,17 +14954,6 @@
    "note": ""
   },
   {
-   "owner": "ascrm",
-   "repo": "dsh-memory",
-   "slug": "ascrm-dsh-memory",
-   "name": "dsh-memory",
-   "category": "memory",
-   "npm": "@ascrm88/dsh-memory",
-   "harness": "dsh",
-   "url": "https://github.com/ascrm/dsh-memory",
-   "note": ""
-  },
-  {
    "owner": "ASD-2233996",
    "repo": "dsh-auto-context",
    "slug": "asd-2233996-dsh-auto-context",
@@ -14808,6 +15039,17 @@
    "npm": "@ash-qw/dsh-theme-prts",
    "harness": "dsh",
    "url": "https://github.com/ash-qw/dsh-theme-prts",
+   "note": ""
+  },
+  {
+   "owner": "Ashe1y",
+   "repo": "ez-dsh-prompt-optimizer",
+   "slug": "ashe1y-ez-dsh-prompt-optimizer",
+   "name": "ez-dsh-prompt-optimizer",
+   "category": "ui",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/Ashe1y/ez-dsh-prompt-optimizer",
    "note": ""
   },
   {
@@ -15075,17 +15317,6 @@
    "note": ""
   },
   {
-   "owner": "aspirinaskd",
-   "repo": "edge-browser-bridge",
-   "slug": "aspirinaskd-edge-browser-bridge",
-   "name": "edge-browser-bridge",
-   "category": "browser",
-   "npm": "edge-browser-bridge",
-   "harness": "dsh",
-   "url": "https://github.com/aspirinaskd/edge-browser-bridge",
-   "note": ""
-  },
-  {
    "owner": "AssassinVIX",
    "repo": "fairy-zzz-plugin",
    "slug": "assassinvix-fairy-zzz-plugin",
@@ -15281,17 +15512,6 @@
    "npm": "dsh-asuta-cdx-plus",
    "harness": "dsh",
    "url": "https://github.com/Asuta/dsh-cdx-plus",
-   "note": ""
-  },
-  {
-   "owner": "asxiuxiu",
-   "repo": "dsh-quick-open",
-   "slug": "asxiuxiu-dsh-quick-open",
-   "name": "dsh-quick-open",
-   "category": "ui",
-   "npm": "dsh-quick-open",
-   "harness": "dsh",
-   "url": "https://github.com/asxiuxiu/dsh-quick-open",
    "note": ""
   },
   {
@@ -15952,6 +16172,17 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/Awaker-OTE/readingspace-dsh",
+   "note": ""
+  },
+  {
+   "owner": "awaYFawa",
+   "repo": "dsh-fastboot",
+   "slug": "awayfawa-dsh-fastboot",
+   "name": "dsh-fastboot",
+   "category": "tools",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/awaYFawa/dsh-fastboot",
    "note": ""
   },
   {
@@ -18376,6 +18607,17 @@
   },
   {
    "owner": "beacon-ai-labs",
+   "repo": "dsh-dongleya",
+   "slug": "beacon-ai-labs-dsh-dongleya",
+   "name": "dsh-dongleya",
+   "category": "tools",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/beacon-ai-labs/dsh-dongleya",
+   "note": ""
+  },
+  {
+   "owner": "beacon-ai-labs",
    "repo": "dsh-explore",
    "slug": "beacon-ai-labs-dsh-explore",
    "name": "dsh-explore",
@@ -20421,6 +20663,17 @@
    "note": ""
   },
   {
+   "owner": "blueskymoon",
+   "repo": "dsh-net-inspector",
+   "slug": "blueskymoon-dsh-net-inspector",
+   "name": "dsh-net-inspector",
+   "category": "dev",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/blueskymoon/dsh-net-inspector",
+   "note": ""
+  },
+  {
    "owner": "bluestar2019",
    "repo": "dsh-whale-boot-theme",
    "slug": "bluestar2019-dsh-whale-boot-theme",
@@ -20594,6 +20847,17 @@
    "npm": "dsh-visible-action-row",
    "harness": "dsh",
    "url": "https://github.com/Bobnemimimmi/dsh-visible-action-row",
+   "note": ""
+  },
+  {
+   "owner": "bobostudio",
+   "repo": "dsh-session-lens",
+   "slug": "bobostudio-dsh-session-lens",
+   "name": "Session Lens",
+   "category": "session",
+   "npm": "dsh-session-lens",
+   "harness": "dsh",
+   "url": "https://github.com/bobostudio/dsh-session-lens",
    "note": ""
   },
   {
@@ -21731,72 +21995,6 @@
   },
   {
    "owner": "bushizhanghan",
-   "repo": "dsh-arg-guard",
-   "slug": "bushizhanghan-dsh-arg-guard",
-   "name": "dsh-arg-guard",
-   "category": "security",
-   "npm": "@bushizhanghan/dsh-arg-guard",
-   "harness": "dsh",
-   "url": "https://github.com/bushizhanghan/dsh-arg-guard",
-   "note": ""
-  },
-  {
-   "owner": "bushizhanghan",
-   "repo": "dsh-compaction-audit",
-   "slug": "bushizhanghan-dsh-compaction-audit",
-   "name": "dsh-compaction-audit",
-   "category": "dev",
-   "npm": "@bushizhanghan/dsh-compaction-audit",
-   "harness": "dsh",
-   "url": "https://github.com/bushizhanghan/dsh-compaction-audit",
-   "note": ""
-  },
-  {
-   "owner": "bushizhanghan",
-   "repo": "dsh-context-budget",
-   "slug": "bushizhanghan-dsh-context-budget",
-   "name": "dsh-context-budget",
-   "category": "dev",
-   "npm": "@bushizhanghan/dsh-context-budget",
-   "harness": "dsh",
-   "url": "https://github.com/bushizhanghan/dsh-context-budget",
-   "note": ""
-  },
-  {
-   "owner": "bushizhanghan",
-   "repo": "dsh-openfoam-doctor",
-   "slug": "bushizhanghan-dsh-openfoam-doctor",
-   "name": "dsh-openfoam-doctor",
-   "category": "dev",
-   "npm": "@bushizhanghan/dsh-openfoam-doctor",
-   "harness": "dsh",
-   "url": "https://github.com/bushizhanghan/dsh-openfoam-doctor",
-   "note": ""
-  },
-  {
-   "owner": "bushizhanghan",
-   "repo": "dsh-page-monitor",
-   "slug": "bushizhanghan-dsh-page-monitor",
-   "name": "dsh-page-monitor",
-   "category": "workflow",
-   "npm": "@bushizhanghan/dsh-page-monitor",
-   "harness": "dsh",
-   "url": "https://github.com/bushizhanghan/dsh-page-monitor",
-   "note": ""
-  },
-  {
-   "owner": "bushizhanghan",
-   "repo": "dsh-profile-doctor",
-   "slug": "bushizhanghan-dsh-profile-doctor",
-   "name": "dsh-profile-doctor",
-   "category": "dev",
-   "npm": "@bushizhanghan/dsh-profile-doctor",
-   "harness": "dsh",
-   "url": "https://github.com/bushizhanghan/dsh-profile-doctor",
-   "note": ""
-  },
-  {
-   "owner": "bushizhanghan",
    "repo": "dsh-publish-gate",
    "slug": "bushizhanghan-dsh-publish-gate",
    "name": "dsh-publish-gate",
@@ -21804,17 +22002,6 @@
    "npm": "@bushizhanghan/dsh-publish-gate",
    "harness": "dsh",
    "url": "https://github.com/bushizhanghan/dsh-publish-gate",
-   "note": ""
-  },
-  {
-   "owner": "bushizhanghan",
-   "repo": "dsh-routing-forensics",
-   "slug": "bushizhanghan-dsh-routing-forensics",
-   "name": "dsh-routing-forensics",
-   "category": "usage",
-   "npm": "@bushizhanghan/dsh-routing-forensics",
-   "harness": "dsh",
-   "url": "https://github.com/bushizhanghan/dsh-routing-forensics",
    "note": ""
   },
   {
@@ -21837,17 +22024,6 @@
    "npm": "@bushizhanghan/dsh-workmate",
    "harness": "dsh",
    "url": "https://github.com/bushizhanghan/dsh-workbuddy-harness",
-   "note": ""
-  },
-  {
-   "owner": "bushizhanghan",
-   "repo": "dsh-workspace-switch-cost",
-   "slug": "bushizhanghan-dsh-workspace-switch-cost",
-   "name": "dsh-workspace-switch-cost",
-   "category": "usage",
-   "npm": "@bushizhanghan/dsh-workspace-switch-cost",
-   "harness": "dsh",
-   "url": "https://github.com/bushizhanghan/dsh-workspace-switch-cost",
    "note": ""
   },
   {
@@ -22720,17 +22896,6 @@
    "note": ""
   },
   {
-   "owner": "canarybuilds",
-   "repo": "dsh-mobile-ui",
-   "slug": "canarybuilds-dsh-mobile-ui",
-   "name": "dsh-mobile-ui",
-   "category": "ui",
-   "npm": "@canary-builds/dsh-mobile-ui",
-   "harness": "dsh",
-   "url": "https://github.com/canarybuilds/dsh-mobile-ui",
-   "note": ""
-  },
-  {
    "owner": "CanaryJing",
    "repo": "dsh-big-fat-whale-maid-adaptive",
    "slug": "canaryjing-dsh-big-fat-whale-maid-adaptive",
@@ -22808,17 +22973,6 @@
    "note": ""
   },
   {
-   "owner": "caoqinnan-web",
-   "repo": "organize-workspace-sessions",
-   "slug": "caoqinnan-web-organize-workspace-sessions",
-   "name": "organize-workspace-sessions",
-   "category": "session",
-   "npm": "",
-   "harness": "dsh",
-   "url": "https://github.com/caoqinnan-web/organize-workspace-sessions",
-   "note": ""
-  },
-  {
    "owner": "caorui1005",
    "repo": "session-recycle",
    "slug": "caorui1005-session-recycle",
@@ -22871,6 +23025,17 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/caoxiaohu7745-bot/kongmu-im-bridge",
+   "note": ""
+  },
+  {
+   "owner": "caoyi1455-cy",
+   "repo": "dsh-live-meeting",
+   "slug": "caoyi1455-cy-dsh-live-meeting",
+   "name": "dsh-live-meeting",
+   "category": "voice",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/caoyi1455-cy/dsh-live-meeting",
    "note": ""
   },
   {
@@ -23105,6 +23270,17 @@
    "note": ""
   },
   {
+   "owner": "caseclose",
+   "repo": "dsh-whip-supervisor",
+   "slug": "caseclose-dsh-whip-supervisor",
+   "name": "dsh-whip-supervisor",
+   "category": "workflow",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/caseclose/dsh-whip-supervisor",
+   "note": ""
+  },
+  {
    "owner": "CassiaTw1g",
    "repo": "dsh-new-session",
    "slug": "cassiatw1g-dsh-new-session",
@@ -23227,6 +23403,17 @@
   },
   {
    "owner": "caticat",
+   "repo": "dsh-desk-pet",
+   "slug": "caticat-dsh-desk-pet",
+   "name": "dsh-desk-pet",
+   "category": "ui",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/caticat/dsh-desk-pet",
+   "note": ""
+  },
+  {
+   "owner": "caticat",
    "repo": "dsh-session-delete",
    "slug": "caticat-dsh-session-delete",
    "name": "dsh-session-delete",
@@ -23245,6 +23432,17 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/caticat/dsh-session-finder",
+   "note": ""
+  },
+  {
+   "owner": "caticat",
+   "repo": "dsh-session-order",
+   "slug": "caticat-dsh-session-order",
+   "name": "dsh-session-order",
+   "category": "session",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/caticat/dsh-session-order",
    "note": ""
   },
   {
@@ -23685,6 +23883,17 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/ccq1/dsh-side-panel",
+   "note": ""
+  },
+  {
+   "owner": "ccr-wer",
+   "repo": "dsh-xmarket",
+   "slug": "ccr-wer-dsh-xmarket",
+   "name": "dsh-xmarket",
+   "category": "market",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/ccr-wer/dsh-xmarket",
    "note": ""
   },
   {
@@ -24590,6 +24799,17 @@
    "note": ""
   },
   {
+   "owner": "charliesbyte",
+   "repo": "dsh-workspace-activity",
+   "slug": "charliesbyte-dsh-workspace-activity",
+   "name": "dsh-workspace-activity",
+   "category": "ui",
+   "npm": "dsh-workspace-activity",
+   "harness": "dsh",
+   "url": "https://github.com/charliesbyte/dsh-workspace-activity",
+   "note": ""
+  },
+  {
    "owner": "Charliewhale",
    "repo": "bridge",
    "slug": "charliewhale-bridge",
@@ -24799,6 +25019,17 @@
    "note": ""
   },
   {
+   "owner": "cheklov-spec",
+   "repo": "hybrid-vault",
+   "slug": "cheklov-spec-hybrid-vault",
+   "name": "hybrid-vault",
+   "category": "security",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/cheklov-spec/hybrid-vault",
+   "note": ""
+  },
+  {
    "owner": "chelly4",
    "repo": "dsh-plugin-cyrene-live2d",
    "slug": "chelly4-dsh-plugin-cyrene-live2d",
@@ -24807,17 +25038,6 @@
    "npm": "dsh-plugin-cyrene-live2d",
    "harness": "dsh",
    "url": "https://github.com/chelly4/dsh-plugin-cyrene-live2d",
-   "note": ""
-  },
-  {
-   "owner": "chelungung",
-   "repo": "dsh-memory-shelf",
-   "slug": "chelungung-dsh-memory-shelf",
-   "name": "dsh-memory-shelf",
-   "category": "memory",
-   "npm": "dsh-memory-shelf",
-   "harness": "dsh",
-   "url": "https://github.com/chelungung/dsh-memory-shelf",
    "note": ""
   },
   {
@@ -25236,6 +25456,17 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/Chenghui-Liang/dsh-web-pick",
+   "note": ""
+  },
+  {
+   "owner": "chengliang1228",
+   "repo": "dsh-cyt-forwarder",
+   "slug": "chengliang1228-dsh-cyt-forwarder",
+   "name": "dsh-cyt-forwarder",
+   "category": "tools",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/chengliang1228/dsh-cyt-forwarder",
    "note": ""
   },
   {
@@ -26109,6 +26340,39 @@
   },
   {
    "owner": "cheso-ai-platform",
+   "repo": "dsh-cheso-image",
+   "slug": "cheso-ai-platform-dsh-cheso-image",
+   "name": "dsh-cheso-image",
+   "category": "tools",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/cheso-ai-platform/dsh-cheso-image",
+   "note": ""
+  },
+  {
+   "owner": "cheso-ai-platform",
+   "repo": "dsh-cheso-poster",
+   "slug": "cheso-ai-platform-dsh-cheso-poster",
+   "name": "dsh-cheso-poster",
+   "category": "tools",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/cheso-ai-platform/dsh-cheso-poster",
+   "note": ""
+  },
+  {
+   "owner": "cheso-ai-platform",
+   "repo": "dsh-cheso-ppt",
+   "slug": "cheso-ai-platform-dsh-cheso-ppt",
+   "name": "dsh-cheso-ppt",
+   "category": "tools",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/cheso-ai-platform/dsh-cheso-ppt",
+   "note": ""
+  },
+  {
+   "owner": "cheso-ai-platform",
    "repo": "dsh-cheso-translate",
    "slug": "cheso-ai-platform-dsh-cheso-translate",
    "name": "dsh-cheso-translate",
@@ -26116,6 +26380,17 @@
    "npm": "dsh-cheso-translate",
    "harness": "dsh",
    "url": "https://github.com/cheso-ai-platform/dsh-cheso-translate",
+   "note": ""
+  },
+  {
+   "owner": "cheso-ai-platform",
+   "repo": "dsh-cheso-video",
+   "slug": "cheso-ai-platform-dsh-cheso-video",
+   "name": "dsh-cheso-video",
+   "category": "tools",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/cheso-ai-platform/dsh-cheso-video",
    "note": ""
   },
   {
@@ -26160,6 +26435,17 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/Chhlafiu4312/dsh-mcp-bridge",
+   "note": ""
+  },
+  {
+   "owner": "chiang21fcb",
+   "repo": "cn-linebreak",
+   "slug": "chiang21fcb-cn-linebreak",
+   "name": "cn-linebreak",
+   "category": "tools",
+   "npm": "cn-linebreak",
+   "harness": "dsh",
+   "url": "https://github.com/chiang21fcb/cn-linebreak",
    "note": ""
   },
   {
@@ -27263,17 +27549,6 @@
    "note": ""
   },
   {
-   "owner": "Chygyo",
-   "repo": "dsh-comcode-quota",
-   "slug": "chygyo-dsh-comcode-quota",
-   "name": "dsh-comcode-quota",
-   "category": "usage",
-   "npm": "",
-   "harness": "dsh",
-   "url": "https://github.com/Chygyo/dsh-comcode-quota",
-   "note": ""
-  },
-  {
    "owner": "chytest1",
    "repo": "investment-workbench",
    "slug": "chytest1-investment-workbench",
@@ -27656,6 +27931,17 @@
    "npm": "dsh-trigger-task",
    "harness": "dsh",
    "url": "https://github.com/cjh235142-svg/dsh-trigger",
+   "note": ""
+  },
+  {
+   "owner": "cjj66696",
+   "repo": "dsh-swarm-pet",
+   "slug": "cjj66696-dsh-swarm-pet",
+   "name": "dsh-swarm-pet",
+   "category": "fun",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/cjj66696/dsh-swarm-pet",
    "note": ""
   },
   {
@@ -28243,6 +28529,17 @@
   },
   {
    "owner": "CM-Silence",
+   "repo": "dsh-mo-anything",
+   "slug": "cm-silence-dsh-mo-anything",
+   "name": "dsh-mo-anything",
+   "category": "workflow",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/CM-Silence/dsh-mo-anything",
+   "note": ""
+  },
+  {
+   "owner": "CM-Silence",
    "repo": "dsh-mo-image",
    "slug": "cm-silence-dsh-mo-image",
    "name": "dsh-mo-image",
@@ -28569,6 +28866,17 @@
    "npm": "dsh-diff-workbench",
    "harness": "dsh",
    "url": "https://github.com/CodeLab629/dsh-diff-workbench",
+   "note": ""
+  },
+  {
+   "owner": "codeMonkey-Pine",
+   "repo": "dsh-wallpaper",
+   "slug": "codemonkey-pine-dsh-wallpaper",
+   "name": "dsh-wallpaper",
+   "category": "theme",
+   "npm": "dsh-wallpaper",
+   "harness": "dsh",
+   "url": "https://github.com/codeMonkey-Pine/dsh-wallpaper",
    "note": ""
   },
   {
@@ -29254,6 +29562,17 @@
    "note": ""
   },
   {
+   "owner": "Cosine1313",
+   "repo": "dsh-origin-automation",
+   "slug": "cosine1313-dsh-origin-automation",
+   "name": "dsh-origin-automation",
+   "category": "tools",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/Cosine1313/dsh-origin-automation",
+   "note": ""
+  },
+  {
    "owner": "CosmerHomura",
    "repo": "dsh-yoimiya-theme",
    "slug": "cosmerhomura-dsh-yoimiya-theme",
@@ -29298,17 +29617,6 @@
    "note": ""
   },
   {
-   "owner": "cotton1candy",
-   "repo": "dsh-cua-desktop",
-   "slug": "cotton1candy-dsh-cua-desktop",
-   "name": "dsh-cua-desktop",
-   "category": "browser",
-   "npm": "",
-   "harness": "dsh",
-   "url": "https://github.com/cotton1candy/dsh-cua-desktop",
-   "note": ""
-  },
-  {
    "owner": "couldbeme",
    "repo": "dsh-write-gate",
    "slug": "couldbeme-dsh-write-gate",
@@ -29339,6 +29647,17 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/cp990207/dsh-usage-ledger",
+   "note": ""
+  },
+  {
+   "owner": "cpf505213159",
+   "repo": "dsh-season-fx",
+   "slug": "cpf505213159-dsh-season-fx",
+   "name": "dsh-season-fx",
+   "category": "ui",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/cpf505213159/dsh-season-fx",
    "note": ""
   },
   {
@@ -31333,6 +31652,17 @@
    "note": ""
   },
   {
+   "owner": "daiyun169",
+   "repo": "dsh-xiaokeai-pet",
+   "slug": "daiyun169-dsh-xiaokeai-pet",
+   "name": "dsh-xiaokeai-pet",
+   "category": "fun",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/daiyun169/dsh-xiaokeai-pet",
+   "note": ""
+  },
+  {
    "owner": "DaJiang07",
    "repo": "dsh-plugin-backup",
    "slug": "dajiang07-dsh-plugin-backup",
@@ -32367,6 +32697,17 @@
    "note": ""
   },
   {
+   "owner": "DawnFz",
+   "repo": "dsh-antigravity-theme",
+   "slug": "dawnfz-dsh-antigravity-theme",
+   "name": "dsh-antigravity-theme",
+   "category": "theme",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/DawnFz/dsh-antigravity-theme",
+   "note": ""
+  },
+  {
    "owner": "dawnliming",
    "repo": "dsh-chinese-mode",
    "slug": "dawnliming-dsh-chinese-mode",
@@ -32840,6 +33181,17 @@
    "note": ""
   },
   {
+   "owner": "DDweidong",
+   "repo": "dsh-conversation-manager",
+   "slug": "ddweidong-dsh-conversation-manager",
+   "name": "dsh-conversation-manager",
+   "category": "session",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/DDweidong/dsh-conversation-manager",
+   "note": ""
+  },
+  {
    "owner": "ddy-007",
    "repo": "dsh-client-resume-button",
    "slug": "ddy-007-dsh-client-resume-button",
@@ -33247,17 +33599,6 @@
    "note": ""
   },
   {
-   "owner": "demacia1314",
-   "repo": "dsh-airdrop",
-   "slug": "demacia1314-dsh-airdrop",
-   "name": "dsh-airdrop",
-   "category": "ui",
-   "npm": "",
-   "harness": "dsh",
-   "url": "https://github.com/demacia1314/dsh-airdrop",
-   "note": ""
-  },
-  {
    "owner": "Demerier",
    "repo": "dsh-image-forge",
    "slug": "demerier-dsh-image-forge",
@@ -33464,6 +33805,17 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/Derek-Y-JQ/knowledge-galaxy",
+   "note": ""
+  },
+  {
+   "owner": "DerekZhangbj",
+   "repo": "dsh-compaction-selective",
+   "slug": "derekzhangbj-dsh-compaction-selective",
+   "name": "dsh-compaction-selective",
+   "category": "session",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/DerekZhangbj/dsh-compaction-selective",
    "note": ""
   },
   {
@@ -34732,6 +35084,28 @@
    "note": ""
   },
   {
+   "owner": "DingLiPlus",
+   "repo": "dsh-desktop-ball",
+   "slug": "dingliplus-dsh-desktop-ball",
+   "name": "dsh-desktop-ball",
+   "category": "ui",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/DingLiPlus/dsh-desktop-ball",
+   "note": ""
+  },
+  {
+   "owner": "DingLiPlus",
+   "repo": "dsh-t3-model-picker-enhanced",
+   "slug": "dingliplus-dsh-t3-model-picker-enhanced",
+   "name": "dsh-t3-model-picker-enhanced",
+   "category": "ui",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/DingLiPlus/dsh-t3-model-picker-enhanced",
+   "note": ""
+  },
+  {
    "owner": "dingminhua",
    "repo": "dsh-connect-qoder",
    "slug": "dingminhua-dsh-connect-qoder",
@@ -34949,17 +35323,6 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/dirtywork22/dsh-client-ui-skin-bayern",
-   "note": ""
-  },
-  {
-   "owner": "disantosmyha-cloud",
-   "repo": "tempguard",
-   "slug": "disantosmyha-cloud-tempguard",
-   "name": "tempguard",
-   "category": "tools",
-   "npm": "dsh-plugin-tempguard",
-   "harness": "dsh",
-   "url": "https://github.com/disantosmyha-cloud/tempguard",
    "note": ""
   },
   {
@@ -35191,17 +35554,6 @@
    "npm": "dsh-zoom-ui",
    "harness": "dsh",
    "url": "https://github.com/dlgrv/dsh-zoom-ui",
-   "note": ""
-  },
-  {
-   "owner": "dly-collab",
-   "repo": "dsh-dongleya",
-   "slug": "dly-collab-dsh-dongleya",
-   "name": "dsh-dongleya",
-   "category": "tools",
-   "npm": "dsh-dongleya",
-   "harness": "dsh",
-   "url": "https://github.com/dly-collab/dsh-dongleya",
    "note": ""
   },
   {
@@ -36313,17 +36665,6 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/Dreamaniax/dsh-model-effort-chips",
-   "note": ""
-  },
-  {
-   "owner": "Dreamaniax",
-   "repo": "dsh-syn-config",
-   "slug": "dreamaniax-dsh-syn-config",
-   "name": "dsh-syn-config",
-   "category": "workflow",
-   "npm": "dsh-syn-config",
-   "harness": "dsh",
-   "url": "https://github.com/Dreamaniax/dsh-syn-config",
    "note": ""
   },
   {
@@ -37724,6 +38065,28 @@
    "note": ""
   },
   {
+   "owner": "duanyunlun",
+   "repo": "dsh-conversation-link",
+   "slug": "duanyunlun-dsh-conversation-link",
+   "name": "dsh-conversation-link",
+   "category": "session",
+   "npm": "dsh-conversation-link",
+   "harness": "dsh",
+   "url": "https://github.com/duanyunlun/dsh-conversation-link",
+   "note": ""
+  },
+  {
+   "owner": "duanyunlun",
+   "repo": "dsh-session-actions",
+   "slug": "duanyunlun-dsh-session-actions",
+   "name": "dsh-session-actions",
+   "category": "ui",
+   "npm": "dsh-session-actions",
+   "harness": "dsh",
+   "url": "https://github.com/duanyunlun/dsh-session-actions",
+   "note": ""
+  },
+  {
    "owner": "Duanyy0813",
    "repo": "dsh-prompt-clarifier",
    "slug": "duanyy0813-dsh-prompt-clarifier",
@@ -38007,6 +38370,28 @@
    "npm": "dsh-splash",
    "harness": "dsh",
    "url": "https://github.com/dustcpu/dsh-geometric-splash",
+   "note": ""
+  },
+  {
+   "owner": "dustleafwjl",
+   "repo": "dsh-personal-bot",
+   "slug": "dustleafwjl-dsh-personal-bot",
+   "name": "dsh-personal-bot",
+   "category": "workflow",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/dustleafwjl/dsh-personal-bot",
+   "note": ""
+  },
+  {
+   "owner": "dustleafwjl",
+   "repo": "dsh-projdict",
+   "slug": "dustleafwjl-dsh-projdict",
+   "name": "dsh-projdict",
+   "category": "docs",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/dustleafwjl/dsh-projdict",
    "note": ""
   },
   {
@@ -40453,6 +40838,17 @@
   },
   {
    "owner": "erlingmijiang",
+   "repo": "dsh-llm-wiki-plus",
+   "slug": "erlingmijiang-dsh-llm-wiki-plus",
+   "name": "dsh-llm-wiki-plus",
+   "category": "tools",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/erlingmijiang/dsh-llm-wiki-plus",
+   "note": ""
+  },
+  {
+   "owner": "erlingmijiang",
    "repo": "dsh-lorebooklike-prompt-tool",
    "slug": "erlingmijiang-dsh-lorebooklike-prompt-tool",
    "name": "dsh-lorebooklike-prompt-tool",
@@ -41849,6 +42245,17 @@
    "note": ""
   },
   {
+   "owner": "fangmingqing",
+   "repo": "dsh-stm32-course",
+   "slug": "fangmingqing-dsh-stm32-course",
+   "name": "dsh-stm32-course",
+   "category": "skill",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/fangmingqing/dsh-stm32-course",
+   "note": ""
+  },
+  {
    "owner": "fangqian616",
    "repo": "dsh-say",
    "slug": "fangqian616-dsh-say",
@@ -41945,6 +42352,17 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/fanpaiiiii/dsh-provider-folding",
+   "note": ""
+  },
+  {
+   "owner": "fanpaisk",
+   "repo": "dsh-quote-jump",
+   "slug": "fanpaisk-dsh-quote-jump",
+   "name": "dsh-quote-jump",
+   "category": "session",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/fanpaisk/dsh-quote-jump",
    "note": ""
   },
   {
@@ -42763,13 +43181,13 @@
   },
   {
    "owner": "FelixJiashengFu",
-   "repo": "dsh-haoba-mode",
-   "slug": "felixjiashengfu-dsh-haoba-mode",
-   "name": "dsh-haoba-mode",
-   "category": "model",
-   "npm": "dsh-haoba-mode",
+   "repo": "dsh-force-collab",
+   "slug": "felixjiashengfu-dsh-force-collab",
+   "name": "dsh-force-collab",
+   "category": "agi",
+   "npm": "dsh-force-collab",
    "harness": "dsh",
-   "url": "https://github.com/FelixJiashengFu/dsh-haoba-mode",
+   "url": "https://github.com/FelixJiashengFu/dsh-force-collab",
    "note": ""
   },
   {
@@ -42781,6 +43199,17 @@
    "npm": "dsh-muse-code",
    "harness": "dsh",
    "url": "https://github.com/FelixJiashengFu/dsh-muse-code",
+   "note": ""
+  },
+  {
+   "owner": "FelixJiashengFu",
+   "repo": "dsh-preview-theme",
+   "slug": "felixjiashengfu-dsh-preview-theme",
+   "name": "dsh-preview-theme",
+   "category": "theme",
+   "npm": "dsh-preview-theme",
+   "harness": "dsh",
+   "url": "https://github.com/FelixJiashengFu/dsh-preview-theme",
    "note": ""
   },
   {
@@ -43023,6 +43452,17 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/fengmingdian-2/dsh-screen-answer",
+   "note": ""
+  },
+  {
+   "owner": "fengmingdian-2",
+   "repo": "reinventing-the-translation-wheel",
+   "slug": "fengmingdian-2-reinventing-the-translation-wheel",
+   "name": "reinventing-the-translation-wheel",
+   "category": "tools",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/fengmingdian-2/reinventing-the-translation-wheel",
    "note": ""
   },
   {
@@ -43364,17 +43804,6 @@
    "npm": "dsh-odoo-sdd",
    "harness": "dsh",
    "url": "https://github.com/fhidalgodev/dsh-odoo-sdd",
-   "note": ""
-  },
-  {
-   "owner": "fiatlux2333",
-   "repo": "dsh-Cicada",
-   "slug": "fiatlux2333-dsh-cicada",
-   "name": "dsh-Cicada",
-   "category": "security",
-   "npm": "",
-   "harness": "dsh",
-   "url": "https://github.com/fiatlux2333/dsh-Cicada",
    "note": ""
   },
   {
@@ -44093,17 +44522,6 @@
    "note": ""
   },
   {
-   "owner": "FleetingEcho",
-   "repo": "dsh-powerdesk",
-   "slug": "fleetingecho-dsh-powerdesk",
-   "name": "dsh-powerdesk",
-   "category": "dev",
-   "npm": "",
-   "harness": "dsh",
-   "url": "https://github.com/FleetingEcho/dsh-powerdesk",
-   "note": ""
-  },
-  {
    "owner": "Fleey",
    "repo": "deepseek-harness-acp",
    "slug": "fleey-deepseek-harness-acp",
@@ -44167,6 +44585,17 @@
    "npm": "dsh-chatting-pet",
    "harness": "dsh",
    "url": "https://github.com/flhy666/dsh-chatting-pet",
+   "note": ""
+  },
+  {
+   "owner": "flipradar",
+   "repo": "resell-pro-claude-plugin",
+   "slug": "flipradar-resell-pro-claude-plugin",
+   "name": "resell-pro-claude-plugin",
+   "category": "tools",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/flipradar/resell-pro-claude-plugin",
    "note": ""
   },
   {
@@ -45864,17 +46293,6 @@
    "note": ""
   },
   {
-   "owner": "fufuf-c",
-   "repo": "dsh-token",
-   "slug": "fufuf-c-dsh-token",
-   "name": "dsh-token",
-   "category": "usage",
-   "npm": "@fufuf-c/dsh-token",
-   "harness": "dsh",
-   "url": "https://github.com/fufuf-c/dsh-token",
-   "note": ""
-  },
-  {
    "owner": "fuguang12123",
    "repo": "dsh-theme-inkstone",
    "slug": "fuguang12123-dsh-theme-inkstone",
@@ -46569,6 +46987,17 @@
   },
   {
    "owner": "G-Grant",
+   "repo": "dsh-useful-tools",
+   "slug": "g-grant-dsh-useful-tools",
+   "name": "dsh-useful-tools",
+   "category": "theme",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/G-Grant/dsh-useful-tools",
+   "note": ""
+  },
+  {
+   "owner": "G-Grant",
    "repo": "dsh-worktree-manager",
    "slug": "g-grant-dsh-worktree-manager",
    "name": "dsh-worktree-manager",
@@ -46653,39 +47082,6 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/g4yzx/dsh-persona-cetacea",
-   "note": ""
-  },
-  {
-   "owner": "G57651",
-   "repo": "dsh-diy-layout",
-   "slug": "g57651-dsh-diy-layout",
-   "name": "dsh-diy-layout",
-   "category": "ui",
-   "npm": "",
-   "harness": "dsh",
-   "url": "https://github.com/G57651/dsh-diy-layout",
-   "note": ""
-  },
-  {
-   "owner": "G57651",
-   "repo": "dsh-dual-checkin",
-   "slug": "g57651-dsh-dual-checkin",
-   "name": "dsh-dual-checkin",
-   "category": "usage",
-   "npm": "",
-   "harness": "dsh",
-   "url": "https://github.com/G57651/dsh-dual-checkin",
-   "note": ""
-  },
-  {
-   "owner": "G57651",
-   "repo": "dsh-one-click-restart",
-   "slug": "g57651-dsh-one-click-restart",
-   "name": "dsh-one-click-restart",
-   "category": "dev",
-   "npm": "",
-   "harness": "dsh",
-   "url": "https://github.com/G57651/dsh-one-click-restart",
    "note": ""
   },
   {
@@ -47181,6 +47577,28 @@
    "npm": "dsh-zcode-cli",
    "harness": "dsh",
    "url": "https://github.com/Gaudi-XIX/dsh-zcode-cli",
+   "note": ""
+  },
+  {
+   "owner": "Gauss-long",
+   "repo": "dsh-chat-cleaner",
+   "slug": "gauss-long-dsh-chat-cleaner",
+   "name": "dsh-chat-cleaner",
+   "category": "session",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/Gauss-long/dsh-chat-cleaner",
+   "note": ""
+  },
+  {
+   "owner": "Gauss-long",
+   "repo": "dsh-codexstyle-effort",
+   "slug": "gauss-long-dsh-codexstyle-effort",
+   "name": "dsh-codexstyle-effort",
+   "category": "ui",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/Gauss-long/dsh-codexstyle-effort",
    "note": ""
   },
   {
@@ -47833,6 +48251,17 @@
    "note": ""
   },
   {
+   "owner": "Genshinbro101",
+   "repo": "dsh-Real-time-interaction",
+   "slug": "genshinbro101-dsh-real-time-interaction",
+   "name": "dsh-Real-time-interaction",
+   "category": "fun",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/Genshinbro101/dsh-Real-time-interaction",
+   "note": ""
+  },
+  {
    "owner": "gentle-knight",
    "repo": "dsh-cannbot-connect",
    "slug": "gentle-knight-dsh-cannbot-connect",
@@ -48208,6 +48637,28 @@
   },
   {
    "owner": "gifts1912",
+   "repo": "ai-chat-history-resume-session-handoff-claude-code-codex-cursor-warmpass",
+   "slug": "gifts1912-ai-chat-history-resume-session-handoff-claude-code-codex-cursor-warmpass",
+   "name": "ai-chat-history-resume-session-handoff-claude-code-codex-cursor-warmpass",
+   "category": "session",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/gifts1912/ai-chat-history-resume-session-handoff-claude-code-codex-cursor-warmpass",
+   "note": ""
+  },
+  {
+   "owner": "gifts1912",
+   "repo": "ai-humanizer-chinese-rewrite-plaintone",
+   "slug": "gifts1912-ai-humanizer-chinese-rewrite-plaintone",
+   "name": "ai-humanizer-chinese-rewrite-plaintone",
+   "category": "tools",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/gifts1912/ai-humanizer-chinese-rewrite-plaintone",
+   "note": ""
+  },
+  {
+   "owner": "gifts1912",
    "repo": "ai-notes-memo-todo-agent-task-manager-notehandoff",
    "slug": "gifts1912-ai-notes-memo-todo-agent-task-manager-notehandoff",
    "name": "ai-notes-memo-todo-agent-task-manager-notehandoff",
@@ -48237,6 +48688,17 @@
    "npm": "dsh-claimdiff",
    "harness": "dsh",
    "url": "https://github.com/gifts1912/ClaimDiff",
+   "note": ""
+  },
+  {
+   "owner": "gifts1912",
+   "repo": "code-refactoring-regression-guardrail-git-bug-fix-keepfix",
+   "slug": "gifts1912-code-refactoring-regression-guardrail-git-bug-fix-keepfix",
+   "name": "code-refactoring-regression-guardrail-git-bug-fix-keepfix",
+   "category": "git",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/gifts1912/code-refactoring-regression-guardrail-git-bug-fix-keepfix",
    "note": ""
   },
   {
@@ -48285,24 +48747,13 @@
   },
   {
    "owner": "gifts1912",
-   "repo": "InkMap",
-   "slug": "gifts1912-inkmap",
-   "name": "InkMap",
+   "repo": "markdown-mindmap-inkmap",
+   "slug": "gifts1912-markdown-mindmap-inkmap",
+   "name": "markdown-mindmap-inkmap",
    "category": "docs",
    "npm": "",
    "harness": "dsh",
-   "url": "https://github.com/gifts1912/InkMap",
-   "note": ""
-  },
-  {
-   "owner": "gifts1912",
-   "repo": "KeepFix",
-   "slug": "gifts1912-keepfix",
-   "name": "KeepFix",
-   "category": "git",
-   "npm": "dsh-keepfix",
-   "harness": "dsh",
-   "url": "https://github.com/gifts1912/KeepFix",
+   "url": "https://github.com/gifts1912/markdown-mindmap-inkmap",
    "note": ""
   },
   {
@@ -48405,17 +48856,6 @@
    "note": ""
   },
   {
-   "owner": "gifts1912",
-   "repo": "WarmPass",
-   "slug": "gifts1912-warmpass",
-   "name": "WarmPass",
-   "category": "session",
-   "npm": "dsh-warmpass",
-   "harness": "dsh",
-   "url": "https://github.com/gifts1912/WarmPass",
-   "note": ""
-  },
-  {
    "owner": "gigaflw",
    "repo": "dsh-fft-paper-trading",
    "slug": "gigaflw-dsh-fft-paper-trading",
@@ -48424,6 +48864,17 @@
    "npm": "@dsh-ft/dsh-fft-paper-trading",
    "harness": "dsh",
    "url": "https://github.com/gigaflw/dsh-fft-paper-trading",
+   "note": ""
+  },
+  {
+   "owner": "Gigi1231899",
+   "repo": "dsh-plugin-career_mentor",
+   "slug": "gigi1231899-dsh-plugin-career-mentor",
+   "name": "dsh-plugin-career_mentor",
+   "category": "workflow",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/Gigi1231899/dsh-plugin-career_mentor",
    "note": ""
   },
   {
@@ -51012,6 +51463,17 @@
    "note": ""
   },
   {
+   "owner": "guishen101",
+   "repo": "dsh-codex-continuity",
+   "slug": "guishen101-dsh-codex-continuity",
+   "name": "dsh-codex-continuity",
+   "category": "ui",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/guishen101/dsh-codex-continuity",
+   "note": ""
+  },
+  {
    "owner": "guiwowow",
    "repo": "dsh-reply-notify",
    "slug": "guiwowow-dsh-reply-notify",
@@ -51504,17 +51966,6 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/GV-megumi/dsh-known-issues",
-   "note": ""
-  },
-  {
-   "owner": "gwsbhqt",
-   "repo": "dsh-insight",
-   "slug": "gwsbhqt-dsh-insight",
-   "name": "dsh-insight",
-   "category": "dev",
-   "npm": "@gwsbhqt/dsh-insight",
-   "harness": "dsh",
-   "url": "https://github.com/gwsbhqt/dsh-insight",
    "note": ""
   },
   {
@@ -53003,61 +53454,6 @@
    "note": ""
   },
   {
-   "owner": "Hao0311",
-   "repo": "dsh-deferred-approvals",
-   "slug": "hao0311-dsh-deferred-approvals",
-   "name": "dsh-deferred-approvals",
-   "category": "security",
-   "npm": "dsh-deferred-approvals",
-   "harness": "dsh",
-   "url": "https://github.com/Hao0311/dsh-deferred-approvals",
-   "note": ""
-  },
-  {
-   "owner": "Hao0311",
-   "repo": "dsh-mimo-tts",
-   "slug": "hao0311-dsh-mimo-tts",
-   "name": "dsh-mimo-tts",
-   "category": "voice",
-   "npm": "dsh-mimo-tts",
-   "harness": "dsh",
-   "url": "https://github.com/Hao0311/dsh-mimo-tts",
-   "note": ""
-  },
-  {
-   "owner": "Hao0311",
-   "repo": "dsh-model-price",
-   "slug": "hao0311-dsh-model-price",
-   "name": "dsh-model-price",
-   "category": "usage",
-   "npm": "dsh-model-price",
-   "harness": "dsh",
-   "url": "https://github.com/Hao0311/dsh-model-price",
-   "note": ""
-  },
-  {
-   "owner": "Hao0311",
-   "repo": "dsh-sidebar-tidy",
-   "slug": "hao0311-dsh-sidebar-tidy",
-   "name": "dsh-sidebar-tidy",
-   "category": "ui",
-   "npm": "@hao0311/dsh-sidebar-tidy",
-   "harness": "dsh",
-   "url": "https://github.com/Hao0311/dsh-sidebar-tidy",
-   "note": ""
-  },
-  {
-   "owner": "Hao0311",
-   "repo": "dsh-timebox",
-   "slug": "hao0311-dsh-timebox",
-   "name": "dsh-timebox",
-   "category": "workflow",
-   "npm": "dsh-timebox",
-   "harness": "dsh",
-   "url": "https://github.com/Hao0311/dsh-timebox",
-   "note": ""
-  },
-  {
    "owner": "haochi72",
    "repo": "dsh-auto-continue-429",
    "slug": "haochi72-dsh-auto-continue-429",
@@ -53077,6 +53473,17 @@
    "npm": "dsh-model-protocol-matrix",
    "harness": "dsh",
    "url": "https://github.com/haodanhui521/dsh-model-protocol-matrix",
+   "note": ""
+  },
+  {
+   "owner": "HaoDavis",
+   "repo": "dsh-skill-tags",
+   "slug": "haodavis-dsh-skill-tags",
+   "name": "dsh-skill-tags",
+   "category": "skill",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/HaoDavis/dsh-skill-tags",
    "note": ""
   },
   {
@@ -53267,14 +53674,14 @@
    "note": ""
   },
   {
-   "owner": "happpsee",
-   "repo": "dsh-desktop-app",
-   "slug": "happpsee-dsh-desktop-app",
-   "name": "dsh-desktop-app",
-   "category": "skill",
-   "npm": "dsh-desktop-app",
+   "owner": "Haozisa",
+   "repo": "dsh-body",
+   "slug": "haozisa-dsh-body",
+   "name": "dsh-body",
+   "category": "fun",
+   "npm": "",
    "harness": "dsh",
-   "url": "https://github.com/happpsee/dsh-desktop-app",
+   "url": "https://github.com/Haozisa/dsh-body",
    "note": ""
   },
   {
@@ -53748,6 +54155,17 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/hatsuyuki0103/oh-my-deepseek-harness",
+   "note": ""
+  },
+  {
+   "owner": "HattabbI4",
+   "repo": "dsh-peak-notify",
+   "slug": "hattabbi4-dsh-peak-notify",
+   "name": "dsh-peak-notify",
+   "category": "notify",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/HattabbI4/dsh-peak-notify",
    "note": ""
   },
   {
@@ -57084,6 +57502,17 @@
    "note": ""
   },
   {
+   "owner": "houlemon0130",
+   "repo": "dsh-proof-gate",
+   "slug": "houlemon0130-dsh-proof-gate",
+   "name": "dsh-proof-gate",
+   "category": "dev",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/houlemon0130/dsh-proof-gate",
+   "note": ""
+  },
+  {
    "owner": "houwudi14010",
    "repo": "dsh-global-find",
    "slug": "houwudi14010-dsh-global-find",
@@ -57862,6 +58291,17 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/huaiaishuai/dsh-memory-box",
+   "note": ""
+  },
+  {
+   "owner": "huaizhuanghub",
+   "repo": "dsh-persona-dafeiyu",
+   "slug": "huaizhuanghub-dsh-persona-dafeiyu",
+   "name": "dsh-persona-dafeiyu",
+   "category": "identity",
+   "npm": "dsh-persona-dafeiyu",
+   "harness": "dsh",
+   "url": "https://github.com/huaizhuanghub/dsh-persona-dafeiyu",
    "note": ""
   },
   {
@@ -59372,6 +59812,17 @@
    "note": ""
   },
   {
+   "owner": "Hy-ou",
+   "repo": "dsh-theme-levitate",
+   "slug": "hy-ou-dsh-theme-levitate",
+   "name": "dsh-theme-levitate",
+   "category": "theme",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/Hy-ou/dsh-theme-levitate",
+   "note": ""
+  },
+  {
    "owner": "HYcally",
    "repo": "dsh-preset-studio",
    "slug": "hycally-dsh-preset-studio",
@@ -60374,6 +60825,17 @@
   },
   {
    "owner": "idoall",
+   "repo": "dsh-oath",
+   "slug": "idoall-dsh-oath",
+   "name": "dsh-oath",
+   "category": "workflow",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/idoall/dsh-oath",
+   "note": ""
+  },
+  {
+   "owner": "idoall",
    "repo": "dsh-quick-replies",
    "slug": "idoall-dsh-quick-replies",
    "name": "dsh-quick-replies",
@@ -60612,6 +61074,17 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/IHS470/dsh-plugin-restart",
+   "note": ""
+  },
+  {
+   "owner": "iibyteCoder",
+   "repo": "dsh-plugins",
+   "slug": "iibytecoder-dsh-plugins",
+   "name": "dsh-plugins",
+   "category": "session",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/iibyteCoder/dsh-plugins",
    "note": ""
   },
   {
@@ -61209,6 +61682,17 @@
    "note": ""
   },
   {
+   "owner": "imMamdouhaboammar",
+   "repo": "get-fable",
+   "slug": "immamdouhaboammar-get-fable",
+   "name": "get-fable",
+   "category": "workflow",
+   "npm": "get-fable",
+   "harness": "dsh",
+   "url": "https://github.com/imMamdouhaboammar/get-fable",
+   "note": ""
+  },
+  {
    "owner": "Imnotndesh",
    "repo": "dsh-peak-pricing-warning",
    "slug": "imnotndesh-dsh-peak-pricing-warning",
@@ -61272,6 +61756,17 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/imtwa/dsh-recall-sessions",
+   "note": ""
+  },
+  {
+   "owner": "imwhatiam",
+   "repo": "dsh-mosaic",
+   "slug": "imwhatiam-dsh-mosaic",
+   "name": "dsh-mosaic",
+   "category": "ui",
+   "npm": "dsh-mosaic",
+   "harness": "dsh",
+   "url": "https://github.com/imwhatiam/dsh-mosaic",
    "note": ""
   },
   {
@@ -61558,6 +62053,17 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/inMessionante19/dsh-desktop-glass",
+   "note": ""
+  },
+  {
+   "owner": "inner-purity",
+   "repo": "dsh-agenthub",
+   "slug": "inner-purity-dsh-agenthub",
+   "name": "dsh-agenthub",
+   "category": "memory",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/inner-purity/dsh-agenthub",
    "note": ""
   },
   {
@@ -63046,6 +63552,17 @@
    "note": ""
   },
   {
+   "owner": "jacktdw0017",
+   "repo": "dsh-sidebar-account-balance",
+   "slug": "jacktdw0017-dsh-sidebar-account-balance",
+   "name": "dsh-sidebar-account-balance",
+   "category": "ui",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/jacktdw0017/dsh-sidebar-account-balance",
+   "note": ""
+  },
+  {
    "owner": "JackWangSIA",
    "repo": "dsh-ai-notepad",
    "slug": "jackwangsia-dsh-ai-notepad",
@@ -63098,6 +63615,17 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/JackyHuang75414/dsh-fun-waiting",
+   "note": ""
+  },
+  {
+   "owner": "jackywang1301",
+   "repo": "dsh-upgrade-skill",
+   "slug": "jackywang1301-dsh-upgrade-skill",
+   "name": "dsh-upgrade-skill",
+   "category": "skill",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/jackywang1301/dsh-upgrade-skill",
    "note": ""
   },
   {
@@ -65411,6 +65939,17 @@
    "note": ""
   },
   {
+   "owner": "JiangFanGao",
+   "repo": "dsh-api-quota",
+   "slug": "jiangfangao-dsh-api-quota",
+   "name": "dsh-api-quota",
+   "category": "usage",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/JiangFanGao/dsh-api-quota",
+   "note": ""
+  },
+  {
    "owner": "jiangli07",
    "repo": "dsh-deepseek-quota-bar",
    "slug": "jiangli07-dsh-deepseek-quota-bar",
@@ -66391,6 +66930,17 @@
   },
   {
    "owner": "jing-hy",
+   "repo": "dsh-task-runner",
+   "slug": "jing-hy-dsh-task-runner",
+   "name": "dsh-task-runner",
+   "category": "tools",
+   "npm": "dsh-task-runner",
+   "harness": "dsh",
+   "url": "https://github.com/jing-hy/dsh-task-runner",
+   "note": ""
+  },
+  {
+   "owner": "jing-hy",
    "repo": "dsh-unified-market",
    "slug": "jing-hy-dsh-unified-market",
    "name": "dsh-unified-market",
@@ -66838,6 +67388,17 @@
    "npm": "dsh-token-panorama",
    "harness": "dsh",
    "url": "https://github.com/jiuwu02/dsh-token-panorama",
+   "note": ""
+  },
+  {
+   "owner": "JiuXiangZ",
+   "repo": "dsh-folder-grant",
+   "slug": "jiuxiangz-dsh-folder-grant",
+   "name": "dsh-folder-grant",
+   "category": "security",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/JiuXiangZ/dsh-folder-grant",
    "note": ""
   },
   {
@@ -70834,6 +71395,17 @@
    "note": ""
   },
   {
+   "owner": "Kannmu",
+   "repo": "dsh-raw-mode",
+   "slug": "kannmu-dsh-raw-mode",
+   "name": "dsh-raw-mode",
+   "category": "workflow",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/Kannmu/dsh-raw-mode",
+   "note": ""
+  },
+  {
    "owner": "KanoNoUta",
    "repo": "dsh-captain",
    "slug": "kanonouta-dsh-captain",
@@ -70977,6 +71549,39 @@
    "note": ""
   },
   {
+   "owner": "Kascox",
+   "repo": "dsh-toolkit-contract-dashboard",
+   "slug": "kascox-dsh-toolkit-contract-dashboard",
+   "name": "dsh-toolkit-contract-dashboard",
+   "category": "ui",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/Kascox/dsh-toolkit-contract-dashboard",
+   "note": ""
+  },
+  {
+   "owner": "Kascox",
+   "repo": "dsh-toolkit-model-defaults",
+   "slug": "kascox-dsh-toolkit-model-defaults",
+   "name": "dsh-toolkit-model-defaults",
+   "category": "model",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/Kascox/dsh-toolkit-model-defaults",
+   "note": ""
+  },
+  {
+   "owner": "Kascox",
+   "repo": "dsh-toolkit-plan-goal",
+   "slug": "kascox-dsh-toolkit-plan-goal",
+   "name": "dsh-toolkit-plan-goal",
+   "category": "workflow",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/Kascox/dsh-toolkit-plan-goal",
+   "note": ""
+  },
+  {
    "owner": "kasdjg",
    "repo": "dsh-taskbar-lamp",
    "slug": "kasdjg-dsh-taskbar-lamp",
@@ -71073,6 +71678,17 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/kaveys/agent-user-profile",
+   "note": ""
+  },
+  {
+   "owner": "KawaiiSparkle",
+   "repo": "dsh-newapi-pricing",
+   "slug": "kawaiisparkle-dsh-newapi-pricing",
+   "name": "dsh-newapi-pricing",
+   "category": "model",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/KawaiiSparkle/dsh-newapi-pricing",
    "note": ""
   },
   {
@@ -71293,6 +71909,17 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/keerzzz/dsh-wechat-ro",
+   "note": ""
+  },
+  {
+   "owner": "keinbk",
+   "repo": "egressgate",
+   "slug": "keinbk-egressgate",
+   "name": "egressgate",
+   "category": "tools",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/keinbk/egressgate",
    "note": ""
   },
   {
@@ -71722,6 +72349,17 @@
    "npm": "dsh-windows-screenshot",
    "harness": "dsh",
    "url": "https://github.com/KevinMKRL/dsh-windows-screenshot",
+   "note": ""
+  },
+  {
+   "owner": "kevinvane",
+   "repo": "dsh-today-spend",
+   "slug": "kevinvane-dsh-today-spend",
+   "name": "dsh-today-spend",
+   "category": "usage",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/kevinvane/dsh-today-spend",
    "note": ""
   },
   {
@@ -72283,6 +72921,17 @@
    "npm": "dsh-claude-preset",
    "harness": "dsh",
    "url": "https://github.com/killher1/dsh-claude-preset",
+   "note": ""
+  },
+  {
+   "owner": "KillIsLeakedLove",
+   "repo": "smoother-dsh",
+   "slug": "killisleakedlove-smoother-dsh",
+   "name": "smoother-dsh",
+   "category": "ui",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/KillIsLeakedLove/smoother-dsh",
    "note": ""
   },
   {
@@ -73232,6 +73881,17 @@
    "note": ""
   },
   {
+   "owner": "kldrgm718",
+   "repo": "dsh-chat-qa-outline",
+   "slug": "kldrgm718-dsh-chat-qa-outline",
+   "name": "dsh-chat-qa-outline",
+   "category": "session",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/kldrgm718/dsh-chat-qa-outline",
+   "note": ""
+  },
+  {
    "owner": "klebreis-fisher-martin",
    "repo": "ds-portal-memory",
    "slug": "klebreis-fisher-martin-ds-portal-memory",
@@ -73705,6 +74365,17 @@
    "note": ""
   },
   {
+   "owner": "Konata9",
+   "repo": "dsh-terminal-toggle",
+   "slug": "konata9-dsh-terminal-toggle",
+   "name": "dsh-terminal-toggle",
+   "category": "ui",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/Konata9/dsh-terminal-toggle",
+   "note": ""
+  },
+  {
    "owner": "kongbai-shike",
    "repo": "dsh-novel-wallpaper",
    "slug": "kongbai-shike-dsh-novel-wallpaper",
@@ -73900,17 +74571,6 @@
    "npm": "dsh-plugin-telleru",
    "harness": "dsh",
    "url": "https://github.com/kookoolive/dsh-plugin-telleru",
-   "note": ""
-  },
-  {
-   "owner": "koopmannleon19977-cmyk",
-   "repo": "dsh-unthrottle",
-   "slug": "koopmannleon19977-cmyk-dsh-unthrottle",
-   "name": "dsh-unthrottle",
-   "category": "model",
-   "npm": "dsh-unthrottle",
-   "harness": "dsh",
-   "url": "https://github.com/koopmannleon19977-cmyk/dsh-unthrottle",
    "note": ""
   },
   {
@@ -74299,6 +74959,17 @@
    "note": ""
   },
   {
+   "owner": "kuangry",
+   "repo": "dsh-model-group-fold",
+   "slug": "kuangry-dsh-model-group-fold",
+   "name": "dsh-model-group-fold",
+   "category": "ui",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/kuangry/dsh-model-group-fold",
+   "note": ""
+  },
+  {
    "owner": "kuboprotocol",
    "repo": "dsh-vertal-run",
    "slug": "kuboprotocol-dsh-vertal-run",
@@ -74318,17 +74989,6 @@
    "npm": "dsh-date-clock",
    "harness": "dsh",
    "url": "https://github.com/kuchaguangjie/dsh-date-clock",
-   "note": ""
-  },
-  {
-   "owner": "kui123456789",
-   "repo": "dsh-codex-workflow",
-   "slug": "kui123456789-dsh-codex-workflow",
-   "name": "dsh-codex-workflow",
-   "category": "workflow",
-   "npm": "",
-   "harness": "dsh",
-   "url": "https://github.com/kui123456789/dsh-codex-workflow",
    "note": ""
   },
   {
@@ -74772,6 +75432,17 @@
    "note": ""
   },
   {
+   "owner": "kw-96",
+   "repo": "dsh-mission-tower",
+   "slug": "kw-96-dsh-mission-tower",
+   "name": "dsh-mission-tower",
+   "category": "dev",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/kw-96/dsh-mission-tower",
+   "note": ""
+  },
+  {
    "owner": "kw12121212",
    "repo": "strict-spec-driven",
    "slug": "kw12121212-strict-spec-driven",
@@ -74868,6 +75539,28 @@
    "npm": "@kyf-eng/dsh-threads",
    "harness": "dsh",
    "url": "https://github.com/Kyf-eng/dsh-threads",
+   "note": ""
+  },
+  {
+   "owner": "Kyle-li-marshall",
+   "repo": "dsh-figma-arkui",
+   "slug": "kyle-li-marshall-dsh-figma-arkui",
+   "name": "dsh-figma-arkui",
+   "category": "skill",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/Kyle-li-marshall/dsh-figma-arkui",
+   "note": ""
+  },
+  {
+   "owner": "Kyle-li-marshall",
+   "repo": "dsh-github-copilot-credits",
+   "slug": "kyle-li-marshall-dsh-github-copilot-credits",
+   "name": "dsh-github-copilot-credits",
+   "category": "usage",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/Kyle-li-marshall/dsh-github-copilot-credits",
    "note": ""
   },
   {
@@ -76081,6 +76774,28 @@
    "note": ""
   },
   {
+   "owner": "LBL667",
+   "repo": "dsh-image-engine",
+   "slug": "lbl667-dsh-image-engine",
+   "name": "dsh-image-engine",
+   "category": "vision",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/LBL667/dsh-image-engine",
+   "note": ""
+  },
+  {
+   "owner": "LBL667",
+   "repo": "dsh-skills-engine",
+   "slug": "lbl667-dsh-skills-engine",
+   "name": "dsh-skills-engine",
+   "category": "skill",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/LBL667/dsh-skills-engine",
+   "note": ""
+  },
+  {
    "owner": "lcestou",
    "repo": "dsh-oh-my-claude",
    "slug": "lcestou-dsh-oh-my-claude",
@@ -76961,6 +77676,17 @@
    "note": ""
   },
   {
+   "owner": "Leesin596",
+   "repo": "dsh-thread-rail",
+   "slug": "leesin596-dsh-thread-rail",
+   "name": "dsh-thread-rail",
+   "category": "ui",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/Leesin596/dsh-thread-rail",
+   "note": ""
+  },
+  {
    "owner": "leetom314",
    "repo": "dsh-delivery-ledger",
    "slug": "leetom314-dsh-delivery-ledger",
@@ -77380,13 +78106,13 @@
   },
   {
    "owner": "lengkuxiaomao",
-   "repo": "mawenzhi-dsh-plugin-delete-conversation",
-   "slug": "lengkuxiaomao-mawenzhi-dsh-plugin-delete-conversation",
-   "name": "mawenzhi-dsh-plugin-delete-conversation",
+   "repo": "dsh-delete-record",
+   "slug": "lengkuxiaomao-dsh-delete-record",
+   "name": "dsh-delete-record",
    "category": "session",
    "npm": "",
    "harness": "dsh",
-   "url": "https://github.com/lengkuxiaomao/mawenzhi-dsh-plugin-delete-conversation",
+   "url": "https://github.com/lengkuxiaomao/dsh-delete-record",
    "note": ""
   },
   {
@@ -78102,17 +78828,6 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/lg6169219/dsh-fatfish-level",
-   "note": ""
-  },
-  {
-   "owner": "lgquan",
-   "repo": "dsh-voco",
-   "slug": "lgquan-dsh-voco",
-   "name": "dsh-voco",
-   "category": "voice",
-   "npm": "@flowingspring/dsh-voco",
-   "harness": "dsh",
-   "url": "https://github.com/lgquan/dsh-voco",
    "note": ""
   },
   {
@@ -79601,6 +80316,17 @@
    "note": ""
   },
   {
+   "owner": "lili-luo",
+   "repo": "dsh-plugin-bundle",
+   "slug": "lili-luo-dsh-plugin-bundle",
+   "name": "dsh-plugin-bundle",
+   "category": "model",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/lili-luo/dsh-plugin-bundle",
+   "note": ""
+  },
+  {
    "owner": "LilisTech",
    "repo": "dsh-sidebar-quote",
    "slug": "lilistech-dsh-sidebar-quote",
@@ -80591,6 +81317,17 @@
    "note": ""
   },
   {
+   "owner": "linus-code",
+   "repo": "dsh-prompt-auto-enhancer",
+   "slug": "linus-code-dsh-prompt-auto-enhancer",
+   "name": "dsh-prompt-auto-enhancer",
+   "category": "ui",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/linus-code/dsh-prompt-auto-enhancer",
+   "note": ""
+  },
+  {
    "owner": "Linusteller",
    "repo": "dsh-session-delete",
    "slug": "linusteller-dsh-session-delete",
@@ -80973,6 +81710,17 @@
    "npm": "dsh-session-ledger",
    "harness": "dsh",
    "url": "https://github.com/lishibin/dsh-session-ledger",
+   "note": ""
+  },
+  {
+   "owner": "lishibin",
+   "repo": "dsh-skill-delta",
+   "slug": "lishibin-dsh-skill-delta",
+   "name": "dsh-skill-delta",
+   "category": "skill",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/lishibin/dsh-skill-delta",
    "note": ""
   },
   {
@@ -82835,6 +83583,17 @@
    "note": ""
   },
   {
+   "owner": "LiuZhiDun",
+   "repo": "continue-learning",
+   "slug": "liuzhidun-continue-learning",
+   "name": "continue-learning",
+   "category": "memory",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/LiuZhiDun/continue-learning",
+   "note": ""
+  },
+  {
    "owner": "liuzhihao-min",
    "repo": "dsh-answer-timing",
    "slug": "liuzhihao-min-dsh-answer-timing",
@@ -83008,6 +83767,17 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/Lixiuxiu559/AgentForge",
+   "note": ""
+  },
+  {
+   "owner": "Lixxcn",
+   "repo": "dsh-compaction-ratio",
+   "slug": "lixxcn-dsh-compaction-ratio",
+   "name": "dsh-compaction-ratio",
+   "category": "session",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/Lixxcn/dsh-compaction-ratio",
    "note": ""
   },
   {
@@ -83990,17 +84760,6 @@
    "note": ""
   },
   {
-   "owner": "lmk2215",
-   "repo": "dsh-session-lock",
-   "slug": "lmk2215-dsh-session-lock",
-   "name": "dsh-session-lock",
-   "category": "security",
-   "npm": "",
-   "harness": "dsh",
-   "url": "https://github.com/lmk2215/dsh-session-lock",
-   "note": ""
-  },
-  {
    "owner": "lmmcsb",
    "repo": "dsh-quad-layout",
    "slug": "lmmcsb-dsh-quad-layout",
@@ -84695,28 +85454,6 @@
   },
   {
    "owner": "lonelymoon87",
-   "repo": "dsh-code-intel",
-   "slug": "lonelymoon87-dsh-code-intel",
-   "name": "dsh-code-intel",
-   "category": "tools",
-   "npm": "dsh-code-intel",
-   "harness": "dsh",
-   "url": "https://github.com/lonelymoon87/dsh-code-intel",
-   "note": ""
-  },
-  {
-   "owner": "lonelymoon87",
-   "repo": "dsh-gitflow",
-   "slug": "lonelymoon87-dsh-gitflow",
-   "name": "dsh-gitflow",
-   "category": "git",
-   "npm": "dsh-gitflow",
-   "harness": "dsh",
-   "url": "https://github.com/lonelymoon87/dsh-gitflow",
-   "note": ""
-  },
-  {
-   "owner": "lonelymoon87",
    "repo": "dsh-guardian",
    "slug": "lonelymoon87-dsh-guardian",
    "name": "dsh-guardian",
@@ -85068,6 +85805,28 @@
    "note": ""
   },
   {
+   "owner": "Lostforest7",
+   "repo": "dsh-apirevise",
+   "slug": "lostforest7-dsh-apirevise",
+   "name": "dsh-apirevise",
+   "category": "dev",
+   "npm": "dsh-apirevise",
+   "harness": "dsh",
+   "url": "https://github.com/Lostforest7/dsh-apirevise",
+   "note": ""
+  },
+  {
+   "owner": "Lostforest7",
+   "repo": "dsh-encoding",
+   "slug": "lostforest7-dsh-encoding",
+   "name": "dsh-encoding",
+   "category": "tools",
+   "npm": "dsh-encoding",
+   "harness": "dsh",
+   "url": "https://github.com/Lostforest7/dsh-encoding",
+   "note": ""
+  },
+  {
    "owner": "lostgost888",
    "repo": "dsh-timezone-set",
    "slug": "lostgost888-dsh-timezone-set",
@@ -85197,6 +85956,17 @@
    "npm": "dsh-companion-qqbot",
    "harness": "dsh",
    "url": "https://github.com/lovams/dsh-companion-qqbot",
+   "note": ""
+  },
+  {
+   "owner": "lovcoxin",
+   "repo": "dsh-plugin-universal-preview",
+   "slug": "lovcoxin-dsh-plugin-universal-preview",
+   "name": "dsh-plugin-universal-preview",
+   "category": "ui",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/lovcoxin/dsh-plugin-universal-preview",
    "note": ""
   },
   {
@@ -85439,6 +86209,17 @@
    "npm": "dsh-molbio-tools",
    "harness": "dsh",
    "url": "https://github.com/lovy2004/dsh-molbio-tools",
+   "note": ""
+  },
+  {
+   "owner": "LowProfile666",
+   "repo": "dsh-quick-commands",
+   "slug": "lowprofile666-dsh-quick-commands",
+   "name": "dsh-quick-commands",
+   "category": "ui",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/LowProfile666/dsh-quick-commands",
    "note": ""
   },
   {
@@ -86022,6 +86803,17 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/LStar404/dsh-tool-ai-assist",
+   "note": ""
+  },
+  {
+   "owner": "lsyan-l",
+   "repo": "dsh-session-delete-menu",
+   "slug": "lsyan-l-dsh-session-delete-menu",
+   "name": "dsh-session-delete-menu",
+   "category": "session",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/lsyan-l/dsh-session-delete-menu",
    "note": ""
   },
   {
@@ -86653,17 +87445,6 @@
   },
   {
    "owner": "lucky8197",
-   "repo": "dsh-code-smell",
-   "slug": "lucky8197-dsh-code-smell",
-   "name": "dsh-code-smell",
-   "category": "git",
-   "npm": "",
-   "harness": "dsh",
-   "url": "https://github.com/lucky8197/dsh-code-smell",
-   "note": ""
-  },
-  {
-   "owner": "lucky8197",
    "repo": "dsh-devquest",
    "slug": "lucky8197-dsh-devquest",
    "name": "dsh-devquest",
@@ -86671,39 +87452,6 @@
    "npm": "dsh-devquest",
    "harness": "dsh",
    "url": "https://github.com/lucky8197/dsh-devquest",
-   "note": ""
-  },
-  {
-   "owner": "lucky8197",
-   "repo": "dsh-doc-guard",
-   "slug": "lucky8197-dsh-doc-guard",
-   "name": "dsh-doc-guard",
-   "category": "dev",
-   "npm": "",
-   "harness": "dsh",
-   "url": "https://github.com/lucky8197/dsh-doc-guard",
-   "note": ""
-  },
-  {
-   "owner": "lucky8197",
-   "repo": "dsh-git-hygiene",
-   "slug": "lucky8197-dsh-git-hygiene",
-   "name": "dsh-git-hygiene",
-   "category": "git",
-   "npm": "",
-   "harness": "dsh",
-   "url": "https://github.com/lucky8197/dsh-git-hygiene",
-   "note": ""
-  },
-  {
-   "owner": "lucky8197",
-   "repo": "dsh-weekly-digest",
-   "slug": "lucky8197-dsh-weekly-digest",
-   "name": "dsh-weekly-digest",
-   "category": "dev",
-   "npm": "",
-   "harness": "dsh",
-   "url": "https://github.com/lucky8197/dsh-weekly-digest",
    "note": ""
   },
   {
@@ -87103,6 +87851,17 @@
    "note": ""
   },
   {
+   "owner": "LukeYzb",
+   "repo": "dsh-search-switch-dyb",
+   "slug": "lukeyzb-dsh-search-switch-dyb",
+   "name": "dsh-search-switch-dyb",
+   "category": "ui",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/LukeYzb/dsh-search-switch-dyb",
+   "note": ""
+  },
+  {
    "owner": "lukstei",
    "repo": "dsh-plugins",
    "slug": "lukstei-dsh-plugins",
@@ -87320,6 +88079,17 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/Lumos-789/react-monitor-agent",
+   "note": ""
+  },
+  {
+   "owner": "lunaship",
+   "repo": "dsh-links",
+   "slug": "lunaship-dsh-links",
+   "name": "dsh-links",
+   "category": "remote",
+   "npm": "dsh-links",
+   "harness": "dsh",
+   "url": "https://github.com/lunaship/dsh-links",
    "note": ""
   },
   {
@@ -87859,6 +88629,17 @@
    "npm": "@lvxianchao/dsh-web-guard",
    "harness": "dsh",
    "url": "https://github.com/lvxianchao/dsh-web-guard",
+   "note": ""
+  },
+  {
+   "owner": "Lvxiongyi",
+   "repo": "dsh-rmb-cost",
+   "slug": "lvxiongyi-dsh-rmb-cost",
+   "name": "dsh-rmb-cost",
+   "category": "usage",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/Lvxiongyi/dsh-rmb-cost",
    "note": ""
   },
   {
@@ -88420,6 +89201,28 @@
    "npm": "@lyonleeeee/dsh-steer",
    "harness": "dsh",
    "url": "https://github.com/lyonleeeee/dsh-steer",
+   "note": ""
+  },
+  {
+   "owner": "lyp88997",
+   "repo": "dsh-browser-service",
+   "slug": "lyp88997-dsh-browser-service",
+   "name": "dsh-browser-service",
+   "category": "browser",
+   "npm": "dsh-browser-service",
+   "harness": "dsh",
+   "url": "https://github.com/lyp88997/dsh-browser-service",
+   "note": ""
+  },
+  {
+   "owner": "lyp88997",
+   "repo": "dsh-moli-browser",
+   "slug": "lyp88997-dsh-moli-browser",
+   "name": "dsh-moli-browser",
+   "category": "browser",
+   "npm": "dsh-moli-browser",
+   "harness": "dsh",
+   "url": "https://github.com/lyp88997/dsh-moli-browser",
    "note": ""
   },
   {
@@ -90315,6 +91118,28 @@
    "note": ""
   },
   {
+   "owner": "markweioss",
+   "repo": "dsh-reveal-fix-local",
+   "slug": "markweioss-dsh-reveal-fix-local",
+   "name": "dsh-reveal-fix-local",
+   "category": "ui",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/markweioss/dsh-reveal-fix-local",
+   "note": ""
+  },
+  {
+   "owner": "markweioss",
+   "repo": "dsh-temp-guard",
+   "slug": "markweioss-dsh-temp-guard",
+   "name": "dsh-temp-guard",
+   "category": "session",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/markweioss/dsh-temp-guard",
+   "note": ""
+  },
+  {
    "owner": "Marquez807",
    "repo": "dsh-experience-memory",
    "slug": "marquez807-dsh-experience-memory",
@@ -91514,6 +92339,17 @@
    "note": ""
   },
   {
+   "owner": "meihaoyidian",
+   "repo": "life-workbench",
+   "slug": "meihaoyidian-life-workbench",
+   "name": "life-workbench",
+   "category": "ui",
+   "npm": "dsh-life-workbench",
+   "harness": "dsh",
+   "url": "https://github.com/meihaoyidian/life-workbench",
+   "note": ""
+  },
+  {
    "owner": "meihuaanying",
    "repo": "dsh-panel-fold",
    "slug": "meihuaanying-dsh-panel-fold",
@@ -91702,6 +92538,50 @@
   },
   {
    "owner": "MeliodasYa",
+   "repo": "dsh-async-doctor",
+   "slug": "meliodasya-dsh-async-doctor",
+   "name": "dsh-async-doctor",
+   "category": "dev",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/MeliodasYa/dsh-async-doctor",
+   "note": ""
+  },
+  {
+   "owner": "MeliodasYa",
+   "repo": "dsh-boundary-fuzzer",
+   "slug": "meliodasya-dsh-boundary-fuzzer",
+   "name": "dsh-boundary-fuzzer",
+   "category": "tools",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/MeliodasYa/dsh-boundary-fuzzer",
+   "note": ""
+  },
+  {
+   "owner": "MeliodasYa",
+   "repo": "dsh-crypto-audit",
+   "slug": "meliodasya-dsh-crypto-audit",
+   "name": "dsh-crypto-audit",
+   "category": "security",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/MeliodasYa/dsh-crypto-audit",
+   "note": ""
+  },
+  {
+   "owner": "MeliodasYa",
+   "repo": "dsh-cycle-breaker",
+   "slug": "meliodasya-dsh-cycle-breaker",
+   "name": "dsh-cycle-breaker",
+   "category": "dev",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/MeliodasYa/dsh-cycle-breaker",
+   "note": ""
+  },
+  {
+   "owner": "MeliodasYa",
    "repo": "dsh-data-twin",
    "slug": "meliodasya-dsh-data-twin",
    "name": "dsh-data-twin",
@@ -91709,6 +92589,28 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/MeliodasYa/dsh-data-twin",
+   "note": ""
+  },
+  {
+   "owner": "MeliodasYa",
+   "repo": "dsh-dep-diet",
+   "slug": "meliodasya-dsh-dep-diet",
+   "name": "dsh-dep-diet",
+   "category": "dev",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/MeliodasYa/dsh-dep-diet",
+   "note": ""
+  },
+  {
+   "owner": "MeliodasYa",
+   "repo": "dsh-deserialize-guard",
+   "slug": "meliodasya-dsh-deserialize-guard",
+   "name": "dsh-deserialize-guard",
+   "category": "security",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/MeliodasYa/dsh-deserialize-guard",
    "note": ""
   },
   {
@@ -91724,6 +92626,127 @@
   },
   {
    "owner": "MeliodasYa",
+   "repo": "dsh-docker-doctor",
+   "slug": "meliodasya-dsh-docker-doctor",
+   "name": "dsh-docker-doctor",
+   "category": "workflow",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/MeliodasYa/dsh-docker-doctor",
+   "note": ""
+  },
+  {
+   "owner": "MeliodasYa",
+   "repo": "dsh-env-matrix",
+   "slug": "meliodasya-dsh-env-matrix",
+   "name": "dsh-env-matrix",
+   "category": "workflow",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/MeliodasYa/dsh-env-matrix",
+   "note": ""
+  },
+  {
+   "owner": "MeliodasYa",
+   "repo": "dsh-float-guard",
+   "slug": "meliodasya-dsh-float-guard",
+   "name": "dsh-float-guard",
+   "category": "dev",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/MeliodasYa/dsh-float-guard",
+   "note": ""
+  },
+  {
+   "owner": "MeliodasYa",
+   "repo": "dsh-gha-shield",
+   "slug": "meliodasya-dsh-gha-shield",
+   "name": "dsh-gha-shield",
+   "category": "security",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/MeliodasYa/dsh-gha-shield",
+   "note": ""
+  },
+  {
+   "owner": "MeliodasYa",
+   "repo": "dsh-http-hardener",
+   "slug": "meliodasya-dsh-http-hardener",
+   "name": "dsh-http-hardener",
+   "category": "security",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/MeliodasYa/dsh-http-hardener",
+   "note": ""
+  },
+  {
+   "owner": "MeliodasYa",
+   "repo": "dsh-hydration-guard",
+   "slug": "meliodasya-dsh-hydration-guard",
+   "name": "dsh-hydration-guard",
+   "category": "dev",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/MeliodasYa/dsh-hydration-guard",
+   "note": ""
+  },
+  {
+   "owner": "MeliodasYa",
+   "repo": "dsh-i18n-matrix",
+   "slug": "meliodasya-dsh-i18n-matrix",
+   "name": "dsh-i18n-matrix",
+   "category": "dev",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/MeliodasYa/dsh-i18n-matrix",
+   "note": ""
+  },
+  {
+   "owner": "MeliodasYa",
+   "repo": "dsh-jwt-audit",
+   "slug": "meliodasya-dsh-jwt-audit",
+   "name": "dsh-jwt-audit",
+   "category": "security",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/MeliodasYa/dsh-jwt-audit",
+   "note": ""
+  },
+  {
+   "owner": "MeliodasYa",
+   "repo": "dsh-license-sbom",
+   "slug": "meliodasya-dsh-license-sbom",
+   "name": "dsh-license-sbom",
+   "category": "workflow",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/MeliodasYa/dsh-license-sbom",
+   "note": ""
+  },
+  {
+   "owner": "MeliodasYa",
+   "repo": "dsh-log-redactor",
+   "slug": "meliodasya-dsh-log-redactor",
+   "name": "dsh-log-redactor",
+   "category": "security",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/MeliodasYa/dsh-log-redactor",
+   "note": ""
+  },
+  {
+   "owner": "MeliodasYa",
+   "repo": "dsh-migration-guard",
+   "slug": "meliodasya-dsh-migration-guard",
+   "name": "dsh-migration-guard",
+   "category": "workflow",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/MeliodasYa/dsh-migration-guard",
+   "note": ""
+  },
+  {
+   "owner": "MeliodasYa",
    "repo": "dsh-mutation-probe",
    "slug": "meliodasya-dsh-mutation-probe",
    "name": "dsh-mutation-probe",
@@ -91731,6 +92754,28 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/MeliodasYa/dsh-mutation-probe",
+   "note": ""
+  },
+  {
+   "owner": "MeliodasYa",
+   "repo": "dsh-net-resilience",
+   "slug": "meliodasya-dsh-net-resilience",
+   "name": "dsh-net-resilience",
+   "category": "workflow",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/MeliodasYa/dsh-net-resilience",
+   "note": ""
+  },
+  {
+   "owner": "MeliodasYa",
+   "repo": "dsh-oom-shield",
+   "slug": "meliodasya-dsh-oom-shield",
+   "name": "dsh-oom-shield",
+   "category": "dev",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/MeliodasYa/dsh-oom-shield",
    "note": ""
   },
   {
@@ -91746,6 +92791,50 @@
   },
   {
    "owner": "MeliodasYa",
+   "repo": "dsh-path-guard",
+   "slug": "meliodasya-dsh-path-guard",
+   "name": "dsh-path-guard",
+   "category": "security",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/MeliodasYa/dsh-path-guard",
+   "note": ""
+  },
+  {
+   "owner": "MeliodasYa",
+   "repo": "dsh-proto-guard",
+   "slug": "meliodasya-dsh-proto-guard",
+   "name": "dsh-proto-guard",
+   "category": "security",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/MeliodasYa/dsh-proto-guard",
+   "note": ""
+  },
+  {
+   "owner": "MeliodasYa",
+   "repo": "dsh-race-guard",
+   "slug": "meliodasya-dsh-race-guard",
+   "name": "dsh-race-guard",
+   "category": "dev",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/MeliodasYa/dsh-race-guard",
+   "note": ""
+  },
+  {
+   "owner": "MeliodasYa",
+   "repo": "dsh-redos-radar",
+   "slug": "meliodasya-dsh-redos-radar",
+   "name": "dsh-redos-radar",
+   "category": "security",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/MeliodasYa/dsh-redos-radar",
+   "note": ""
+  },
+  {
+   "owner": "MeliodasYa",
    "repo": "dsh-slopsquat-shield",
    "slug": "meliodasya-dsh-slopsquat-shield",
    "name": "dsh-slopsquat-shield",
@@ -91753,6 +92842,17 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/MeliodasYa/dsh-slopsquat-shield",
+   "note": ""
+  },
+  {
+   "owner": "MeliodasYa",
+   "repo": "dsh-sql-doctor",
+   "slug": "meliodasya-dsh-sql-doctor",
+   "name": "dsh-sql-doctor",
+   "category": "tools",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/MeliodasYa/dsh-sql-doctor",
    "note": ""
   },
   {
@@ -91775,6 +92875,61 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/MeliodasYa/dsh-token-lens",
+   "note": ""
+  },
+  {
+   "owner": "MeliodasYa",
+   "repo": "dsh-ts-soundness",
+   "slug": "meliodasya-dsh-ts-soundness",
+   "name": "dsh-ts-soundness",
+   "category": "dev",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/MeliodasYa/dsh-ts-soundness",
+   "note": ""
+  },
+  {
+   "owner": "MeliodasYa",
+   "repo": "dsh-tz-doctor",
+   "slug": "meliodasya-dsh-tz-doctor",
+   "name": "dsh-tz-doctor",
+   "category": "dev",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/MeliodasYa/dsh-tz-doctor",
+   "note": ""
+  },
+  {
+   "owner": "MeliodasYa",
+   "repo": "dsh-unicode-shield",
+   "slug": "meliodasya-dsh-unicode-shield",
+   "name": "dsh-unicode-shield",
+   "category": "security",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/MeliodasYa/dsh-unicode-shield",
+   "note": ""
+  },
+  {
+   "owner": "MeliodasYa",
+   "repo": "dsh-webhook-shield",
+   "slug": "meliodasya-dsh-webhook-shield",
+   "name": "dsh-webhook-shield",
+   "category": "security",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/MeliodasYa/dsh-webhook-shield",
+   "note": ""
+  },
+  {
+   "owner": "MeliodasYa",
+   "repo": "dsh-wire-check",
+   "slug": "meliodasya-dsh-wire-check",
+   "name": "dsh-wire-check",
+   "category": "dev",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/MeliodasYa/dsh-wire-check",
    "note": ""
   },
   {
@@ -92042,17 +93197,6 @@
    "note": ""
   },
   {
-   "owner": "mengge237",
-   "repo": "dsh-model-priority",
-   "slug": "mengge237-dsh-model-priority",
-   "name": "dsh-model-priority",
-   "category": "model",
-   "npm": "",
-   "harness": "dsh",
-   "url": "https://github.com/mengge237/dsh-model-priority",
-   "note": ""
-  },
-  {
    "owner": "menghuanshiguang",
    "repo": "devctl-dsh",
    "slug": "menghuanshiguang-devctl-dsh",
@@ -92226,6 +93370,17 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/mengyun233/dsh-codex-pet",
+   "note": ""
+  },
+  {
+   "owner": "Mengzeovo",
+   "repo": "dsh-cua-plus",
+   "slug": "mengzeovo-dsh-cua-plus",
+   "name": "dsh-cua-plus",
+   "category": "tools",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/Mengzeovo/dsh-cua-plus",
    "note": ""
   },
   {
@@ -92578,6 +93733,17 @@
    "npm": "dsh-prompt-wit",
    "harness": "dsh",
    "url": "https://github.com/metal-huang/dsh-prompt-wit",
+   "note": ""
+  },
+  {
+   "owner": "metal-huang",
+   "repo": "dsh-session-recap",
+   "slug": "metal-huang-dsh-session-recap",
+   "name": "dsh-session-recap",
+   "category": "session",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/metal-huang/dsh-session-recap",
    "note": ""
   },
   {
@@ -93395,17 +94561,6 @@
    "note": ""
   },
   {
-   "owner": "mihomooo",
-   "repo": "dsh-persona-panel",
-   "slug": "mihomooo-dsh-persona-panel",
-   "name": "dsh-persona-panel",
-   "category": "memory",
-   "npm": "dsh-persona-panel",
-   "harness": "dsh",
-   "url": "https://github.com/mihomooo/dsh-persona-panel",
-   "note": ""
-  },
-  {
    "owner": "mihoojj",
    "repo": "dsh-prompt-spark",
    "slug": "mihoojj-dsh-prompt-spark",
@@ -93989,6 +95144,17 @@
    "note": ""
   },
   {
+   "owner": "mingren8888",
+   "repo": "dsh-idea-board",
+   "slug": "mingren8888-dsh-idea-board",
+   "name": "dsh-idea-board",
+   "category": "ui",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/mingren8888/dsh-idea-board",
+   "note": ""
+  },
+  {
    "owner": "MingShi350",
    "repo": "kiwix-wiki",
    "slug": "mingshi350-kiwix-wiki",
@@ -94173,6 +95339,17 @@
    "npm": "dsh-serper-search",
    "harness": "dsh",
    "url": "https://github.com/Minokun/dsh-serper-search",
+   "note": ""
+  },
+  {
+   "owner": "minranzhong",
+   "repo": "dsh-jiajia-hippocampus",
+   "slug": "minranzhong-dsh-jiajia-hippocampus",
+   "name": "dsh-jiajia-hippocampus",
+   "category": "memory",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/minranzhong/dsh-jiajia-hippocampus",
    "note": ""
   },
   {
@@ -95453,17 +96630,6 @@
   },
   {
    "owner": "Mlte0907",
-   "repo": "dsh-remote-x",
-   "slug": "mlte0907-dsh-remote-x",
-   "name": "dsh-remote-x",
-   "category": "remote",
-   "npm": "",
-   "harness": "dsh",
-   "url": "https://github.com/Mlte0907/dsh-remote-x",
-   "note": ""
-  },
-  {
-   "owner": "Mlte0907",
    "repo": "dsh-teams-x",
    "slug": "mlte0907-dsh-teams-x",
    "name": "dsh-teams-x",
@@ -95793,6 +96959,17 @@
    "note": ""
   },
   {
+   "owner": "mohammadatiq472-source",
+   "repo": "dsh-tripo-connector",
+   "slug": "mohammadatiq472-source-dsh-tripo-connector",
+   "name": "dsh-tripo-connector",
+   "category": "tools",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/mohammadatiq472-source/dsh-tripo-connector",
+   "note": ""
+  },
+  {
    "owner": "MoJIeAIGC",
    "repo": "dsh-mojie-model-provider",
    "slug": "mojieaigc-dsh-mojie-model-provider",
@@ -96032,6 +97209,17 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/monkeyin92/ds-pstack",
+   "note": ""
+  },
+  {
+   "owner": "mono-kit",
+   "repo": "dsh-sidechat-enhancements",
+   "slug": "mono-kit-dsh-sidechat-enhancements",
+   "name": "dsh-sidechat-enhancements",
+   "category": "ui",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/mono-kit/dsh-sidechat-enhancements",
    "note": ""
   },
   {
@@ -97103,6 +98291,17 @@
   },
   {
    "owner": "MoYu-YYDS666",
+   "repo": "dsh-hide-update-button",
+   "slug": "moyu-yyds666-dsh-hide-update-button",
+   "name": "dsh-hide-update-button",
+   "category": "ui",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/MoYu-YYDS666/dsh-hide-update-button",
+   "note": ""
+  },
+  {
+   "owner": "MoYu-YYDS666",
    "repo": "dsh-session-token-total",
    "slug": "moyu-yyds666-dsh-session-token-total",
    "name": "dsh-session-token-total",
@@ -97425,7 +98624,7 @@
    "repo": "dsh-color-picker",
    "slug": "mrqinbili-dsh-color-picker",
    "name": "dsh-color-picker",
-   "category": "ui",
+   "category": "tools",
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/MrQINbili/dsh-color-picker",
@@ -97693,6 +98892,17 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/muamylady-pixel/dsh-todo-center",
+   "note": ""
+  },
+  {
+   "owner": "mudlife",
+   "repo": "dsh-gdb-debug",
+   "slug": "mudlife-dsh-gdb-debug",
+   "name": "dsh-gdb-debug",
+   "category": "dev",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/mudlife/dsh-gdb-debug",
    "note": ""
   },
   {
@@ -98166,6 +99376,17 @@
    "npm": "dsh-usage-popup",
    "harness": "dsh",
    "url": "https://github.com/MVPxll/dsh-usage-popup",
+   "note": ""
+  },
+  {
+   "owner": "mwell3671",
+   "repo": "dsh-brand-holo",
+   "slug": "mwell3671-dsh-brand-holo",
+   "name": "dsh-brand-holo",
+   "category": "ui",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/mwell3671/dsh-brand-holo",
    "note": ""
   },
   {
@@ -98925,6 +100146,17 @@
    "npm": "dsh-mode-switch",
    "harness": "dsh",
    "url": "https://github.com/nana-no-lab/dsh-mode-switch",
+   "note": ""
+  },
+  {
+   "owner": "nana-no-lab",
+   "repo": "dsh-sidebar-active",
+   "slug": "nana-no-lab-dsh-sidebar-active",
+   "name": "dsh-sidebar-active",
+   "category": "ui",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/nana-no-lab/dsh-sidebar-active",
    "note": ""
   },
   {
@@ -100006,6 +101238,17 @@
    "note": ""
   },
   {
+   "owner": "netaudio",
+   "repo": "dsh-session-search",
+   "slug": "netaudio-dsh-session-search",
+   "name": "dsh-session-search",
+   "category": "session",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/netaudio/dsh-session-search",
+   "note": ""
+  },
+  {
    "owner": "netbka",
    "repo": "local-commander-plugins",
    "slug": "netbka-local-commander-plugins",
@@ -100344,17 +101587,6 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/NewSpringWei/dsh-subagent-acp-ui",
-   "note": ""
-  },
-  {
-   "owner": "nexscope-ai",
-   "repo": "dsh-nexscope-plugin",
-   "slug": "nexscope-ai-dsh-nexscope-plugin",
-   "name": "dsh-nexscope-plugin",
-   "category": "tools",
-   "npm": "@nexscope/dsh-nexscope",
-   "harness": "dsh",
-   "url": "https://github.com/nexscope-ai/dsh-nexscope-plugin",
    "note": ""
   },
   {
@@ -101073,28 +102305,6 @@
    "note": ""
   },
   {
-   "owner": "NingYuanLee",
-   "repo": "dsh-personal-system-rules",
-   "slug": "ningyuanlee-dsh-personal-system-rules",
-   "name": "dsh-personal-system-rules",
-   "category": "workflow",
-   "npm": "dsh-personal-system-rules",
-   "harness": "dsh",
-   "url": "https://github.com/NingYuanLee/dsh-personal-system-rules",
-   "note": ""
-  },
-  {
-   "owner": "NingYuanLee",
-   "repo": "dsh-tavily-mcp",
-   "slug": "ningyuanlee-dsh-tavily-mcp",
-   "name": "dsh-tavily-mcp",
-   "category": "tools",
-   "npm": "dsh-tavily-mcp",
-   "harness": "dsh",
-   "url": "https://github.com/NingYuanLee/dsh-tavily-mcp",
-   "note": ""
-  },
-  {
    "owner": "ninipa",
    "repo": "oh-my-dsh-slim",
    "slug": "ninipa-oh-my-dsh-slim",
@@ -101536,13 +102746,13 @@
   },
   {
    "owner": "no-Lord",
-   "repo": "dsh-github-console",
-   "slug": "no-lord-dsh-github-console",
+   "repo": "dsh-gh-console",
+   "slug": "no-lord-dsh-gh-console",
    "name": "dsh-github-console",
    "category": "ui",
    "npm": "",
    "harness": "dsh",
-   "url": "https://github.com/no-Lord/dsh-github-console",
+   "url": "https://github.com/no-Lord/dsh-gh-console",
    "note": ""
   },
   {
@@ -101598,6 +102808,17 @@
    "npm": "dsh-web-browser",
    "harness": "dsh",
    "url": "https://github.com/No1064/dsh-web-browser",
+   "note": ""
+  },
+  {
+   "owner": "No1ssr",
+   "repo": "dsh-model-endpoint-fixed",
+   "slug": "no1ssr-dsh-model-endpoint-fixed",
+   "name": "dsh-model-endpoint-fixed",
+   "category": "remote",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/No1ssr/dsh-model-endpoint-fixed",
    "note": ""
   },
   {
@@ -102767,6 +103988,17 @@
    "note": ""
   },
   {
+   "owner": "Nuo-cl",
+   "repo": "dsh-arknights-skins",
+   "slug": "nuo-cl-dsh-arknights-skins",
+   "name": "dsh-arknights-skins",
+   "category": "theme",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/Nuo-cl/dsh-arknights-skins",
+   "note": ""
+  },
+  {
    "owner": "nuoiosa",
    "repo": "dsh-omlx-context-sync",
    "slug": "nuoiosa-dsh-omlx-context-sync",
@@ -103042,6 +104274,17 @@
    "note": ""
   },
   {
+   "owner": "nzyaltair",
+   "repo": "dsh-custom-theme",
+   "slug": "nzyaltair-dsh-custom-theme",
+   "name": "dsh-custom-theme",
+   "category": "theme",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/nzyaltair/dsh-custom-theme",
+   "note": ""
+  },
+  {
    "owner": "o12354654",
    "repo": "dshgochajiantongbu",
    "slug": "o12354654-dshgochajiantongbu",
@@ -103160,6 +104403,17 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/ocren0/dsh-llm-deveco",
+   "note": ""
+  },
+  {
+   "owner": "OctKwong30",
+   "repo": "dsh-session-work-title",
+   "slug": "octkwong30-dsh-session-work-title",
+   "name": "dsh-session-work-title",
+   "category": "session",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/OctKwong30/dsh-session-work-title",
    "note": ""
   },
   {
@@ -103306,6 +104560,17 @@
    "note": ""
   },
   {
+   "owner": "ohalo",
+   "repo": "session-handoff-summary",
+   "slug": "ohalo-session-handoff-summary",
+   "name": "session-handoff-summary",
+   "category": "session",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/ohalo/session-handoff-summary",
+   "note": ""
+  },
+  {
    "owner": "ohmykreee",
    "repo": "dsh-remote-control",
    "slug": "ohmykreee-dsh-remote-control",
@@ -103435,6 +104700,17 @@
    "npm": "dsh-ledger-watch",
    "harness": "dsh",
    "url": "https://github.com/OldManDing/dsh-ledger-watch",
+   "note": ""
+  },
+  {
+   "owner": "Oldmanspider",
+   "repo": "CLIP-Monitor",
+   "slug": "oldmanspider-clip-monitor",
+   "name": "CLIP-Monitor",
+   "category": "usage",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/Oldmanspider/CLIP-Monitor",
    "note": ""
   },
   {
@@ -104362,6 +105638,17 @@
    "note": ""
   },
   {
+   "owner": "OnlyReme",
+   "repo": "dsh-conv-folder",
+   "slug": "onlyreme-dsh-conv-folder",
+   "name": "dsh-conv-folder",
+   "category": "session",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/OnlyReme/dsh-conv-folder",
+   "note": ""
+  },
+  {
    "owner": "OnTheWay111",
    "repo": "dsh-plugin-path-completion",
    "slug": "ontheway111-dsh-plugin-path-completion",
@@ -104692,6 +105979,17 @@
    "note": ""
   },
   {
+   "owner": "OpenNeo-AI",
+   "repo": "dsh-my-schedule",
+   "slug": "openneo-ai-dsh-my-schedule",
+   "name": "dsh-my-schedule",
+   "category": "ui",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/OpenNeo-AI/dsh-my-schedule",
+   "note": ""
+  },
+  {
    "owner": "OpenPetsHQ",
    "repo": "openpets",
    "slug": "openpetshq-openpets",
@@ -104957,6 +106255,17 @@
   },
   {
    "owner": "orphiczhou",
+   "repo": "dsh-mroute",
+   "slug": "orphiczhou-dsh-mroute",
+   "name": "dsh-mroute",
+   "category": "agi",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/orphiczhou/dsh-mroute",
+   "note": ""
+  },
+  {
+   "owner": "orphiczhou",
    "repo": "dsh-region-probe",
    "slug": "orphiczhou-dsh-region-probe",
    "name": "dsh-region-probe",
@@ -104975,6 +106284,17 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/orphiczhou/dsh-session-tree",
+   "note": ""
+  },
+  {
+   "owner": "orphiczhou",
+   "repo": "dsh-tree-harness",
+   "slug": "orphiczhou-dsh-tree-harness",
+   "name": "dsh-tree-harness",
+   "category": "workflow",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/orphiczhou/dsh-tree-harness",
    "note": ""
   },
   {
@@ -105426,6 +106746,17 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/owenKu1010/dsh-pure-mode",
+   "note": ""
+  },
+  {
+   "owner": "Owenmumu",
+   "repo": "dsh-smart-router",
+   "slug": "owenmumu-dsh-smart-router",
+   "name": "dsh-smart-router",
+   "category": "model",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/Owenmumu/dsh-smart-router",
    "note": ""
   },
   {
@@ -109235,6 +110566,17 @@
    "note": ""
   },
   {
+   "owner": "pfeak",
+   "repo": "dsh-netloss",
+   "slug": "pfeak-dsh-netloss",
+   "name": "dsh-netloss",
+   "category": "ui",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/pfeak/dsh-netloss",
+   "note": ""
+  },
+  {
    "owner": "pfmiles",
    "repo": "dsh-gsd",
    "slug": "pfmiles-dsh-gsd",
@@ -109477,17 +110819,6 @@
    "note": ""
   },
   {
-   "owner": "PhilYue",
-   "repo": "dsh-llm-manage",
-   "slug": "philyue-dsh-llm-manage",
-   "name": "dsh-llm-manage",
-   "category": "model",
-   "npm": "dsh-llm-manage",
-   "harness": "dsh",
-   "url": "https://github.com/PhilYue/dsh-llm-manage",
-   "note": ""
-  },
-  {
    "owner": "Phocinae",
    "repo": "dsh-batch-triage",
    "slug": "phocinae-dsh-batch-triage",
@@ -109551,6 +110882,17 @@
    "npm": "dsh-kado-connect",
    "harness": "dsh",
    "url": "https://github.com/Phoeky/dsh-kado-connect",
+   "note": ""
+  },
+  {
+   "owner": "Phoeky",
+   "repo": "dsh-legacy-plugin-trial",
+   "slug": "phoeky-dsh-legacy-plugin-trial",
+   "name": "dsh-legacy-plugin-trial",
+   "category": "dev",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/Phoeky/dsh-legacy-plugin-trial",
    "note": ""
   },
   {
@@ -109716,6 +111058,17 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/PhysicalAI-0/dsh-paperforge",
+   "note": ""
+  },
+  {
+   "owner": "Physicolor",
+   "repo": "dsh-lifeline",
+   "slug": "physicolor-dsh-lifeline",
+   "name": "dsh-lifeline",
+   "category": "ui",
+   "npm": "dsh-lifeline",
+   "harness": "dsh",
+   "url": "https://github.com/Physicolor/dsh-lifeline",
    "note": ""
   },
   {
@@ -111303,6 +112656,17 @@
    "note": ""
   },
   {
+   "owner": "psympsym",
+   "repo": "dsh-notify",
+   "slug": "psympsym-dsh-notify",
+   "name": "dsh-notify",
+   "category": "notify",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/psympsym/dsh-notify",
+   "note": ""
+  },
+  {
    "owner": "ptilroko",
    "repo": "dsh-tool-picker",
    "slug": "ptilroko-dsh-tool-picker",
@@ -111567,6 +112931,17 @@
    "note": ""
   },
   {
+   "owner": "python012",
+   "repo": "dsh-blips",
+   "slug": "python012-dsh-blips",
+   "name": "dsh-blips",
+   "category": "notify",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/python012/dsh-blips",
+   "note": ""
+  },
+  {
    "owner": "python3603",
    "repo": "dsh-seasonal-composer",
    "slug": "python3603-dsh-seasonal-composer",
@@ -111630,17 +113005,6 @@
    "npm": "dsh-frostfin",
    "harness": "dsh",
    "url": "https://github.com/pzc2004/dsh-frostfin",
-   "note": ""
-  },
-  {
-   "owner": "pzh-xsj",
-   "repo": "dsh-memory-with-soul",
-   "slug": "pzh-xsj-dsh-memory-with-soul",
-   "name": "dsh-memory-with-soul",
-   "category": "memory",
-   "npm": "dsh-memory-with-soul",
-   "harness": "dsh",
-   "url": "https://github.com/pzh-xsj/dsh-memory-with-soul",
    "note": ""
   },
   {
@@ -111754,6 +113118,28 @@
    "note": ""
   },
   {
+   "owner": "q35888",
+   "repo": "dsh-zhijing-z",
+   "slug": "q35888-dsh-zhijing-z",
+   "name": "dsh-zhijing-z",
+   "category": "docs",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/q35888/dsh-zhijing-z",
+   "note": ""
+  },
+  {
+   "owner": "q35888",
+   "repo": "novel-reader-z",
+   "slug": "q35888-novel-reader-z",
+   "name": "novel-reader-z",
+   "category": "fun",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/q35888/novel-reader-z",
+   "note": ""
+  },
+  {
    "owner": "Q6665",
    "repo": "dsh-auto-approve-widget",
    "slug": "q6665-dsh-auto-approve-widget",
@@ -111795,17 +113181,6 @@
    "npm": "dsh-evergreen",
    "harness": "dsh",
    "url": "https://github.com/q8247990/dsh-evergreen",
-   "note": ""
-  },
-  {
-   "owner": "q862877400-ux",
-   "repo": "dsh-fuhuobi",
-   "slug": "q862877400-ux-dsh-fuhuobi",
-   "name": "dsh-fuhuobi",
-   "category": "dev",
-   "npm": "dsh-fuhuobi",
-   "harness": "dsh",
-   "url": "https://github.com/q862877400-ux/dsh-fuhuobi",
    "note": ""
   },
   {
@@ -111887,6 +113262,17 @@
   },
   {
    "owner": "qcy-good",
+   "repo": "dsh-compact-once",
+   "slug": "qcy-good-dsh-compact-once",
+   "name": "dsh-compact-once",
+   "category": "usage",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/qcy-good/dsh-compact-once",
+   "note": ""
+  },
+  {
+   "owner": "qcy-good",
    "repo": "dsh-cost-footer",
    "slug": "qcy-good-dsh-cost-footer",
    "name": "dsh-cost-footer",
@@ -111894,6 +113280,17 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/qcy-good/dsh-cost-footer",
+   "note": ""
+  },
+  {
+   "owner": "qcy-good",
+   "repo": "dsh-session-log",
+   "slug": "qcy-good-dsh-session-log",
+   "name": "dsh-session-log",
+   "category": "dev",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/qcy-good/dsh-session-log",
    "note": ""
   },
   {
@@ -114515,6 +115912,17 @@
    "note": ""
   },
   {
+   "owner": "raccoon0v0",
+   "repo": "dsh-auto-session-grouper",
+   "slug": "raccoon0v0-dsh-auto-session-grouper",
+   "name": "dsh-auto-session-grouper",
+   "category": "session",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/raccoon0v0/dsh-auto-session-grouper",
+   "note": ""
+  },
+  {
    "owner": "RACE-RACE",
    "repo": "dsh-genshin-check",
    "slug": "race-race-dsh-genshin-check",
@@ -116144,6 +117552,17 @@
   },
   {
    "owner": "regrevia",
+   "repo": "everything2chart",
+   "slug": "regrevia-everything2chart",
+   "name": "everything2chart",
+   "category": "tools",
+   "npm": "pianochart-dsh",
+   "harness": "dsh",
+   "url": "https://github.com/regrevia/everything2chart",
+   "note": ""
+  },
+  {
+   "owner": "regrevia",
    "repo": "github-overview",
    "slug": "regrevia-github-overview",
    "name": "github-overview",
@@ -116539,6 +117958,17 @@
    "note": ""
   },
   {
+   "owner": "resonatia",
+   "repo": "dsh-opaque-surfaces",
+   "slug": "resonatia-dsh-opaque-surfaces",
+   "name": "dsh-opaque-surfaces",
+   "category": "ui",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/resonatia/dsh-opaque-surfaces",
+   "note": ""
+  },
+  {
    "owner": "RestRegular",
    "repo": "dsh-memory",
    "slug": "restregular-dsh-memory",
@@ -116635,6 +118065,17 @@
    "npm": "dsh-project-console",
    "harness": "dsh",
    "url": "https://github.com/revive123456/dsh-project-console",
+   "note": ""
+  },
+  {
+   "owner": "RevolutionLA",
+   "repo": "dsh-dream-skin",
+   "slug": "revolutionla-dsh-dream-skin",
+   "name": "dsh-dream-skin",
+   "category": "theme",
+   "npm": "dsh-dream-skin",
+   "harness": "dsh",
+   "url": "https://github.com/RevolutionLA/dsh-dream-skin",
    "note": ""
   },
   {
@@ -117339,6 +118780,17 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/rjdcrbqj/dsh-sourcing-workbench",
+   "note": ""
+  },
+  {
+   "owner": "Rndlab",
+   "repo": "live-subscriber",
+   "slug": "rndlab-live-subscriber",
+   "name": "live-subscriber",
+   "category": "tools",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/Rndlab/live-subscriber",
    "note": ""
   },
   {
@@ -118464,28 +119916,6 @@
    "note": ""
   },
   {
-   "owner": "Ruiming-cn",
-   "repo": "dsh-ask-in-sidebar",
-   "slug": "ruiming-cn-dsh-ask-in-sidebar",
-   "name": "dsh-ask-in-sidebar",
-   "category": "ui",
-   "npm": "",
-   "harness": "dsh",
-   "url": "https://github.com/Ruiming-cn/dsh-ask-in-sidebar",
-   "note": ""
-  },
-  {
-   "owner": "Ruiming-cn",
-   "repo": "dsh-better-at",
-   "slug": "ruiming-cn-dsh-better-at",
-   "name": "dsh-better-at",
-   "category": "ui",
-   "npm": "",
-   "harness": "dsh",
-   "url": "https://github.com/Ruiming-cn/dsh-better-at",
-   "note": ""
-  },
-  {
    "owner": "ruisenbai",
    "repo": "dsh-annotation",
    "slug": "ruisenbai-dsh-annotation",
@@ -118835,6 +120265,17 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/ryangallager0323-jpg/dsh-skin-atelier",
+   "note": ""
+  },
+  {
+   "owner": "ryanmovie",
+   "repo": "dsh-mobile-selection-quote",
+   "slug": "ryanmovie-dsh-mobile-selection-quote",
+   "name": "dsh-mobile-selection-quote",
+   "category": "ui",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/ryanmovie/dsh-mobile-selection-quote",
    "note": ""
   },
   {
@@ -119231,6 +120672,17 @@
    "npm": "dsh-biodsh",
    "harness": "dsh",
    "url": "https://github.com/sagirimo/BioDSH",
+   "note": ""
+  },
+  {
+   "owner": "Sai-suki",
+   "repo": "dsh-helm",
+   "slug": "sai-suki-dsh-helm",
+   "name": "dsh-helm",
+   "category": "remote",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/Sai-suki/dsh-helm",
    "note": ""
   },
   {
@@ -119902,6 +121354,17 @@
    "npm": "@sanqi-normal/dsh-webui-market-plugin",
    "harness": "dsh",
    "url": "https://github.com/Sanqi-normal/dsh-webui-market-plugin",
+   "note": ""
+  },
+  {
+   "owner": "sanqian-dev",
+   "repo": "dsh-codex-workflow",
+   "slug": "sanqian-dev-dsh-codex-workflow",
+   "name": "dsh-codex-workflow",
+   "category": "workflow",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/sanqian-dev/dsh-codex-workflow",
    "note": ""
   },
   {
@@ -120826,6 +122289,17 @@
    "npm": "dsh-plugin-penpot",
    "harness": "dsh",
    "url": "https://github.com/sdf123098/dsh-plugin-penpot",
+   "note": ""
+  },
+  {
+   "owner": "sdf143",
+   "repo": "dsh-picker-nest",
+   "slug": "sdf143-dsh-picker-nest",
+   "name": "dsh-picker-nest",
+   "category": "ui",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/sdf143/dsh-picker-nest",
    "note": ""
   },
   {
@@ -122941,6 +124415,17 @@
    "note": ""
   },
   {
+   "owner": "shimingming520",
+   "repo": "dsh-conversation-process-collapse",
+   "slug": "shimingming520-dsh-conversation-process-collapse",
+   "name": "dsh-conversation-process-collapse",
+   "category": "ui",
+   "npm": "dsh-conversation-process-collapse",
+   "harness": "dsh",
+   "url": "https://github.com/shimingming520/dsh-conversation-process-collapse",
+   "note": ""
+  },
+  {
    "owner": "shin4",
    "repo": "inkpond-dsh",
    "slug": "shin4-inkpond-dsh",
@@ -123602,6 +125087,17 @@
   },
   {
    "owner": "shuhe-ya",
+   "repo": "dsh-global-instructions",
+   "slug": "shuhe-ya-dsh-global-instructions",
+   "name": "dsh-global-instructions",
+   "category": "ui",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/shuhe-ya/dsh-global-instructions",
+   "note": ""
+  },
+  {
+   "owner": "shuhe-ya",
    "repo": "dsh-token-usage",
    "slug": "shuhe-ya-dsh-token-usage",
    "name": "dsh-token-usage",
@@ -123752,6 +125248,17 @@
    "npm": "dsh-offhours",
    "harness": "dsh",
    "url": "https://github.com/shuke52tt/dsh-offhours",
+   "note": ""
+  },
+  {
+   "owner": "shulidong",
+   "repo": "dshp-share",
+   "slug": "shulidong-dshp-share",
+   "name": "dshp-share",
+   "category": "market",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/shulidong/dshp-share",
    "note": ""
   },
   {
@@ -124866,6 +126373,17 @@
    "note": ""
   },
   {
+   "owner": "siyuan-note",
+   "repo": "siyuan-dsh-plugin",
+   "slug": "siyuan-note-siyuan-dsh-plugin",
+   "name": "siyuan-dsh-plugin",
+   "category": "tools",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/siyuan-note/siyuan-dsh-plugin",
+   "note": ""
+  },
+  {
    "owner": "sizhe03",
    "repo": "dsh-appshot",
    "slug": "sizhe03-dsh-appshot",
@@ -124940,6 +126458,17 @@
    "npm": "dsh-movein",
    "harness": "dsh",
    "url": "https://github.com/sjh9714/dsh-movein",
+   "note": ""
+  },
+  {
+   "owner": "sjh9714",
+   "repo": "dsh-retry-guard",
+   "slug": "sjh9714-dsh-retry-guard",
+   "name": "dsh-retry-guard",
+   "category": "tools",
+   "npm": "dsh-retry-guard",
+   "harness": "dsh",
+   "url": "https://github.com/sjh9714/dsh-retry-guard",
    "note": ""
   },
   {
@@ -125028,17 +126557,6 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/SkanderBog/dsh-pdf-reader",
-   "note": ""
-  },
-  {
-   "owner": "Skeltx",
-   "repo": "dsh-moduleapi",
-   "slug": "skeltx-dsh-moduleapi",
-   "name": "dsh-moduleapi",
-   "category": "model",
-   "npm": "",
-   "harness": "dsh",
-   "url": "https://github.com/Skeltx/dsh-moduleapi",
    "note": ""
   },
   {
@@ -126296,6 +127814,17 @@
    "note": ""
   },
   {
+   "owner": "soapwong",
+   "repo": "dsh-connect-xiaohuanxiong",
+   "slug": "soapwong-dsh-connect-xiaohuanxiong",
+   "name": "dsh-connect-xiaohuanxiong",
+   "category": "model",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/soapwong/dsh-connect-xiaohuanxiong",
+   "note": ""
+  },
+  {
    "owner": "soarGuo",
    "repo": "dsh-skin-lab",
    "slug": "soarguo-dsh-skin-lab",
@@ -126711,6 +128240,17 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/Sonder-frmc/dsh-subagent-window",
+   "note": ""
+  },
+  {
+   "owner": "songdongze",
+   "repo": "dsh-liquid-glass",
+   "slug": "songdongze-dsh-liquid-glass",
+   "name": "dsh-liquid-glass",
+   "category": "ui",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/songdongze/dsh-liquid-glass",
    "note": ""
   },
   {
@@ -130080,6 +131620,17 @@
    "note": ""
   },
   {
+   "owner": "suifeng3051",
+   "repo": "dsh-baidu-library",
+   "slug": "suifeng3051-dsh-baidu-library",
+   "name": "dsh-baidu-library",
+   "category": "docs",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/suifeng3051/dsh-baidu-library",
+   "note": ""
+  },
+  {
    "owner": "suiyideali",
    "repo": "dsh-moongate",
    "slug": "suiyideali-dsh-moongate",
@@ -131056,17 +132607,6 @@
    "npm": "dsh-task-sidebar",
    "harness": "dsh",
    "url": "https://github.com/superltmajor-pixel/dsh-task-sidebar",
-   "note": ""
-  },
-  {
-   "owner": "superluckyduck",
-   "repo": "dsh-sales-copilot",
-   "slug": "superluckyduck-dsh-sales-copilot",
-   "name": "dsh-sales-copilot",
-   "category": "voice",
-   "npm": "",
-   "harness": "dsh",
-   "url": "https://github.com/superluckyduck/dsh-sales-copilot",
    "note": ""
   },
   {
@@ -132343,6 +133883,17 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/taffy114514/dsh-plugin-unlock",
+   "note": ""
+  },
+  {
+   "owner": "taikaikaikai-pixel",
+   "repo": "dsh-tap",
+   "slug": "taikaikaikai-pixel-dsh-tap",
+   "name": "dsh-tap",
+   "category": "model",
+   "npm": "dsh-tap",
+   "harness": "dsh",
+   "url": "https://github.com/taikaikaikai-pixel/dsh-tap",
    "note": ""
   },
   {
@@ -133688,6 +135239,17 @@
    "note": ""
   },
   {
+   "owner": "temotee2103",
+   "repo": "dsh-swoop",
+   "slug": "temotee2103-dsh-swoop",
+   "name": "dsh-swoop",
+   "category": "tools",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/temotee2103/dsh-swoop",
+   "note": ""
+  },
+  {
    "owner": "tempest-01",
    "repo": "dsh-requirement-coach",
    "slug": "tempest-01-dsh-requirement-coach",
@@ -133729,6 +135291,17 @@
    "npm": "@wxg-prc-cpg/dsh-weknora",
    "harness": "dsh",
    "url": "https://github.com/Tencent/WeKnora",
+   "note": ""
+  },
+  {
+   "owner": "Tencent",
+   "repo": "workrally-for-dsh",
+   "slug": "tencent-workrally-for-dsh",
+   "name": "workrally-for-dsh",
+   "category": "vision",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/Tencent/workrally-for-dsh",
    "note": ""
   },
   {
@@ -133927,28 +135500,6 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/tetckx/deep-structural-analysis-skill",
-   "note": ""
-  },
-  {
-   "owner": "TetraSsky",
-   "repo": "dsh-hold",
-   "slug": "tetrassky-dsh-hold",
-   "name": "dsh-hold",
-   "category": "session",
-   "npm": "",
-   "harness": "dsh",
-   "url": "https://github.com/TetraSsky/dsh-hold",
-   "note": ""
-  },
-  {
-   "owner": "TetraSsky",
-   "repo": "dsh-offpeak",
-   "slug": "tetrassky-dsh-offpeak",
-   "name": "dsh-offpeak",
-   "category": "usage",
-   "npm": "",
-   "harness": "dsh",
-   "url": "https://github.com/TetraSsky/dsh-offpeak",
    "note": ""
   },
   {
@@ -136581,6 +138132,17 @@
    "note": ""
   },
   {
+   "owner": "toolsetlink",
+   "repo": "dsh-hive-link",
+   "slug": "toolsetlink-dsh-hive-link",
+   "name": "dsh-hive-link",
+   "category": "ui",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/toolsetlink/dsh-hive-link",
+   "note": ""
+  },
+  {
    "owner": "TOOOOOP",
    "repo": "colophon",
    "slug": "tooooop-colophon",
@@ -136644,17 +138206,6 @@
    "npm": "dsh-super-kanban",
    "harness": "dsh",
    "url": "https://github.com/topmindspace/dsh-super-kanban",
-   "note": ""
-  },
-  {
-   "owner": "topmindspace",
-   "repo": "dsh-super-mind",
-   "slug": "topmindspace-dsh-super-mind",
-   "name": "dsh-super-mind",
-   "category": "tools",
-   "npm": "dsh-super-mind",
-   "harness": "dsh",
-   "url": "https://github.com/topmindspace/dsh-super-mind",
    "note": ""
   },
   {
@@ -137682,6 +139233,17 @@
   },
   {
    "owner": "Twelve212",
+   "repo": "dsh-restart-plus",
+   "slug": "twelve212-dsh-restart-plus",
+   "name": "dsh-restart-plus",
+   "category": "tools",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/Twelve212/dsh-restart-plus",
+   "note": ""
+  },
+  {
+   "owner": "Twelve212",
    "repo": "dsh-session-search-lane",
    "slug": "twelve212-dsh-session-search-lane",
    "name": "dsh-session-search-lane",
@@ -137744,17 +139306,6 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/TwinsEarth/fang-dsh-plugin",
-   "note": ""
-  },
-  {
-   "owner": "TwinsEarth",
-   "repo": "NewAgentUniverseByDeepSeek",
-   "slug": "twinsearth-newagentuniversebydeepseek",
-   "name": "NewAgentUniverseByDeepSeek",
-   "category": "tools",
-   "npm": "@twinsearth/nau-dsh-plugin",
-   "harness": "dsh",
-   "url": "https://github.com/TwinsEarth/NewAgentUniverseByDeepSeek",
    "note": ""
   },
   {
@@ -138569,6 +140120,17 @@
    "npm": "dsh-outlook",
    "harness": "dsh",
    "url": "https://github.com/UnknowCao/dsh-outlook",
+   "note": ""
+  },
+  {
+   "owner": "unknown3310v0",
+   "repo": "dsh-markdown-enhanced-preview",
+   "slug": "unknown3310v0-dsh-markdown-enhanced-preview",
+   "name": "dsh-markdown-enhanced-preview",
+   "category": "docs",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/unknown3310v0/dsh-markdown-enhanced-preview",
    "note": ""
   },
   {
@@ -139793,6 +141355,17 @@
    "note": ""
   },
   {
+   "owner": "vesense",
+   "repo": "dsh-web-image-viewer",
+   "slug": "vesense-dsh-web-image-viewer",
+   "name": "dsh-web-image-viewer",
+   "category": "vision",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/vesense/dsh-web-image-viewer",
+   "note": ""
+  },
+  {
    "owner": "Vesna-Strivozha-cn",
    "repo": "dsh-bili-account-bridge",
    "slug": "vesna-strivozha-cn-dsh-bili-account-bridge",
@@ -139911,6 +141484,17 @@
    "npm": "dsh-plugin-save-token",
    "harness": "dsh",
    "url": "https://github.com/vibe-any/dsh-plugin-save-token",
+   "note": ""
+  },
+  {
+   "owner": "VibeDev-Si",
+   "repo": "dsh-ecosystem",
+   "slug": "vibedev-si-dsh-ecosystem",
+   "name": "dsh-ecosystem",
+   "category": "market",
+   "npm": "@vibedev-si/dsh-ecosystem",
+   "harness": "dsh",
+   "url": "https://github.com/VibeDev-Si/dsh-ecosystem",
    "note": ""
   },
   {
@@ -142675,6 +144259,17 @@
    "note": ""
   },
   {
+   "owner": "waterii2020",
+   "repo": "dsh-style-adjust",
+   "slug": "waterii2020-dsh-style-adjust",
+   "name": "dsh-style-adjust",
+   "category": "ui",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/waterii2020/dsh-style-adjust",
+   "note": ""
+  },
+  {
    "owner": "watershow666",
    "repo": "dsh-sidebar-icon-row",
    "slug": "watershow666-dsh-sidebar-icon-row",
@@ -142881,6 +144476,17 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/wbb316/dsh-profile-sync",
+   "note": ""
+  },
+  {
+   "owner": "wbin0001",
+   "repo": "dsh-comfyui-canvas",
+   "slug": "wbin0001-dsh-comfyui-canvas",
+   "name": "dsh-comfyui-canvas",
+   "category": "tools",
+   "npm": "dsh-comfyui-canvas",
+   "harness": "dsh",
+   "url": "https://github.com/wbin0001/dsh-comfyui-canvas",
    "note": ""
   },
   {
@@ -143101,17 +144707,6 @@
    "npm": "dsh-bloom-theme",
    "harness": "dsh",
    "url": "https://github.com/webkubor/dsh-bloom-theme",
-   "note": ""
-  },
-  {
-   "owner": "webkubor",
-   "repo": "dsh-env-inspector",
-   "slug": "webkubor-dsh-env-inspector",
-   "name": "dsh-env-inspector",
-   "category": "tools",
-   "npm": "@dsh-plugins/dsh-env-inspector",
-   "harness": "dsh",
-   "url": "https://github.com/webkubor/dsh-env-inspector",
    "note": ""
   },
   {
@@ -144080,17 +145675,6 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/wenyixiaoqingnian/screenshot-review",
-   "note": ""
-  },
-  {
-   "owner": "wenzetan",
-   "repo": "dsh-quota-panel",
-   "slug": "wenzetan-dsh-quota-panel",
-   "name": "dsh-quota-panel",
-   "category": "usage",
-   "npm": "dsh-quota-panel",
-   "harness": "dsh",
-   "url": "https://github.com/wenzetan/dsh-quota-panel",
    "note": ""
   },
   {
@@ -147307,6 +148891,17 @@
   },
   {
    "owner": "WSL043",
+   "repo": "dsh-chat-manager",
+   "slug": "wsl043-dsh-chat-manager",
+   "name": "dsh-chat-manager",
+   "category": "session",
+   "npm": "dsh-chat-manager",
+   "harness": "dsh",
+   "url": "https://github.com/WSL043/dsh-chat-manager",
+   "note": ""
+  },
+  {
+   "owner": "WSL043",
    "repo": "dsh-codex-subscription",
    "slug": "wsl043-dsh-codex-subscription",
    "name": "dsh-codex-subscription",
@@ -147318,13 +148913,13 @@
   },
   {
    "owner": "WSL043",
-   "repo": "dsh-reasoning-slider",
-   "slug": "wsl043-dsh-reasoning-slider",
-   "name": "dsh-reasoning-slider",
-   "category": "ui",
-   "npm": "dsh-reasoning-slider",
+   "repo": "dsh-image-viewer",
+   "slug": "wsl043-dsh-image-viewer",
+   "name": "dsh-image-viewer",
+   "category": "vision",
+   "npm": "dsh-image-viewer",
    "harness": "dsh",
-   "url": "https://github.com/WSL043/dsh-reasoning-slider",
+   "url": "https://github.com/WSL043/dsh-image-viewer",
    "note": ""
   },
   {
@@ -148670,17 +150265,6 @@
    "note": ""
   },
   {
-   "owner": "wxid123",
-   "repo": "XieHome",
-   "slug": "wxid123-xiehome",
-   "name": "XieHome",
-   "category": "workflow",
-   "npm": "dsh-preset-conductor",
-   "harness": "dsh",
-   "url": "https://github.com/wxid123/XieHome",
-   "note": ""
-  },
-  {
    "owner": "wxing2008666",
    "repo": "dsh-leetcode-notebook",
    "slug": "wxing2008666-dsh-leetcode-notebook",
@@ -148733,6 +150317,17 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/wxs-lang/dsh-session-bridge",
+   "note": ""
+  },
+  {
+   "owner": "wxsimon2022",
+   "repo": "dsh-metaontic-content",
+   "slug": "wxsimon2022-dsh-metaontic-content",
+   "name": "dsh-metaontic-content",
+   "category": "docs",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/wxsimon2022/dsh-metaontic-content",
    "note": ""
   },
   {
@@ -148854,6 +150449,17 @@
    "npm": "dsh-session-keeper",
    "harness": "dsh",
    "url": "https://github.com/WYGHS6/dsh-session-keeper",
+   "note": ""
+  },
+  {
+   "owner": "Wyh-4",
+   "repo": "dsh-project-blueprint",
+   "slug": "wyh-4-dsh-project-blueprint",
+   "name": "dsh-project-blueprint",
+   "category": "dev",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/Wyh-4/dsh-project-blueprint",
    "note": ""
   },
   {
@@ -150067,6 +151673,17 @@
    "note": ""
   },
   {
+   "owner": "xiaciyiding24",
+   "repo": "announcement-skill",
+   "slug": "xiaciyiding24-announcement-skill",
+   "name": "announcement-skill",
+   "category": "docs",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/xiaciyiding24/announcement-skill",
+   "note": ""
+  },
+  {
    "owner": "xiafan68",
    "repo": "dsh-capability-toggles",
    "slug": "xiafan68-dsh-capability-toggles",
@@ -150353,6 +151970,17 @@
    "note": ""
   },
   {
+   "owner": "XiangSu-ce",
+   "repo": "dsh-plugin-freecodego",
+   "slug": "xiangsu-ce-dsh-plugin-freecodego",
+   "name": "dsh-plugin-freecodego",
+   "category": "model",
+   "npm": "freecodego",
+   "harness": "dsh",
+   "url": "https://github.com/XiangSu-ce/dsh-plugin-freecodego",
+   "note": ""
+  },
+  {
    "owner": "XiangyuYue",
    "repo": "boardwise",
    "slug": "xiangyuyue-boardwise",
@@ -150592,6 +152220,17 @@
    "npm": "dsh-native-uia",
    "harness": "dsh",
    "url": "https://github.com/xiaobaga281/dsh-native-uia",
+   "note": ""
+  },
+  {
+   "owner": "xiaobaga281",
+   "repo": "dsh-spend-ledger",
+   "slug": "xiaobaga281-dsh-spend-ledger",
+   "name": "dsh-spend-ledger",
+   "category": "usage",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/xiaobaga281/dsh-spend-ledger",
    "note": ""
   },
   {
@@ -151311,6 +152950,17 @@
   },
   {
    "owner": "xiaoshenming",
+   "repo": "dsh-next-hint",
+   "slug": "xiaoshenming-dsh-next-hint",
+   "name": "dsh-next-hint",
+   "category": "ui",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/xiaoshenming/dsh-next-hint",
+   "note": ""
+  },
+  {
+   "owner": "xiaoshenming",
    "repo": "dsh-session-surgeon",
    "slug": "xiaoshenming-dsh-session-surgeon",
    "name": "dsh-session-surgeon",
@@ -151461,6 +153111,17 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/xiaotuzi66/dsh-theme-pink-minimal",
+   "note": ""
+  },
+  {
+   "owner": "xiaowai250",
+   "repo": "dsh-page-zoom",
+   "slug": "xiaowai250-dsh-page-zoom",
+   "name": "dsh-page-zoom",
+   "category": "ui",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/xiaowai250/dsh-page-zoom",
    "note": ""
   },
   {
@@ -151750,6 +153411,17 @@
    "note": ""
   },
   {
+   "owner": "xiasharp2017",
+   "repo": "dsh-html-studio",
+   "slug": "xiasharp2017-dsh-html-studio",
+   "name": "dsh-html-studio",
+   "category": "ui",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/xiasharp2017/dsh-html-studio",
+   "note": ""
+  },
+  {
    "owner": "xiatian-wuhan",
    "repo": "dsh-skills-hub",
    "slug": "xiatian-wuhan-dsh-skills-hub",
@@ -151758,6 +153430,17 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/xiatian-wuhan/dsh-skills-hub",
+   "note": ""
+  },
+  {
+   "owner": "xiaweiliang060035",
+   "repo": "dsh-opencode-go-usage",
+   "slug": "xiaweiliang060035-dsh-opencode-go-usage",
+   "name": "dsh-opencode-go-usage",
+   "category": "usage",
+   "npm": "@xiaweiliang060035/dsh-opencode-go-usage",
+   "harness": "dsh",
+   "url": "https://github.com/xiaweiliang060035/dsh-opencode-go-usage",
    "note": ""
   },
   {
@@ -152066,17 +153749,6 @@
    "npm": "dsh-outerwilds-theme",
    "harness": "dsh",
    "url": "https://github.com/xikan0/dsh-outerwilds-theme",
-   "note": ""
-  },
-  {
-   "owner": "XiLuovo",
-   "repo": "dsh-session-timeline",
-   "slug": "xiluovo-dsh-session-timeline",
-   "name": "dsh-session-timeline",
-   "category": "ui",
-   "npm": "dsh-session-timeline",
-   "harness": "dsh",
-   "url": "https://github.com/XiLuovo/dsh-session-timeline",
    "note": ""
   },
   {
@@ -153510,6 +155182,17 @@
    "note": ""
   },
   {
+   "owner": "xqcherry",
+   "repo": "dsh-fast-gpt",
+   "slug": "xqcherry-dsh-fast-gpt",
+   "name": "dsh-fast-gpt",
+   "category": "ui",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/xqcherry/dsh-fast-gpt",
+   "note": ""
+  },
+  {
    "owner": "xqe-bkflda",
    "repo": "dshgo-dir-share",
    "slug": "xqe-bkflda-dshgo-dir-share",
@@ -153540,6 +155223,17 @@
    "npm": "dshgo-vmbridge",
    "harness": "dsh",
    "url": "https://github.com/xqe-bkflda/dshgo-vmbridge",
+   "note": ""
+  },
+  {
+   "owner": "xqh-jason",
+   "repo": "dsh-sidebar-delete",
+   "slug": "xqh-jason-dsh-sidebar-delete",
+   "name": "dsh-sidebar-delete",
+   "category": "session",
+   "npm": "dsh-sidebar-delete",
+   "harness": "dsh",
+   "url": "https://github.com/xqh-jason/dsh-sidebar-delete",
    "note": ""
   },
   {
@@ -154255,6 +155949,17 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/xueyufu/dsh-sidebar-groups",
+   "note": ""
+  },
+  {
+   "owner": "xuezhi123go",
+   "repo": "dsh-peakvalley",
+   "slug": "xuezhi123go-dsh-peakvalley",
+   "name": "dsh-peakvalley",
+   "category": "workflow",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/xuezhi123go/dsh-peakvalley",
    "note": ""
   },
   {
@@ -155028,6 +156733,17 @@
    "note": ""
   },
   {
+   "owner": "xyx-cmd-maker",
+   "repo": "dsh-web-tune",
+   "slug": "xyx-cmd-maker-dsh-web-tune",
+   "name": "dsh-web-tune",
+   "category": "browser",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/xyx-cmd-maker/dsh-web-tune",
+   "note": ""
+  },
+  {
    "owner": "XYZ0901",
    "repo": "dsh-composer-markdown",
    "slug": "xyz0901-dsh-composer-markdown",
@@ -155138,6 +156854,17 @@
    "note": ""
   },
   {
+   "owner": "Y-q-g",
+   "repo": "dsh-image-quick",
+   "slug": "y-q-g-dsh-image-quick",
+   "name": "dsh-image-quick",
+   "category": "vision",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/Y-q-g/dsh-image-quick",
+   "note": ""
+  },
+  {
    "owner": "Y1X1n",
    "repo": "dsh-prompt-optimizer",
    "slug": "y1x1n-dsh-prompt-optimizer",
@@ -155179,6 +156906,17 @@
    "npm": "smart-session-title",
    "harness": "dsh",
    "url": "https://github.com/y2zyyr/smart-session-title",
+   "note": ""
+  },
+  {
+   "owner": "Y8962314",
+   "repo": "dsh-draw-meme",
+   "slug": "y8962314-dsh-draw-meme",
+   "name": "dsh-draw-meme",
+   "category": "fun",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/Y8962314/dsh-draw-meme",
    "note": ""
   },
   {
@@ -155234,6 +156972,17 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/Yaki-Blake/dsh-connect-croli",
+   "note": ""
+  },
+  {
+   "owner": "Yaki-Blake",
+   "repo": "dsh-sidebar-manager",
+   "slug": "yaki-blake-dsh-sidebar-manager",
+   "name": "dsh-sidebar-manager",
+   "category": "ui",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/Yaki-Blake/dsh-sidebar-manager",
    "note": ""
   },
   {
@@ -156986,6 +158735,17 @@
    "note": ""
   },
   {
+   "owner": "yeastcloud",
+   "repo": "dsh-anchor",
+   "slug": "yeastcloud-dsh-anchor",
+   "name": "dsh-anchor",
+   "category": "session",
+   "npm": "@yeastcloud/dsh-anchor",
+   "harness": "dsh",
+   "url": "https://github.com/yeastcloud/dsh-anchor",
+   "note": ""
+  },
+  {
    "owner": "Yeelight",
    "repo": "dsh-yeelight-smart-home",
    "slug": "yeelight-dsh-yeelight-smart-home",
@@ -157368,6 +159128,17 @@
    "npm": "dsh-engramory-recall",
    "harness": "dsh",
    "url": "https://github.com/yffo/dsh-engramory-recall",
+   "note": ""
+  },
+  {
+   "owner": "yffo",
+   "repo": "dsh-operator",
+   "slug": "yffo-dsh-operator",
+   "name": "dsh-operator",
+   "category": "tools",
+   "npm": "dsh-operator",
+   "harness": "dsh",
+   "url": "https://github.com/yffo/dsh-operator",
    "note": ""
   },
   {
@@ -157998,6 +159769,17 @@
    "note": ""
   },
   {
+   "owner": "Yilin1in",
+   "repo": "dsh-peak-valley-scheduler",
+   "slug": "yilin1in-dsh-peak-valley-scheduler",
+   "name": "dsh-peak-valley-scheduler",
+   "category": "workflow",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/Yilin1in/dsh-peak-valley-scheduler",
+   "note": ""
+  },
+  {
    "owner": "yillkid",
    "repo": "dsh-share-room",
    "slug": "yillkid-dsh-share-room",
@@ -158391,6 +160173,17 @@
    "npm": "dsh-typing-practice",
    "harness": "dsh",
    "url": "https://github.com/yishan/dsh-typing-practice",
+   "note": ""
+  },
+  {
+   "owner": "yishang1234",
+   "repo": "dsh-frostfall",
+   "slug": "yishang1234-dsh-frostfall",
+   "name": "dsh-frostfall",
+   "category": "ui",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/yishang1234/dsh-frostfall",
    "note": ""
   },
   {
@@ -159329,6 +161122,17 @@
    "note": ""
   },
   {
+   "owner": "yotasama",
+   "repo": "dsh-chat-slim",
+   "slug": "yotasama-dsh-chat-slim",
+   "name": "dsh-chat-slim",
+   "category": "session",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/yotasama/dsh-chat-slim",
+   "note": ""
+  },
+  {
    "owner": "you-qilin",
    "repo": "dsh-task-instructions",
    "slug": "you-qilin-dsh-task-instructions",
@@ -160242,6 +162046,17 @@
    "note": ""
   },
   {
+   "owner": "yuchengpersonal",
+   "repo": "dsh-workspace-folders",
+   "slug": "yuchengpersonal-dsh-workspace-folders",
+   "name": "dsh-workspace-folders",
+   "category": "tools",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/yuchengpersonal/dsh-workspace-folders",
+   "note": ""
+  },
+  {
    "owner": "Yue-Lyu123",
    "repo": "dsh-as-macOS",
    "slug": "yue-lyu123-dsh-as-macos",
@@ -160283,6 +162098,28 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/Yuedalao/dsh-connect-minimax",
+   "note": ""
+  },
+  {
+   "owner": "yuedediqizhang",
+   "repo": "dsh-vpn-route",
+   "slug": "yuedediqizhang-dsh-vpn-route",
+   "name": "dsh-vpn-route",
+   "category": "tools",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/yuedediqizhang/dsh-vpn-route",
+   "note": ""
+  },
+  {
+   "owner": "YUEEEEY",
+   "repo": "dsh-desktop-tools",
+   "slug": "yueeeey-dsh-desktop-tools",
+   "name": "dsh-desktop-tools",
+   "category": "tools",
+   "npm": "dsh-desktop-tools",
+   "harness": "dsh",
+   "url": "https://github.com/YUEEEEY/dsh-desktop-tools",
    "note": ""
   },
   {
@@ -160591,28 +162428,6 @@
    "npm": "dsh-skill-status",
    "harness": "dsh",
    "url": "https://github.com/yuhhhong/dsh-skill-status",
-   "note": ""
-  },
-  {
-   "owner": "yuioi666",
-   "repo": "dsh-conversation-nav-dots",
-   "slug": "yuioi666-dsh-conversation-nav-dots",
-   "name": "dsh-conversation-nav-dots",
-   "category": "tools",
-   "npm": "dsh-conversation-nav-dots",
-   "harness": "dsh",
-   "url": "https://github.com/yuioi666/dsh-conversation-nav-dots",
-   "note": ""
-  },
-  {
-   "owner": "yuioi666",
-   "repo": "dsh-plugin-model-capability",
-   "slug": "yuioi666-dsh-plugin-model-capability",
-   "name": "dsh-plugin-model-capability",
-   "category": "model",
-   "npm": "dsh-plugin-model-capability",
-   "harness": "dsh",
-   "url": "https://github.com/yuioi666/dsh-plugin-model-capability",
    "note": ""
   },
   {
@@ -163245,6 +165060,17 @@
    "note": ""
   },
   {
+   "owner": "Zawyx",
+   "repo": "dsh-style-switch",
+   "slug": "zawyx-dsh-style-switch",
+   "name": "dsh-style-switch",
+   "category": "ui",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/Zawyx/dsh-style-switch",
+   "note": ""
+  },
+  {
    "owner": "ZaykoFF",
    "repo": "dsh-sound-alerts",
    "slug": "zaykoff-dsh-sound-alerts",
@@ -163407,17 +165233,6 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/zchuxi/dsh-restart-task",
-   "note": ""
-  },
-  {
-   "owner": "Zci514",
-   "repo": "dsh-nightwatch",
-   "slug": "zci514-dsh-nightwatch",
-   "name": "dsh-nightwatch",
-   "category": "session",
-   "npm": "dsh-nightwatch",
-   "harness": "dsh",
-   "url": "https://github.com/Zci514/dsh-nightwatch",
    "note": ""
   },
   {
@@ -165115,6 +166930,17 @@
    "note": ""
   },
   {
+   "owner": "zhangteng0208",
+   "repo": "dsh-spacex-theme",
+   "slug": "zhangteng0208-dsh-spacex-theme",
+   "name": "dsh-spacex-theme",
+   "category": "theme",
+   "npm": "",
+   "harness": "dsh",
+   "url": "https://github.com/zhangteng0208/dsh-spacex-theme",
+   "note": ""
+  },
+  {
    "owner": "zhangweijian97",
    "repo": "dsh-clamawake",
    "slug": "zhangweijian97-dsh-clamawake",
@@ -166347,28 +168173,6 @@
    "note": ""
   },
   {
-   "owner": "ZhiX-Wang",
-   "repo": "dsh-tsinghua-course-sync",
-   "slug": "zhix-wang-dsh-tsinghua-course-sync",
-   "name": "dsh-tsinghua-course-sync",
-   "category": "workflow",
-   "npm": "",
-   "harness": "dsh",
-   "url": "https://github.com/ZhiX-Wang/dsh-tsinghua-course-sync",
-   "note": ""
-  },
-  {
-   "owner": "ZhiX-Wang",
-   "repo": "dsh-wudaokou-ai-events",
-   "slug": "zhix-wang-dsh-wudaokou-ai-events",
-   "name": "dsh-wudaokou-ai-events",
-   "category": "tools",
-   "npm": "",
-   "harness": "dsh",
-   "url": "https://github.com/ZhiX-Wang/dsh-wudaokou-ai-events",
-   "note": ""
-  },
-  {
    "owner": "zhiyaunhe-ops",
    "repo": "dsh-excalidraw-canvas",
    "slug": "zhiyaunhe-ops-dsh-excalidraw-canvas",
@@ -166410,17 +168214,6 @@
    "npm": "dsh-leek-fund",
    "harness": "dsh",
    "url": "https://github.com/Zhizhi-2986/leek-fund",
-   "note": ""
-  },
-  {
-   "owner": "zhizhuodemao",
-   "repo": "ai-reverse-resources",
-   "slug": "zhizhuodemao-ai-reverse-resources",
-   "name": "ai-reverse-resources",
-   "category": "tools",
-   "npm": "dsh-reverse-plugin",
-   "harness": "dsh",
-   "url": "https://github.com/zhizhuodemao/ai-reverse-resources",
    "note": ""
   },
   {
@@ -168382,6 +170175,17 @@
    "note": ""
   },
   {
+   "owner": "ZK-Andy",
+   "repo": "dsh-frecency",
+   "slug": "zk-andy-dsh-frecency",
+   "name": "dsh-frecency",
+   "category": "tools",
+   "npm": "dsh-frecency",
+   "harness": "dsh",
+   "url": "https://github.com/ZK-Andy/dsh-frecency",
+   "note": ""
+  },
+  {
    "owner": "Zkbnfcnb",
    "repo": "dsh-my-agent-preset",
    "slug": "zkbnfcnb-dsh-my-agent-preset",
@@ -168819,6 +170623,72 @@
    "npm": "",
    "harness": "dsh",
    "url": "https://github.com/znshmily/dsh-model-value",
+   "note": ""
+  },
+  {
+   "owner": "zoahdev",
+   "repo": "dsh-artifacts",
+   "slug": "zoahdev-dsh-artifacts",
+   "name": "dsh-artifacts",
+   "category": "tools",
+   "npm": "dsh-artifacts",
+   "harness": "dsh",
+   "url": "https://github.com/zoahdev/dsh-artifacts",
+   "note": ""
+  },
+  {
+   "owner": "zoahdev",
+   "repo": "dsh-browser-use",
+   "slug": "zoahdev-dsh-browser-use",
+   "name": "dsh-browser-use",
+   "category": "tools",
+   "npm": "dsh-browser-use",
+   "harness": "dsh",
+   "url": "https://github.com/zoahdev/dsh-browser-use",
+   "note": ""
+  },
+  {
+   "owner": "zoahdev",
+   "repo": "dsh-firecrawl",
+   "slug": "zoahdev-dsh-firecrawl",
+   "name": "dsh-firecrawl",
+   "category": "tools",
+   "npm": "dsh-firecrawl",
+   "harness": "dsh",
+   "url": "https://github.com/zoahdev/dsh-firecrawl",
+   "note": ""
+  },
+  {
+   "owner": "zoahdev",
+   "repo": "dsh-poison-guard",
+   "slug": "zoahdev-dsh-poison-guard",
+   "name": "dsh-poison-guard",
+   "category": "security",
+   "npm": "dsh-poison-guard",
+   "harness": "dsh",
+   "url": "https://github.com/zoahdev/dsh-poison-guard",
+   "note": ""
+  },
+  {
+   "owner": "zoahdev",
+   "repo": "dsh-quality-score",
+   "slug": "zoahdev-dsh-quality-score",
+   "name": "dsh-quality-score",
+   "category": "dev",
+   "npm": "dsh-quality-score",
+   "harness": "dsh",
+   "url": "https://github.com/zoahdev/dsh-quality-score",
+   "note": ""
+  },
+  {
+   "owner": "zoahdev",
+   "repo": "dsh-unplug",
+   "slug": "zoahdev-dsh-unplug",
+   "name": "dsh-unplug",
+   "category": "dev",
+   "npm": "dsh-unplug",
+   "harness": "dsh",
+   "url": "https://github.com/zoahdev/dsh-unplug",
    "note": ""
   },
   {
