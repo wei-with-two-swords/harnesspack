@@ -11,7 +11,12 @@ cd "$APP_ROOT"
 
 echo "[$(date -u +%Y-%m-%dT%H:%M:%SZ)] sync start"
 before="$(git rev-parse HEAD)"
-git pull --ff-only
+if ! git pull --ff-only; then
+  # A wedged repo state (e.g. unmerged catalog JSONs left by a dead capture
+  # run) must not stall the hourly ingest: capture-side files are all
+  # regenerable, so hard-reset to origin/main and continue.
+  git fetch origin -q && git reset --hard origin/main
+fi
 after="$(git rev-parse HEAD)"
 
 if [ "$before" = "$after" ]; then
