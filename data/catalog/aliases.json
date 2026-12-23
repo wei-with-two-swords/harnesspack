@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T06:39:07Z",
+ "updated_at": "2026-12-23T05:54:23Z",
  "aliases": {
   "1250589385/dsh-quick-send": {
    "owner": "Raysnows",
@@ -193,6 +193,14 @@
    "source": "snapshot-html-url",
    "detected_at": "2026-12-13T03:10:28Z"
   },
+  "ai-workspace-lab/dsh-nvidia-cloud-provider": {
+   "owner": "shipyard-products",
+   "repo": "dsh-nvidia-cloud-provider",
+   "url": "https://github.com/shipyard-products/dsh-nvidia-cloud-provider",
+   "slug": "shipyard-products-dsh-nvidia-cloud-provider",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-23T05:53:56Z"
+  },
   "aiprobuilder/flowx": {
    "owner": "AIpRoBuilder",
    "repo": "Utter",
@@ -239,7 +247,7 @@
    "url": "https://github.com/AporiFell/dsh-PraxiFold",
    "slug": "aporifell-dsh-praxifold",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-22T06:38:53Z"
+   "detected_at": "2026-12-23T05:53:57Z"
   },
   "asthestarsfalll/dsh-answer-card": {
    "owner": "Asthestarsfalll",
@@ -391,7 +399,7 @@
    "url": "https://github.com/ChenXY-dev/dsh-palm-plugin",
    "slug": "chenxy-dev-dsh-palm-plugin",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-22T06:38:55Z"
+   "detected_at": "2026-12-23T05:54:02Z"
   },
   "chriszzx/dsh-bookshelf": {
    "owner": "Chriszzx",
@@ -529,6 +537,14 @@
    "source": "snapshot-html-url",
    "detected_at": "2026-12-13T01:41:15Z"
   },
+  "design-10/dsh-wisdom-hall": {
+   "owner": "Yvonnewll",
+   "repo": "dsh-wisdom-hall",
+   "url": "https://github.com/Yvonnewll/dsh-wisdom-hall",
+   "slug": "yvonnewll-dsh-wisdom-hall",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-23T05:54:02Z"
+  },
   "dly-collab/dsh-dongleya": {
    "owner": "beacon-ai-labs",
    "repo": "dsh-dongleya",
@@ -559,7 +575,7 @@
    "url": "https://github.com/DreamTraveller-tech/dsh-token-frugal",
    "slug": "dreamtraveller-tech-dsh-token-frugal",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-22T06:38:56Z"
+   "detected_at": "2026-12-23T05:54:03Z"
   },
   "duahcim/dsh-lessons": {
    "owner": "AporiFell",
@@ -881,6 +897,14 @@
    "source": "snapshot-html-url",
    "detected_at": "2026-12-13T01:41:21Z"
   },
+  "jamalesam93/dsh-vscode-workspace": {
+   "owner": "gsakkaf93",
+   "repo": "dsh-vscode-workspace",
+   "url": "https://github.com/gsakkaf93/dsh-vscode-workspace",
+   "slug": "gsakkaf93-dsh-vscode-workspace",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-23T05:54:06Z"
+  },
   "jason-skd/dsh-session-fork": {
    "owner": "jh76111",
    "repo": "dsh-session-fork",
@@ -911,7 +935,7 @@
    "url": "https://github.com/jh-skd/dsh-session-fork",
    "slug": "jh-skd-dsh-session-fork",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-22T06:38:58Z"
+   "detected_at": "2026-12-23T05:54:07Z"
   },
   "jidekaixin2dian/dsh-context-budget": {
    "owner": "jidekaixin2dian",
@@ -920,6 +944,14 @@
    "slug": "jidekaixin2dian-dsh-toolgate",
    "source": "snapshot-html-url",
    "detected_at": "2026-11-20T02:07:43Z"
+  },
+  "jingyi0605/codingns4dsh": {
+   "owner": "jingyi0605",
+   "repo": "dsh-more-agents",
+   "url": "https://github.com/jingyi0605/dsh-more-agents",
+   "slug": "jingyi0605-dsh-more-agents",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-23T05:54:07Z"
   },
   "jingyu-er/dsh-stm32": {
    "owner": "JingYu-er",
@@ -1185,6 +1217,30 @@
    "source": "snapshot-html-url",
    "detected_at": "2026-11-20T02:07:56Z"
   },
+  "lumiao9527/dsh-connect": {
+   "owner": "luirai",
+   "repo": "DSH-Connect",
+   "url": "https://github.com/luirai/DSH-Connect",
+   "slug": "luirai-dsh-connect",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-23T05:54:11Z"
+  },
+  "lumiao9527/dsh-focus": {
+   "owner": "luirai",
+   "repo": "DSH-Focus",
+   "url": "https://github.com/luirai/DSH-Focus",
+   "slug": "luirai-dsh-focus",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-23T05:54:11Z"
+  },
+  "lumiao9527/dsh-suggestions": {
+   "owner": "luirai",
+   "repo": "DSH-suggestions",
+   "url": "https://github.com/luirai/DSH-suggestions",
+   "slug": "luirai-dsh-suggestions",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-23T05:54:11Z"
+  },
   "lwh-chinese/dsh-skill-forge": {
    "owner": "state-Blomm",
    "repo": "DSH-SKILL-FORGE",
@@ -1376,6 +1432,14 @@
    "slug": "oscarka-pocketagents",
    "source": "snapshot-html-url",
    "detected_at": "2026-11-21T13:58:24Z"
+  },
+  "perrylink/dsh-claim-check": {
+   "owner": "PerryLink",
+   "repo": "dsh-claim-verify",
+   "url": "https://github.com/PerryLink/dsh-claim-verify",
+   "slug": "perrylink-dsh-claim-verify",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-23T05:54:13Z"
   },
   "perrylink/dsh-research-suite": {
    "owner": "PerryLink",
@@ -1889,6 +1953,14 @@
    "source": "snapshot-html-url",
    "detected_at": "2026-12-03T02:20:50Z"
   },
+  "wufeng0105/dsh-teammate-model-picker": {
+   "owner": "wufeng0105",
+   "repo": "dsh-agent-model",
+   "url": "https://github.com/wufeng0105/dsh-agent-model",
+   "slug": "wufeng0105-dsh-agent-model",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-23T05:54:19Z"
+  },
   "wujiaojue/dsh-herdr-site": {
    "owner": "dsh-plugin-collection",
    "repo": "dsh-herdr-site",
@@ -2087,7 +2159,7 @@
    "url": "https://github.com/Yunado/dsh-local-qol",
    "slug": "yunado-dsh-local-qol",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-22T06:39:06Z"
+   "detected_at": "2026-12-23T05:54:21Z"
   },
   "yunado/dsh-qwen38-local-qol": {
    "owner": "Yunado",
@@ -2096,6 +2168,14 @@
    "slug": "yunado-dsh-qwen-local-qol",
    "source": "snapshot-html-url",
    "detected_at": "2026-12-07T02:35:55Z"
+  },
+  "yywlp/dsh-plugin-better-conversation-experience": {
+   "owner": "yywlp",
+   "repo": "dsh-plugin-better-experience",
+   "url": "https://github.com/yywlp/dsh-plugin-better-experience",
+   "slug": "yywlp-dsh-plugin-better-experience",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-23T05:54:22Z"
   },
   "zakiso/mirrorsms-mcp": {
    "owner": "MirrorSMS",
@@ -2208,6 +2288,14 @@
    "slug": "zylzyqzz-dsbot",
    "source": "snapshot-html-url",
    "detected_at": "2026-11-20T02:09:09Z"
+  },
+  "zzimar/dsh-cete": {
+   "owner": "ZzimaR",
+   "repo": "cete",
+   "url": "https://github.com/ZzimaR/cete",
+   "slug": "zzimar-cete",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-23T05:54:23Z"
   }
  }
 }
