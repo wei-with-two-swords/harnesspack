@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T05:54:23Z",
+ "updated_at": "2026-12-24T05:58:01Z",
  "aliases": {
   "1250589385/dsh-quick-send": {
    "owner": "Raysnows",
@@ -247,7 +247,7 @@
    "url": "https://github.com/AporiFell/dsh-PraxiFold",
    "slug": "aporifell-dsh-praxifold",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-23T05:53:57Z"
+   "detected_at": "2026-12-24T05:57:48Z"
   },
   "asthestarsfalll/dsh-answer-card": {
    "owner": "Asthestarsfalll",
@@ -399,7 +399,7 @@
    "url": "https://github.com/ChenXY-dev/dsh-palm-plugin",
    "slug": "chenxy-dev-dsh-palm-plugin",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-23T05:54:02Z"
+   "detected_at": "2026-12-24T05:57:50Z"
   },
   "chriszzx/dsh-bookshelf": {
    "owner": "Chriszzx",
@@ -575,7 +575,7 @@
    "url": "https://github.com/DreamTraveller-tech/dsh-token-frugal",
    "slug": "dreamtraveller-tech-dsh-token-frugal",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-23T05:54:03Z"
+   "detected_at": "2026-12-24T05:57:50Z"
   },
   "duahcim/dsh-lessons": {
    "owner": "AporiFell",
@@ -935,7 +935,7 @@
    "url": "https://github.com/jh-skd/dsh-session-fork",
    "slug": "jh-skd-dsh-session-fork",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-23T05:54:07Z"
+   "detected_at": "2026-12-24T05:57:52Z"
   },
   "jidekaixin2dian/dsh-context-budget": {
    "owner": "jidekaixin2dian",
@@ -944,6 +944,22 @@
    "slug": "jidekaixin2dian-dsh-toolgate",
    "source": "snapshot-html-url",
    "detected_at": "2026-11-20T02:07:43Z"
+  },
+  "jiezeng2004-design/dsh-chatgpt-bridge": {
+   "owner": "yistar04",
+   "repo": "dsh-chatgpt-bridge",
+   "url": "https://github.com/yistar04/dsh-chatgpt-bridge",
+   "slug": "yistar04-dsh-chatgpt-bridge",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-24T05:57:52Z"
+  },
+  "jiezeng2004-design/dsh-requirements-alignment": {
+   "owner": "yistar04",
+   "repo": "dsh-requirements-alignment",
+   "url": "https://github.com/yistar04/dsh-requirements-alignment",
+   "slug": "yistar04-dsh-requirements-alignment",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-24T05:57:52Z"
   },
   "jingyi0605/codingns4dsh": {
    "owner": "jingyi0605",
@@ -1593,6 +1609,14 @@
    "source": "snapshot-html-url",
    "detected_at": "2026-11-21T13:58:25Z"
   },
+  "scstar0405-stack/dsh-ops-preset": {
+   "owner": "xlixseek",
+   "repo": "dsh-ops-preset",
+   "url": "https://github.com/xlixseek/dsh-ops-preset",
+   "slug": "xlixseek-dsh-ops-preset",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-24T05:57:57Z"
+  },
   "sev7een7/sieve": {
    "owner": "Sev7eEn7",
    "repo": "dsh-sieve",
@@ -1608,6 +1632,14 @@
    "slug": "newbeebnb-hermes-dsh-bridge",
    "source": "snapshot-html-url",
    "detected_at": "2026-11-20T02:08:16Z"
+  },
+  "shiker1996/wechat-editroom": {
+   "owner": "shiker1996",
+   "repo": "jianzi-editroom",
+   "url": "https://github.com/shiker1996/jianzi-editroom",
+   "slug": "shiker1996-jianzi-editroom",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-24T05:57:57Z"
   },
   "shinji00222/dsh-persona-continuity": {
    "owner": "shinji00222",
@@ -2159,7 +2191,7 @@
    "url": "https://github.com/Yunado/dsh-local-qol",
    "slug": "yunado-dsh-local-qol",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-23T05:54:21Z"
+   "detected_at": "2026-12-24T05:58:00Z"
   },
   "yunado/dsh-qwen38-local-qol": {
    "owner": "Yunado",
