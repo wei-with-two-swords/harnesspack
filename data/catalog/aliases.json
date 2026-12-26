@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T05:53:41Z",
+ "updated_at": "2026-12-26T05:45:57Z",
  "aliases": {
   "1250589385/dsh-quick-send": {
    "owner": "Raysnows",
@@ -255,7 +255,7 @@
    "url": "https://github.com/AporiFell/dsh-PraxiFold",
    "slug": "aporifell-dsh-praxifold",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-25T05:53:20Z"
+   "detected_at": "2026-12-26T05:45:38Z"
   },
   "asthestarsfalll/dsh-answer-card": {
    "owner": "Asthestarsfalll",
@@ -401,13 +401,21 @@
    "source": "snapshot-html-url",
    "detected_at": "2026-11-20T02:07:04Z"
   },
+  "chenlihao19950428/dsh-qwen-catalog-sync": {
+   "owner": "chenlihao19950428",
+   "repo": "dsh-maintenance",
+   "url": "https://github.com/chenlihao19950428/dsh-maintenance",
+   "slug": "chenlihao19950428-dsh-maintenance",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-26T05:45:40Z"
+  },
   "chenxy-dev/dsh-web-remote": {
    "owner": "ChenXY-dev",
    "repo": "dsh-palm-plugin",
    "url": "https://github.com/ChenXY-dev/dsh-palm-plugin",
    "slug": "chenxy-dev-dsh-palm-plugin",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-25T05:53:23Z"
+   "detected_at": "2026-12-26T05:45:40Z"
   },
   "chriszzx/dsh-bookshelf": {
    "owner": "Chriszzx",
@@ -591,7 +599,7 @@
    "url": "https://github.com/DreamTraveller-tech/dsh-token-frugal",
    "slug": "dreamtraveller-tech-dsh-token-frugal",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-25T05:53:24Z"
+   "detected_at": "2026-12-26T05:45:41Z"
   },
   "duahcim/dsh-lessons": {
    "owner": "AporiFell",
@@ -951,7 +959,7 @@
    "url": "https://github.com/jh-skd/dsh-session-fork",
    "slug": "jh-skd-dsh-session-fork",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-25T05:53:27Z"
+   "detected_at": "2026-12-26T05:45:44Z"
   },
   "jidekaixin2dian/dsh-context-budget": {
    "owner": "jidekaixin2dian",
@@ -1104,6 +1112,78 @@
    "slug": "lean-duong-dsh-model-per-mode",
    "source": "snapshot-html-url",
    "detected_at": "2026-12-18T01:41:10Z"
+  },
+  "lee2277-t/dsh-aigc-label": {
+   "owner": "Lee2277-t",
+   "repo": "aigc-label",
+   "url": "https://github.com/Lee2277-t/aigc-label",
+   "slug": "lee2277-t-aigc-label",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-26T05:45:46Z"
+  },
+  "lee2277-t/dsh-font-subset": {
+   "owner": "Lee2277-t",
+   "repo": "font-subset",
+   "url": "https://github.com/Lee2277-t/font-subset",
+   "slug": "lee2277-t-font-subset",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-26T05:45:46Z"
+  },
+  "lee2277-t/dsh-miniapp-audit": {
+   "owner": "Lee2277-t",
+   "repo": "miniapp-audit",
+   "url": "https://github.com/Lee2277-t/miniapp-audit",
+   "slug": "lee2277-t-miniapp-audit",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-26T05:45:46Z"
+  },
+  "lee2277-t/dsh-project-tools": {
+   "owner": "Lee2277-t",
+   "repo": "project-tools",
+   "url": "https://github.com/Lee2277-t/project-tools",
+   "slug": "lee2277-t-project-tools",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-26T05:45:46Z"
+  },
+  "lee2277-t/dsh-repo-audit": {
+   "owner": "Lee2277-t",
+   "repo": "repo-audit",
+   "url": "https://github.com/Lee2277-t/repo-audit",
+   "slug": "lee2277-t-repo-audit",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-26T05:45:46Z"
+  },
+  "lee2277-t/dsh-resolve": {
+   "owner": "Lee2277-t",
+   "repo": "resolve",
+   "url": "https://github.com/Lee2277-t/resolve",
+   "slug": "lee2277-t-resolve",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-26T05:45:46Z"
+  },
+  "lee2277-t/dsh-skill-index": {
+   "owner": "Lee2277-t",
+   "repo": "skill-index",
+   "url": "https://github.com/Lee2277-t/skill-index",
+   "slug": "lee2277-t-skill-index",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-26T05:45:46Z"
+  },
+  "lee2277-t/dsh-tool-gate": {
+   "owner": "Lee2277-t",
+   "repo": "tool-gate",
+   "url": "https://github.com/Lee2277-t/tool-gate",
+   "slug": "lee2277-t-tool-gate",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-26T05:45:46Z"
+  },
+  "lee2277-t/dsh-zip-verify": {
+   "owner": "Lee2277-t",
+   "repo": "zip-verify",
+   "url": "https://github.com/Lee2277-t/zip-verify",
+   "slug": "lee2277-t-zip-verify",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-26T05:45:46Z"
   },
   "lengkuxiaomao/mawenzhi-dsh-plugin-delete-conversation": {
    "owner": "lengkuxiaomao",
@@ -2137,6 +2217,14 @@
    "source": "snapshot-html-url",
    "detected_at": "2026-11-23T04:20:39Z"
   },
+  "yanyifei-coder/dsh-memory-tencentdb": {
+   "owner": "fly-yan",
+   "repo": "dsh-memory-tencentdb",
+   "url": "https://github.com/fly-yan/dsh-memory-tencentdb",
+   "slug": "fly-yan-dsh-memory-tencentdb",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-26T05:45:55Z"
+  },
   "ycalphi/dsh-dokuwiki": {
    "owner": "yc-alphi",
    "repo": "dsh-dokuwiki",
@@ -2223,7 +2311,7 @@
    "url": "https://github.com/Yunado/dsh-local-qol",
    "slug": "yunado-dsh-local-qol",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-25T05:53:39Z"
+   "detected_at": "2026-12-26T05:45:55Z"
   },
   "yunado/dsh-qwen38-local-qol": {
    "owner": "Yunado",
