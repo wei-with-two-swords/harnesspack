@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T05:37:39Z",
+ "updated_at": "2026-12-28T06:15:03Z",
  "aliases": {
   "1250589385/dsh-quick-send": {
    "owner": "Raysnows",
@@ -255,7 +255,15 @@
    "url": "https://github.com/AporiFell/dsh-PraxiFold",
    "slug": "aporifell-dsh-praxifold",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-27T05:37:13Z"
+   "detected_at": "2026-12-28T06:14:36Z"
+  },
+  "arid-g1ft/ctx-handoff-sentinel": {
+   "owner": "Arid-G1FT",
+   "repo": "anti-derailment-engineering",
+   "url": "https://github.com/Arid-G1FT/anti-derailment-engineering",
+   "slug": "arid-g1ft-anti-derailment-engineering",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-28T06:14:36Z"
   },
   "asthestarsfalll/dsh-answer-card": {
    "owner": "Asthestarsfalll",
@@ -455,7 +463,7 @@
    "url": "https://github.com/ChenXY-dev/dsh-palm-plugin",
    "slug": "chenxy-dev-dsh-palm-plugin",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-27T05:37:16Z"
+   "detected_at": "2026-12-28T06:14:39Z"
   },
   "chriszzx/dsh-bookshelf": {
    "owner": "Chriszzx",
@@ -639,7 +647,7 @@
    "url": "https://github.com/DreamTraveller-tech/dsh-token-frugal",
    "slug": "dreamtraveller-tech-dsh-token-frugal",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-27T05:37:17Z"
+   "detected_at": "2026-12-28T06:14:40Z"
   },
   "duahcim/dsh-lessons": {
    "owner": "AporiFell",
@@ -745,6 +753,14 @@
    "source": "snapshot-html-url",
    "detected_at": "2026-12-27T05:37:19Z"
   },
+  "gaudi-xix/dsbot-session-create": {
+   "owner": "Gaudi-XIX",
+   "repo": "dsh-worksession-create",
+   "url": "https://github.com/Gaudi-XIX/dsh-worksession-create",
+   "slug": "gaudi-xix-dsh-worksession-create",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-28T06:14:43Z"
+  },
   "geng-zy/aurabot-qq-mac": {
    "owner": "Geng-zy",
    "repo": "kith-mac",
@@ -840,6 +856,14 @@
    "slug": "guyeqiuchen-dsh-compack-carp",
    "source": "snapshot-html-url",
    "detected_at": "2026-12-17T01:41:07Z"
+  },
+  "haikuist/pressure-repair": {
+   "owner": "haikuist",
+   "repo": "EchoBack",
+   "url": "https://github.com/haikuist/EchoBack",
+   "slug": "haikuist-echoback",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-28T06:14:43Z"
   },
   "hairyf/dsh-office-kit": {
    "owner": "Tranquillitatis-Lab",
@@ -1023,7 +1047,7 @@
    "url": "https://github.com/jh-skd/dsh-session-fork",
    "slug": "jh-skd-dsh-session-fork",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-27T05:37:21Z"
+   "detected_at": "2026-12-28T06:14:44Z"
   },
   "jidekaixin2dian/dsh-context-budget": {
    "owner": "jidekaixin2dian",
@@ -1513,6 +1537,14 @@
    "source": "snapshot-html-url",
    "detected_at": "2026-11-27T01:40:49Z"
   },
+  "mono-kit/dsh-sidechat-enhancements": {
+   "owner": "mono-kit",
+   "repo": "dsh-enhancements",
+   "url": "https://github.com/mono-kit/dsh-enhancements",
+   "slug": "mono-kit-dsh-enhancements",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-28T06:14:51Z"
+  },
   "morning-start/dsh-code-toolkit": {
    "owner": "morning-start",
    "repo": "sonata",
@@ -1520,6 +1552,14 @@
    "slug": "morning-start-sonata",
    "source": "snapshot-html-url",
    "detected_at": "2026-12-06T02:32:56Z"
+  },
+  "mraibo/schopfloor_dsh": {
+   "owner": "mrAibo",
+   "repo": "Shopfloor_DSH",
+   "url": "https://github.com/mrAibo/Shopfloor_DSH",
+   "slug": "mraibo-shopfloor-dsh",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-28T06:14:51Z"
   },
   "mutucun/dsh-computeruse-archlinux": {
    "owner": "mutucun",
@@ -2321,6 +2361,14 @@
    "source": "snapshot-html-url",
    "detected_at": "2026-11-23T04:20:39Z"
   },
+  "yangxu52/dsh-niu-shell": {
+   "owner": "gravtide",
+   "repo": "niu-shell",
+   "url": "https://github.com/gravtide/niu-shell",
+   "slug": "gravtide-niu-shell",
+   "source": "snapshot-html-url",
+   "detected_at": "2026-12-28T06:15:00Z"
+  },
   "yanyifei-coder/dsh-memory-tencentdb": {
    "owner": "fly-yan",
    "repo": "dsh-memory-tencentdb",
@@ -2423,7 +2471,7 @@
    "url": "https://github.com/Yunado/dsh-local-qol",
    "slug": "yunado-dsh-local-qol",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-27T05:37:37Z"
+   "detected_at": "2026-12-28T06:15:00Z"
   },
   "yunado/dsh-qwen38-local-qol": {
    "owner": "Yunado",
