@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-12-31T06:10:33Z",
+ "updated_at": "2027-01-01T06:44:53Z",
  "aliases": {
+  "11111353535/dsh-folderwatch": {
+   "owner": "dzc-dz",
+   "repo": "dsh-folderwatch",
+   "url": "https://github.com/dzc-dz/dsh-folderwatch",
+   "slug": "dzc-dz-dsh-folderwatch",
+   "source": "snapshot-html-url",
+   "detected_at": "2027-01-01T06:44:31Z"
+  },
+  "11111353535/dsh-reaper": {
+   "owner": "dzc-dz",
+   "repo": "dsh-reaper",
+   "url": "https://github.com/dzc-dz/dsh-reaper",
+   "slug": "dzc-dz-dsh-reaper",
+   "source": "snapshot-html-url",
+   "detected_at": "2027-01-01T06:44:31Z"
+  },
+  "11111353535/dsh-which": {
+   "owner": "dzc-dz",
+   "repo": "dsh-which",
+   "url": "https://github.com/dzc-dz/dsh-which",
+   "slug": "dzc-dz-dsh-which",
+   "source": "snapshot-html-url",
+   "detected_at": "2027-01-01T06:44:31Z"
+  },
   "1250589385/dsh-quick-send": {
    "owner": "Raysnows",
    "repo": "dsh-quick-send",
@@ -81,6 +105,14 @@
    "source": "snapshot-html-url",
    "detected_at": "2026-11-21T13:58:14Z"
   },
+  "2389006038/dsh-mode-studio": {
+   "owner": "liushiye579",
+   "repo": "dsh-mode-studio",
+   "url": "https://github.com/liushiye579/dsh-mode-studio",
+   "slug": "liushiye579-dsh-mode-studio",
+   "source": "snapshot-html-url",
+   "detected_at": "2027-01-01T06:44:31Z"
+  },
   "2869949486/dsh-opencode-routing": {
    "owner": "doushabao2026",
    "repo": "dsh-opencode-routing",
@@ -135,7 +167,7 @@
    "url": "https://github.com/krouter-memory/KRouter",
    "slug": "krouter-memory-krouter",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-31T06:09:49Z"
+   "detected_at": "2027-01-01T06:44:31Z"
   },
   "4444wjt/dsh-plugin-veriscope": {
    "owner": "wjt-dev",
@@ -201,6 +233,30 @@
    "source": "snapshot-html-url",
    "detected_at": "2026-12-13T03:10:28Z"
   },
+  "ai-workspace-lab/dsh-connector-otel-prom": {
+   "owner": "shipyard-products",
+   "repo": "dsh-connector-otel-prom",
+   "url": "https://github.com/shipyard-products/dsh-connector-otel-prom",
+   "slug": "shipyard-products-dsh-connector-otel-prom",
+   "source": "snapshot-html-url",
+   "detected_at": "2027-01-01T06:44:31Z"
+  },
+  "ai-workspace-lab/dsh-connector-owl": {
+   "owner": "shipyard-products",
+   "repo": "dsh-connector-owl",
+   "url": "https://github.com/shipyard-products/dsh-connector-owl",
+   "slug": "shipyard-products-dsh-connector-owl",
+   "source": "snapshot-html-url",
+   "detected_at": "2027-01-01T06:44:31Z"
+  },
+  "ai-workspace-lab/dsh-connectors": {
+   "owner": "shipyard-products",
+   "repo": "dsh-connectors",
+   "url": "https://github.com/shipyard-products/dsh-connectors",
+   "slug": "shipyard-products-dsh-connectors",
+   "source": "snapshot-html-url",
+   "detected_at": "2027-01-01T06:44:31Z"
+  },
   "ai-workspace-lab/dsh-nvidia-cloud-provider": {
    "owner": "shipyard-products",
    "repo": "dsh-nvidia-cloud-provider",
@@ -208,6 +264,30 @@
    "slug": "shipyard-products-dsh-nvidia-cloud-provider",
    "source": "snapshot-html-url",
    "detected_at": "2026-12-23T05:53:56Z"
+  },
+  "ai-workspace-lab/dsh-sre-agent-loop": {
+   "owner": "shipyard-products",
+   "repo": "dsh-sre-agent-loop",
+   "url": "https://github.com/shipyard-products/dsh-sre-agent-loop",
+   "slug": "shipyard-products-dsh-sre-agent-loop",
+   "source": "snapshot-html-url",
+   "detected_at": "2027-01-01T06:44:31Z"
+  },
+  "ai-workspace-lab/dsh-subagent-acp": {
+   "owner": "shipyard-products",
+   "repo": "dsh-subagent-acp",
+   "url": "https://github.com/shipyard-products/dsh-subagent-acp",
+   "slug": "shipyard-products-dsh-subagent-acp",
+   "source": "snapshot-html-url",
+   "detected_at": "2027-01-01T06:44:31Z"
+  },
+  "ai-workspace-lab/dsh-workbench-analytics": {
+   "owner": "shipyard-products",
+   "repo": "dsh-workbench-analytics",
+   "url": "https://github.com/shipyard-products/dsh-workbench-analytics",
+   "slug": "shipyard-products-dsh-workbench-analytics",
+   "source": "snapshot-html-url",
+   "detected_at": "2027-01-01T06:44:31Z"
   },
   "aiprobuilder/flowx": {
    "owner": "AIpRoBuilder",
@@ -271,7 +351,7 @@
    "url": "https://github.com/AporiFell/dsh-PraxiFold",
    "slug": "aporifell-dsh-praxifold",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-31T06:09:50Z"
+   "detected_at": "2027-01-01T06:44:31Z"
   },
   "arid-g1ft/ctx-handoff-sentinel": {
    "owner": "Arid-G1FT",
@@ -280,6 +360,14 @@
    "slug": "arid-g1ft-anti-derailment-engineering",
    "source": "snapshot-html-url",
    "detected_at": "2026-12-28T06:14:36Z"
+  },
+  "arrosam/dsh-fishball": {
+   "owner": "Areel-Fishball",
+   "repo": "dsh-fishball",
+   "url": "https://github.com/Areel-Fishball/dsh-fishball",
+   "slug": "areel-fishball-dsh-fishball",
+   "source": "snapshot-html-url",
+   "detected_at": "2027-01-01T06:44:31Z"
   },
   "asthestarsfalll/dsh-answer-card": {
    "owner": "Asthestarsfalll",
@@ -503,7 +591,7 @@
    "url": "https://github.com/ChenXY-dev/dsh-palm-plugin",
    "slug": "chenxy-dev-dsh-palm-plugin",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-31T06:09:56Z"
+   "detected_at": "2027-01-01T06:44:34Z"
   },
   "chriszzx/dsh-bookshelf": {
    "owner": "Chriszzx",
@@ -703,7 +791,7 @@
    "url": "https://github.com/DreamTraveller-tech/dsh-token-frugal",
    "slug": "dreamtraveller-tech-dsh-token-frugal",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-31T06:09:57Z"
+   "detected_at": "2027-01-01T06:44:35Z"
   },
   "duahcim/dsh-lessons": {
    "owner": "AporiFell",
@@ -752,6 +840,22 @@
    "slug": "uzero24-dsh-client-ui-dracula",
    "source": "snapshot-html-url",
    "detected_at": "2026-12-27T05:37:18Z"
+  },
+  "ethan1999991231/dsh-auth-cookie-guard": {
+   "owner": "HAITAI-miauen",
+   "repo": "dsh-auth-cookie-guard",
+   "url": "https://github.com/HAITAI-miauen/dsh-auth-cookie-guard",
+   "slug": "haitai-miauen-dsh-auth-cookie-guard",
+   "source": "snapshot-html-url",
+   "detected_at": "2027-01-01T06:44:35Z"
+  },
+  "ethan1999991231/dsh-sidebar-dock": {
+   "owner": "HAITAI-miauen",
+   "repo": "dsh-sidebar-dock",
+   "url": "https://github.com/HAITAI-miauen/dsh-sidebar-dock",
+   "slug": "haitai-miauen-dsh-sidebar-dock",
+   "source": "snapshot-html-url",
+   "detected_at": "2027-01-01T06:44:35Z"
   },
   "ethanyoq/ai-novel-writer": {
    "owner": "EthanYoQ",
@@ -1135,7 +1239,7 @@
    "url": "https://github.com/jh-skd/dsh-session-fork",
    "slug": "jh-skd-dsh-session-fork",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-31T06:10:02Z"
+   "detected_at": "2027-01-01T06:44:37Z"
   },
   "jiajinyuan/dsh-mcp-skill-list": {
    "owner": "yunfeng918",
@@ -1224,6 +1328,14 @@
    "slug": "heykarld-dsh-everything-oauth",
    "source": "snapshot-html-url",
    "detected_at": "2026-12-03T02:20:43Z"
+  },
+  "kanxingyv/dsh-continuous-voice-input": {
+   "owner": "dxhbcc",
+   "repo": "dsh-continuous-voice-input",
+   "url": "https://github.com/dxhbcc/dsh-continuous-voice-input",
+   "slug": "dxhbcc-dsh-continuous-voice-input",
+   "source": "snapshot-html-url",
+   "detected_at": "2027-01-01T06:44:38Z"
   },
   "kevinxie024/dsh-orphan-cleaner": {
    "owner": "Kevinxie024",
@@ -1569,6 +1681,14 @@
    "source": "snapshot-html-url",
    "detected_at": "2026-11-20T02:08:03Z"
   },
+  "mako-o-o/dyliving": {
+   "owner": "mako-o-o",
+   "repo": "dsh-dy-living",
+   "url": "https://github.com/mako-o-o/dsh-dy-living",
+   "slug": "mako-o-o-dsh-dy-living",
+   "source": "snapshot-html-url",
+   "detected_at": "2027-01-01T06:44:41Z"
+  },
   "makotonikki/dsh-discord-rich": {
    "owner": "wisqqud",
    "repo": "dsh-discord-rich",
@@ -1679,7 +1799,7 @@
    "url": "https://github.com/morning-start/dsh-sonata",
    "slug": "morning-start-dsh-sonata",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-31T06:10:14Z"
+   "detected_at": "2027-01-01T06:44:44Z"
   },
   "mraibo/schopfloor_dsh": {
    "owner": "mrAibo",
@@ -1904,6 +2024,14 @@
    "slug": "rayadesune-dsh-billing",
    "source": "snapshot-html-url",
    "detected_at": "2026-12-30T06:11:07Z"
+  },
+  "raydiodroid/pocket-use": {
+   "owner": "raydiodroid",
+   "repo": "PocketUse",
+   "url": "https://github.com/raydiodroid/PocketUse",
+   "slug": "raydiodroid-pocketuse",
+   "source": "snapshot-html-url",
+   "detected_at": "2027-01-01T06:44:44Z"
   },
   "regrevia/dsh-lite-memory": {
    "owner": "regrevia",
@@ -2177,6 +2305,14 @@
    "source": "snapshot-html-url",
    "detected_at": "2026-12-16T11:43:14Z"
   },
+  "suuuuuu-1/dsh-discord": {
+   "owner": "suspiral",
+   "repo": "dsh-discord",
+   "url": "https://github.com/suspiral/dsh-discord",
+   "slug": "suspiral-dsh-discord",
+   "source": "snapshot-html-url",
+   "detected_at": "2027-01-01T06:44:46Z"
+  },
   "swrabbit/dsh-keeper": {
    "owner": "swrabbit",
    "repo": "dsh-omni-keeper",
@@ -2192,6 +2328,14 @@
    "slug": "tasteroid-dsh-email-plugin",
    "source": "snapshot-html-url",
    "detected_at": "2026-12-11T14:57:50Z"
+  },
+  "temotee2103/dsh-swoop": {
+   "owner": "temotee2103",
+   "repo": "dsh-skydive-swoop",
+   "url": "https://github.com/temotee2103/dsh-skydive-swoop",
+   "slug": "temotee2103-dsh-skydive-swoop",
+   "source": "snapshot-html-url",
+   "detected_at": "2027-01-01T06:44:46Z"
   },
   "thelou1s/dsh-doing": {
    "owner": "thelou1s",
@@ -2217,13 +2361,21 @@
    "source": "snapshot-html-url",
    "detected_at": "2026-11-24T01:41:04Z"
   },
+  "usey95/dsh-plugin-code-city": {
+   "owner": "Usey95",
+   "repo": "dsh-plugin-git-city",
+   "url": "https://github.com/Usey95/dsh-plugin-git-city",
+   "slug": "usey95-dsh-plugin-git-city",
+   "source": "snapshot-html-url",
+   "detected_at": "2027-01-01T06:44:47Z"
+  },
   "uzero24/dsh-client-ui-dracula": {
    "owner": "SZR124",
    "repo": "dsh-client-ui-dracula",
    "url": "https://github.com/SZR124/dsh-client-ui-dracula",
    "slug": "szr124-dsh-client-ui-dracula",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-31T06:10:21Z"
+   "detected_at": "2027-01-01T06:44:47Z"
   },
   "vast-ai-research/tripo3d-plugin-dsh": {
    "owner": "Tripo-Developer",
@@ -2647,7 +2799,7 @@
    "url": "https://github.com/Yunado/dsh-local-qol",
    "slug": "yunado-dsh-local-qol",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-31T06:10:30Z"
+   "detected_at": "2027-01-01T06:44:51Z"
   },
   "yunado/dsh-qwen38-local-qol": {
    "owner": "Yunado",
@@ -2783,7 +2935,7 @@
    "url": "https://github.com/ZhengYu33/dsh-prompt-expansion",
    "slug": "zhengyu33-dsh-prompt-expansion",
    "source": "snapshot-html-url",
-   "detected_at": "2026-12-31T06:10:33Z"
+   "detected_at": "2027-01-01T06:44:53Z"
   },
   "zylzyqzz/dsh-mobile-pwa": {
    "owner": "zylzyqzz",
